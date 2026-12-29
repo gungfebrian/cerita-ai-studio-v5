@@ -1,0 +1,45 @@
+# Secrets & local configs (NEVER commit!)
+.env
+Studio/RunPod/runpod.env
+*.key
+*.pem
+.gdrive_folder_id
+
+# Heavy generated media & downloaded CC0 binary assets (re-downloaded via scripts/download_assets.py)
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.flac
+*.blend
+*.blend1
+*.hdr
+*.exr
+*.glb
+*.gltf
+*.bin
+*.fbx
+Studio/Assets-Photoreal/HDRI/
+Studio/Assets-Photoreal/Textures/
+Studio/Assets-Photoreal/Models/
+Studio/Assets-Photoreal/QC/
+Studio/Assets-Photoreal/manifest.json
+Studio/Master-Rigs/*.blend
+Studio/Assets-Animations/*.fbx
+Studio/Assets-Animations/*.glb
+Assets-CC0-Models/*.glb
+Episodes/*/Output/
+Episodes/*/Audio/clips/
+Episodes/*/Audio/stems/
+_shots_cache/
+
+# Python / OS / IDE noise
+.venv*/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.log
+*.jsonl

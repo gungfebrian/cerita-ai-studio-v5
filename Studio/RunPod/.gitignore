@@ -1,0 +1,6 @@
+# Never commit or sync RunPod secrets or private keys
+runpod.env
+*.key
+*.pem
+*.log
+__pycache__/

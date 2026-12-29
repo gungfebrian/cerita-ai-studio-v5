@@ -1,0 +1,15 @@
+# CERITA-AI STUDIO V5 · PYTHON REQUIREMENTS (WINDOWS / LINUX + NVIDIA CUDA)
+# Install PyTorch CUDA dulu (disarankan CUDA 12.4+):
+#   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu124
+# Lalu jalankan:
+#   pip install -r requirements-nvidia.txt
+
+Pillow>=10.4.0
+edge-tts>=6.1.12
+faster-whisper>=1.1.0
+soundfile>=0.12.1
+scipy>=1.13.0
+numpy>=1.26.0
+huggingface-hub>=0.24.0
+# Opsional: VoxCPM2 untuk suara super manusia Indonesia (CUDA GPU)
+# voxcpm
