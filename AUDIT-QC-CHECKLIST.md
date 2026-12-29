@@ -1,6 +1,15 @@
-# AUDIT QC CHECKLIST — 3 GERBANG WAJIB STUDIO CERITA-AI (WORKFLOW V5)
+# AUDIT QC CHECKLIST — GERBANG CERITA + 3 GERBANG PRODUKSI STUDIO CERITA-AI (WORKFLOW V5)
 
-**Aturan Mutlak:** Tidak ada episode yang boleh dinyatakan "SELESAI" atau dirilis sebelum lolos **SEMUA 3 Gerbang QC** di bawah ini.
+**Aturan Mutlak:** Tidak ada episode yang boleh dinyatakan "SELESAI" atau dirilis sebelum lolos **Gerbang Cerita** (khususnya untuk Section B Serial Berkelanjutan) dan **SEMUA 3 Gerbang Produksi QC** di bawah ini.
+
+---
+
+## GERBANG 0 · AUDIT CERITA & ANTI-PLOT-HOLE (`RULES-CERITA-SERIAL.md`)
+- [ ] **Kunci Akhir & Premis:** Kesan akhir (1 emosi) + kejadian terakhir + premis 1 kalimat sudah disetujui sebelum menulis dialog.
+- [ ] **Hubungan Tokoh & Tes Aristoteles:** Maks 3–4 tokoh inti terikat 1 peristiwa masa lalu; tidak ada tokoh/adegan yang bisa dibuang tanpa merusak plot.
+- [ ] **Sebab-Akibat (*Karena Itu / Tetapi*):** 0% transisi *"lalu"*; setiap episode Section B punya *Mini-Payoff* + *Re-Hook*.
+- [ ] **Subteks & Ketegangan:** Penonton tahu bahaya sebelum tokoh utama sadar; 0% dialog eksposisi menjelaskan perasaan secara mentah.
+- [ ] **Audit 5 Jenis *Plot Hole* + *Chekhov's Gun*:** Naskah cocok 100% dengan `STORY-FACTS.json` (Kontinuitas, Watak, Fakta Nyata, Mustahil, Alur/Properti Terpakai) + sudah dicek langsung oleh user.
 
 ---
 

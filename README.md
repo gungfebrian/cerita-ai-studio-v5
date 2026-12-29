@@ -84,7 +84,8 @@ cerita-ai-studio-v5/
 ├── CLAUDE.md                           # Entrypoint otomatis untuk Claude Code CLI
 ├── .env.nvidia.example                 # Template konfigurasi PC Windows/Linux + NVIDIA RTX
 ├── .env.mac.example                    # Template konfigurasi Mac Apple Silicon
-├── AUDIT-QC-CHECKLIST.md               # Checklist Audit 3-Gerbang wajib sebelum rilis MP4
+├── AUDIT-QC-CHECKLIST.md               # Checklist Audit Cerita + 3-Gerbang Produksi wajib sebelum rilis MP4
+├── RULES-CERITA-SERIAL.md              # Panduan Penulisan Serial Anti-Plot-Hole (Grafik 2 Section, 5 Titik Balik, STORY-FACTS.json, Subteks)
 ├── RULES-VISUAL-3D-SINEMA.md           # 12 Pilar Film + EEVEE Raytracing + Kamera Organik + Anti Plek Ketiplek
 ├── RULES-SUARA-VOXCPM2.md              # Standar suara natural Indonesia + Whisper Auto-QC + True Peak MP4
 ├── RULES-HARDWARE-NVIDIA.md            # Standar anti-leak VRAM/SSD khusus GPU NVIDIA (NVENC + OptiX)
