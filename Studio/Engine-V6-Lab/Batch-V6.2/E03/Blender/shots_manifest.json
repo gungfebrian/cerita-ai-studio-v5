@@ -1,0 +1,104 @@
+{
+ "episode": "ASEP_EP03_Mimpi_Demam_Jam_Tiga_Sore",
+ "fps": 24,
+ "width": 1080,
+ "height": 1920,
+ "shots": [
+  {
+   "id": "Sh01",
+   "script": "shots/render_sh01.py",
+   "start_frame": 1,
+   "end_frame": 237,
+   "hash_inputs": [
+    "../../../Serial-Section-B/01-Tanda-Tangan-Hari-Jumat/Part-01/Blender/sb01_core.py",
+    "set_e03.py",
+    "../Audio/lipsync_pe03.csv",
+    "../Audio/timeline_pe03.json"
+   ]
+  },
+  {
+   "id": "Sh02",
+   "script": "shots/render_sh02.py",
+   "start_frame": 238,
+   "end_frame": 470,
+   "hash_inputs": [
+    "../../../Serial-Section-B/01-Tanda-Tangan-Hari-Jumat/Part-01/Blender/sb01_core.py",
+    "set_e03.py",
+    "../Audio/lipsync_pe03.csv",
+    "../Audio/timeline_pe03.json"
+   ]
+  },
+  {
+   "id": "Sh03",
+   "script": "shots/render_sh03.py",
+   "start_frame": 471,
+   "end_frame": 628,
+   "hash_inputs": [
+    "../../../Serial-Section-B/01-Tanda-Tangan-Hari-Jumat/Part-01/Blender/sb01_core.py",
+    "set_e03.py",
+    "../Audio/lipsync_pe03.csv",
+    "../Audio/timeline_pe03.json"
+   ]
+  },
+  {
+   "id": "Sh04",
+   "script": "shots/render_sh04.py",
+   "start_frame": 629,
+   "end_frame": 786,
+   "hash_inputs": [
+    "../../../Serial-Section-B/01-Tanda-Tangan-Hari-Jumat/Part-01/Blender/sb01_core.py",
+    "set_e03.py",
+    "../Audio/lipsync_pe03.csv",
+    "../Audio/timeline_pe03.json"
+   ]
+  },
+  {
+   "id": "Sh05",
+   "script": "shots/render_sh05.py",
+   "start_frame": 787,
+   "end_frame": 922,
+   "hash_inputs": [
+    "../../../Serial-Section-B/01-Tanda-Tangan-Hari-Jumat/Part-01/Blender/sb01_core.py",
+    "set_e03.py",
+    "../Audio/lipsync_pe03.csv",
+    "../Audio/timeline_pe03.json"
+   ]
+  },
+  {
+   "id": "Sh06",
+   "script": "shots/render_sh06.py",
+   "start_frame": 923,
+   "end_frame": 1120,
+   "hash_inputs": [
+    "../../../Serial-Section-B/01-Tanda-Tangan-Hari-Jumat/Part-01/Blender/sb01_core.py",
+    "set_e03.py",
+    "../Audio/lipsync_pe03.csv",
+    "../Audio/timeline_pe03.json"
+   ]
+  },
+  {
+   "id": "Sh07",
+   "script": "shots/render_sh07.py",
+   "start_frame": 1121,
+   "end_frame": 1237,
+   "hash_inputs": [
+    "../../../Serial-Section-B/01-Tanda-Tangan-Hari-Jumat/Part-01/Blender/sb01_core.py",
+    "set_e03.py",
+    "../Audio/lipsync_pe03.csv",
+    "../Audio/timeline_pe03.json"
+   ]
+  },
+  {
+   "id": "Sh08",
+   "script": "shots/render_sh08.py",
+   "start_frame": 1238,
+   "end_frame": 1385,
+   "hash_inputs": [
+    "../../../Serial-Section-B/01-Tanda-Tangan-Hari-Jumat/Part-01/Blender/sb01_core.py",
+    "set_e03.py",
+    "../Audio/lipsync_pe03.csv",
+    "../Audio/timeline_pe03.json"
+   ]
+  }
+ ]
+}

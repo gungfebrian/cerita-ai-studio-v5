@@ -1,0 +1,53 @@
+{
+ "berkas": "SB01_P01_JanganHentikanOrangSerakah_V62_FINAL_HD.mp4",
+ "ukuran": "1080x1920",
+ "fps": "24/1",
+ "frame": 2098,
+ "target": 2098,
+ "durasi_video": 87.416667,
+ "durasi_audio": 87.416667,
+ "lufs": -15.1,
+ "puncak_dbtp": -2.5,
+ "geser_audio_ms": 5.0,
+ "sinkron_mulut": 0.6,
+ "mulut_terbuka_saat_narator": 0,
+ "frame_gelap": [],
+ "frame_beku": 0,
+ "beku_contoh": [],
+ "loncat_terang": [
+  [
+   25.3,
+   1401
+  ],
+  [
+   19.1,
+   479
+  ],
+  [
+   17.3,
+   931
+  ],
+  [
+   14.3,
+   932
+  ],
+  [
+   12.8,
+   935
+  ],
+  [
+   11.7,
+   933
+  ],
+  [
+   8.7,
+   936
+  ],
+  [
+   8.4,
+   937
+  ]
+ ],
+ "subtitle": 48,
+ "gagal": []
+}

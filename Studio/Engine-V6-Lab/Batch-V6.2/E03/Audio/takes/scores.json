@@ -1,0 +1,2502 @@
+{
+ "L01": [
+  {
+   "take": "L01_s11",
+   "cov": 1.0,
+   "dur": 4.32,
+   "syl": 4.9,
+   "f0": 138,
+   "nada": 2.6,
+   "jeda": 0.45,
+   "heard": "Apaan lagi dah, Bang Sat, jam tiga sore tanah segala nelpon.",
+   "words": [
+    {
+     "word": "Apaan",
+     "s": -0.1,
+     "e": 0.44
+    },
+    {
+     "word": "lagi",
+     "s": 0.44,
+     "e": 0.68
+    },
+    {
+     "word": "dah,",
+     "s": 0.68,
+     "e": 0.92
+    },
+    {
+     "word": "Bang",
+     "s": 1.26,
+     "e": 1.42
+    },
+    {
+     "word": "Sat,",
+     "s": 1.42,
+     "e": 1.7
+    },
+    {
+     "word": "jam",
+     "s": 2.12,
+     "e": 2.4
+    },
+    {
+     "word": "tiga",
+     "s": 2.4,
+     "e": 2.68
+    },
+    {
+     "word": "sore",
+     "s": 2.68,
+     "e": 2.94
+    },
+    {
+     "word": "tanah",
+     "s": 2.94,
+     "e": 3.32
+    },
+    {
+     "word": "segala",
+     "s": 3.32,
+     "e": 3.68
+    },
+    {
+     "word": "nelpon.",
+     "s": 3.68,
+     "e": 4.14
+    }
+   ]
+  },
+  {
+   "take": "L01_s22",
+   "cov": 1.0,
+   "dur": 4.32,
+   "syl": 4.9,
+   "f0": 133,
+   "nada": 2.2,
+   "jeda": 0.4,
+   "heard": "Apaan lagi dah, bangsat? Jam tiga sore tanah segala nelpon.",
+   "words": [
+    {
+     "word": "Apaan",
+     "s": -0.1,
+     "e": 0.44
+    },
+    {
+     "word": "lagi",
+     "s": 0.44,
+     "e": 0.7
+    },
+    {
+     "word": "dah,",
+     "s": 0.7,
+     "e": 0.96
+    },
+    {
+     "word": "bangsat?",
+     "s": 1.26,
+     "e": 1.74
+    },
+    {
+     "word": "Jam",
+     "s": 2.02,
+     "e": 2.34
+    },
+    {
+     "word": "tiga",
+     "s": 2.34,
+     "e": 2.66
+    },
+    {
+     "word": "sore",
+     "s": 2.66,
+     "e": 2.92
+    },
+    {
+     "word": "tanah",
+     "s": 2.92,
+     "e": 3.32
+    },
+    {
+     "word": "segala",
+     "s": 3.32,
+     "e": 3.7
+    },
+    {
+     "word": "nelpon.",
+     "s": 3.7,
+     "e": 4.18
+    }
+   ]
+  },
+  {
+   "take": "L01_s33",
+   "cov": 1.0,
+   "dur": 4.16,
+   "syl": 5.1,
+   "f0": 128,
+   "nada": 2.9,
+   "jeda": 0.36,
+   "heard": "Apaan lagi dah, bangsat, jam 3 sore tanah segala nelpon.",
+   "words": [
+    {
+     "word": "Apaan",
+     "s": -0.1,
+     "e": 0.36
+    },
+    {
+     "word": "lagi",
+     "s": 0.36,
+     "e": 0.58
+    },
+    {
+     "word": "dah,",
+     "s": 0.58,
+     "e": 0.82
+    },
+    {
+     "word": "bangsat,",
+     "s": 1.06,
+     "e": 1.48
+    },
+    {
+     "word": "jam",
+     "s": 1.88,
+     "e": 2.1
+    },
+    {
+     "word": "3",
+     "s": 2.1,
+     "e": 2.32
+    },
+    {
+     "word": "sore",
+     "s": 2.32,
+     "e": 2.62
+    },
+    {
+     "word": "tanah",
+     "s": 2.62,
+     "e": 3.04
+    },
+    {
+     "word": "segala",
+     "s": 3.04,
+     "e": 3.42
+    },
+    {
+     "word": "nelpon.",
+     "s": 3.42,
+     "e": 3.94
+    }
+   ]
+  }
+ ],
+ "L02": [
+  {
+   "take": "L02_s11",
+   "cov": 1.0,
+   "dur": 5.37,
+   "syl": 5.8,
+   "f0": 134,
+   "nada": 3.5,
+   "jeda": 0.42,
+   "heard": "Sep, tolongin gue, Sep. Bapak gue barusan kena air, sekarang dia becek gak bisa bangun.",
+   "words": [
+    {
+     "word": "Sep,",
+     "s": -0.1,
+     "e": 0.34
+    },
+    {
+     "word": "tolongin",
+     "s": 0.74,
+     "e": 1.24
+    },
+    {
+     "word": "gue,",
+     "s": 1.24,
+     "e": 1.44
+    },
+    {
+     "word": "Sep.",
+     "s": 1.64,
+     "e": 1.8
+    },
+    {
+     "word": "Bapak",
+     "s": 2.1,
+     "e": 2.48
+    },
+    {
+     "word": "gue",
+     "s": 2.48,
+     "e": 2.58
+    },
+    {
+     "word": "barusan",
+     "s": 2.58,
+     "e": 2.92
+    },
+    {
+     "word": "kena",
+     "s": 2.92,
+     "e": 3.12
+    },
+    {
+     "word": "air,",
+     "s": 3.12,
+     "e": 3.38
+    },
+    {
+     "word": "sekarang",
+     "s": 3.62,
+     "e": 4.0
+    },
+    {
+     "word": "dia",
+     "s": 4.0,
+     "e": 4.2
+    },
+    {
+     "word": "becek",
+     "s": 4.2,
+     "e": 4.48
+    },
+    {
+     "word": "gak",
+     "s": 4.48,
+     "e": 4.62
+    },
+    {
+     "word": "bisa",
+     "s": 4.62,
+     "e": 4.84
+    },
+    {
+     "word": "bangun.",
+     "s": 4.84,
+     "e": 5.18
+    }
+   ]
+  },
+  {
+   "take": "L02_s22",
+   "cov": 1.0,
+   "dur": 4.96,
+   "syl": 6.3,
+   "f0": 108,
+   "nada": 2.1,
+   "jeda": 0.37,
+   "heard": "Sep, tolongin gue, Sep. Bapak gue barusan kena air. Sekarang dia becek gak bisa bangun.",
+   "words": [
+    {
+     "word": "Sep,",
+     "s": -0.1,
+     "e": 0.24
+    },
+    {
+     "word": "tolongin",
+     "s": 0.54,
+     "e": 0.88
+    },
+    {
+     "word": "gue,",
+     "s": 0.88,
+     "e": 1.06
+    },
+    {
+     "word": "Sep.",
+     "s": 1.18,
+     "e": 1.3
+    },
+    {
+     "word": "Bapak",
+     "s": 1.58,
+     "e": 2.0
+    },
+    {
+     "word": "gue",
+     "s": 2.0,
+     "e": 2.12
+    },
+    {
+     "word": "barusan",
+     "s": 2.12,
+     "e": 2.5
+    },
+    {
+     "word": "kena",
+     "s": 2.5,
+     "e": 2.74
+    },
+    {
+     "word": "air.",
+     "s": 2.74,
+     "e": 3.02
+    },
+    {
+     "word": "Sekarang",
+     "s": 3.22,
+     "e": 3.72
+    },
+    {
+     "word": "dia",
+     "s": 3.72,
+     "e": 3.88
+    },
+    {
+     "word": "becek",
+     "s": 3.88,
+     "e": 4.18
+    },
+    {
+     "word": "gak",
+     "s": 4.18,
+     "e": 4.3
+    },
+    {
+     "word": "bisa",
+     "s": 4.3,
+     "e": 4.5
+    },
+    {
+     "word": "bangun.",
+     "s": 4.5,
+     "e": 4.86
+    }
+   ]
+  },
+  {
+   "take": "L02_s33",
+   "cov": 1.0,
+   "dur": 5.28,
+   "syl": 5.9,
+   "f0": 122,
+   "nada": 2.2,
+   "jeda": 0.32,
+   "heard": "Sep, tolongin gue, Sep. Bapak gue barusan kena air. Sekarang dia becek gak bisa bangun.",
+   "words": [
+    {
+     "word": "Sep,",
+     "s": -0.1,
+     "e": 0.28
+    },
+    {
+     "word": "tolongin",
+     "s": 0.52,
+     "e": 0.9
+    },
+    {
+     "word": "gue,",
+     "s": 0.9,
+     "e": 1.06
+    },
+    {
+     "word": "Sep.",
+     "s": 1.22,
+     "e": 1.34
+    },
+    {
+     "word": "Bapak",
+     "s": 1.6,
+     "e": 2.02
+    },
+    {
+     "word": "gue",
+     "s": 2.02,
+     "e": 2.18
+    },
+    {
+     "word": "barusan",
+     "s": 2.18,
+     "e": 2.56
+    },
+    {
+     "word": "kena",
+     "s": 2.56,
+     "e": 2.8
+    },
+    {
+     "word": "air.",
+     "s": 2.8,
+     "e": 3.08
+    },
+    {
+     "word": "Sekarang",
+     "s": 3.36,
+     "e": 3.84
+    },
+    {
+     "word": "dia",
+     "s": 3.84,
+     "e": 3.98
+    },
+    {
+     "word": "becek",
+     "s": 3.98,
+     "e": 4.34
+    },
+    {
+     "word": "gak",
+     "s": 4.34,
+     "e": 4.5
+    },
+    {
+     "word": "bisa",
+     "s": 4.5,
+     "e": 4.72
+    },
+    {
+     "word": "bangun.",
+     "s": 4.72,
+     "e": 5.08
+    }
+   ]
+  }
+ ],
+ "L03": [
+  {
+   "take": "L03_s11",
+   "cov": 0.93,
+   "dur": 5.56,
+   "syl": 6.9,
+   "f0": 126,
+   "nada": 3.1,
+   "jeda": 0.29,
+   "heard": "Anjir Sep, hujannya malah milih sepeda doang. Sekarang sepedanya meriang minta dikerokin pakai koin gopek.",
+   "words": [
+    {
+     "word": "Anjir",
+     "s": -0.1,
+     "e": 0.44
+    },
+    {
+     "word": "Sep,",
+     "s": 0.44,
+     "e": 0.62
+    },
+    {
+     "word": "hujannya",
+     "s": 0.92,
+     "e": 1.26
+    },
+    {
+     "word": "malah",
+     "s": 1.26,
+     "e": 1.54
+    },
+    {
+     "word": "milih",
+     "s": 1.54,
+     "e": 1.78
+    },
+    {
+     "word": "sepeda",
+     "s": 1.78,
+     "e": 2.1
+    },
+    {
+     "word": "doang.",
+     "s": 2.1,
+     "e": 2.38
+    },
+    {
+     "word": "Sekarang",
+     "s": 2.56,
+     "e": 3.06
+    },
+    {
+     "word": "sepedanya",
+     "s": 3.06,
+     "e": 3.5
+    },
+    {
+     "word": "meriang",
+     "s": 3.5,
+     "e": 3.82
+    },
+    {
+     "word": "minta",
+     "s": 3.82,
+     "e": 4.08
+    },
+    {
+     "word": "dikerokin",
+     "s": 4.08,
+     "e": 4.54
+    },
+    {
+     "word": "pakai",
+     "s": 4.54,
+     "e": 4.78
+    },
+    {
+     "word": "koin",
+     "s": 4.78,
+     "e": 5.1
+    },
+    {
+     "word": "gopek.",
+     "s": 5.1,
+     "e": 5.42
+    }
+   ]
+  },
+  {
+   "take": "L03_s22",
+   "cov": 0.93,
+   "dur": 6.4,
+   "syl": 6.0,
+   "f0": 125,
+   "nada": 3.0,
+   "jeda": 0.47,
+   "heard": "Anjir Sep, hujannya malah milih sepeda doang. Sekarang sepedanya meriang minta dikerokin pakai koin gopek.",
+   "words": [
+    {
+     "word": "Anjir",
+     "s": -0.1,
+     "e": 0.42
+    },
+    {
+     "word": "Sep,",
+     "s": 0.42,
+     "e": 0.6
+    },
+    {
+     "word": "hujannya",
+     "s": 1.04,
+     "e": 1.46
+    },
+    {
+     "word": "malah",
+     "s": 1.46,
+     "e": 1.8
+    },
+    {
+     "word": "milih",
+     "s": 1.8,
+     "e": 2.1
+    },
+    {
+     "word": "sepeda",
+     "s": 2.1,
+     "e": 2.48
+    },
+    {
+     "word": "doang.",
+     "s": 2.48,
+     "e": 2.8
+    },
+    {
+     "word": "Sekarang",
+     "s": 3.08,
+     "e": 3.7
+    },
+    {
+     "word": "sepedanya",
+     "s": 3.7,
+     "e": 4.2
+    },
+    {
+     "word": "meriang",
+     "s": 4.2,
+     "e": 4.56
+    },
+    {
+     "word": "minta",
+     "s": 4.56,
+     "e": 4.88
+    },
+    {
+     "word": "dikerokin",
+     "s": 4.88,
+     "e": 5.42
+    },
+    {
+     "word": "pakai",
+     "s": 5.42,
+     "e": 5.68
+    },
+    {
+     "word": "koin",
+     "s": 5.68,
+     "e": 6.0
+    },
+    {
+     "word": "gopek.",
+     "s": 6.0,
+     "e": 6.3
+    }
+   ]
+  },
+  {
+   "take": "L03_s33",
+   "cov": 0.93,
+   "dur": 5.92,
+   "syl": 6.5,
+   "f0": 123,
+   "nada": 1.9,
+   "jeda": 0.4,
+   "heard": "Anjir Sep, hujannya malah milih sepeda doang. Sekarang sepedanya meriang minta dikerokin pakai koin gopek.",
+   "words": [
+    {
+     "word": "Anjir",
+     "s": -0.1,
+     "e": 0.46
+    },
+    {
+     "word": "Sep,",
+     "s": 0.46,
+     "e": 0.68
+    },
+    {
+     "word": "hujannya",
+     "s": 1.04,
+     "e": 1.4
+    },
+    {
+     "word": "malah",
+     "s": 1.4,
+     "e": 1.7
+    },
+    {
+     "word": "milih",
+     "s": 1.7,
+     "e": 1.96
+    },
+    {
+     "word": "sepeda",
+     "s": 1.96,
+     "e": 2.3
+    },
+    {
+     "word": "doang.",
+     "s": 2.3,
+     "e": 2.62
+    },
+    {
+     "word": "Sekarang",
+     "s": 2.9,
+     "e": 3.46
+    },
+    {
+     "word": "sepedanya",
+     "s": 3.46,
+     "e": 3.94
+    },
+    {
+     "word": "meriang",
+     "s": 3.94,
+     "e": 4.24
+    },
+    {
+     "word": "minta",
+     "s": 4.24,
+     "e": 4.5
+    },
+    {
+     "word": "dikerokin",
+     "s": 4.5,
+     "e": 4.96
+    },
+    {
+     "word": "pakai",
+     "s": 4.96,
+     "e": 5.2
+    },
+    {
+     "word": "koin",
+     "s": 5.2,
+     "e": 5.48
+    },
+    {
+     "word": "gopek.",
+     "s": 5.48,
+     "e": 5.82
+    }
+   ]
+  }
+ ],
+ "L04": [
+  {
+   "take": "L04_s11",
+   "cov": 1.0,
+   "dur": 3.84,
+   "syl": 7.8,
+   "f0": 101,
+   "nada": 3.7,
+   "jeda": 0.0,
+   "heard": "Masalahnya makin runyam karena standar sepedanya belum makan nasi dari kemarin.",
+   "words": [
+    {
+     "word": "Masalahnya",
+     "s": -0.1,
+     "e": 0.48
+    },
+    {
+     "word": "makin",
+     "s": 0.48,
+     "e": 0.76
+    },
+    {
+     "word": "runyam",
+     "s": 0.76,
+     "e": 1.12
+    },
+    {
+     "word": "karena",
+     "s": 1.12,
+     "e": 1.38
+    },
+    {
+     "word": "standar",
+     "s": 1.38,
+     "e": 1.82
+    },
+    {
+     "word": "sepedanya",
+     "s": 1.82,
+     "e": 2.28
+    },
+    {
+     "word": "belum",
+     "s": 2.28,
+     "e": 2.48
+    },
+    {
+     "word": "makan",
+     "s": 2.48,
+     "e": 2.76
+    },
+    {
+     "word": "nasi",
+     "s": 2.76,
+     "e": 3.08
+    },
+    {
+     "word": "dari",
+     "s": 3.08,
+     "e": 3.26
+    },
+    {
+     "word": "kemarin.",
+     "s": 3.26,
+     "e": 3.72
+    }
+   ]
+  },
+  {
+   "take": "L04_s22",
+   "cov": 1.0,
+   "dur": 4.16,
+   "syl": 7.1,
+   "f0": 101,
+   "nada": 1.8,
+   "jeda": 0.27,
+   "heard": "Masalahnya makin runyam, karena standar sepedanya belum makan nasi dari kemarin.",
+   "words": [
+    {
+     "word": "Masalahnya",
+     "s": -0.1,
+     "e": 0.5
+    },
+    {
+     "word": "makin",
+     "s": 0.5,
+     "e": 0.8
+    },
+    {
+     "word": "runyam,",
+     "s": 0.8,
+     "e": 1.26
+    },
+    {
+     "word": "karena",
+     "s": 1.38,
+     "e": 1.72
+    },
+    {
+     "word": "standar",
+     "s": 1.72,
+     "e": 2.16
+    },
+    {
+     "word": "sepedanya",
+     "s": 2.16,
+     "e": 2.64
+    },
+    {
+     "word": "belum",
+     "s": 2.64,
+     "e": 2.84
+    },
+    {
+     "word": "makan",
+     "s": 2.84,
+     "e": 3.1
+    },
+    {
+     "word": "nasi",
+     "s": 3.1,
+     "e": 3.44
+    },
+    {
+     "word": "dari",
+     "s": 3.44,
+     "e": 3.6
+    },
+    {
+     "word": "kemarin.",
+     "s": 3.6,
+     "e": 4.04
+    }
+   ]
+  },
+  {
+   "take": "L04_s33",
+   "cov": 1.0,
+   "dur": 4.0,
+   "syl": 7.4,
+   "f0": 108,
+   "nada": 3.7,
+   "jeda": 0.29,
+   "heard": "Masalahnya makin runyam, karena standar sepedanya belum makan nasi dari kemarin.",
+   "words": [
+    {
+     "word": "Masalahnya",
+     "s": -0.1,
+     "e": 0.5
+    },
+    {
+     "word": "makin",
+     "s": 0.5,
+     "e": 0.78
+    },
+    {
+     "word": "runyam,",
+     "s": 0.78,
+     "e": 1.14
+    },
+    {
+     "word": "karena",
+     "s": 1.3,
+     "e": 1.6
+    },
+    {
+     "word": "standar",
+     "s": 1.6,
+     "e": 2.02
+    },
+    {
+     "word": "sepedanya",
+     "s": 2.02,
+     "e": 2.5
+    },
+    {
+     "word": "belum",
+     "s": 2.5,
+     "e": 2.76
+    },
+    {
+     "word": "makan",
+     "s": 2.76,
+     "e": 3.0
+    },
+    {
+     "word": "nasi",
+     "s": 3.0,
+     "e": 3.3
+    },
+    {
+     "word": "dari",
+     "s": 3.3,
+     "e": 3.46
+    },
+    {
+     "word": "kemarin.",
+     "s": 3.46,
+     "e": 3.88
+    }
+   ]
+  }
+ ],
+ "L05": [
+  {
+   "take": "L05_s11",
+   "cov": 0.9,
+   "dur": 7.5,
+   "syl": 6.2,
+   "f0": 110,
+   "nada": 3.0,
+   "jeda": 0.41,
+   "heard": "Walaupun begitu, Angin tetap memilih bahagia selalu. Padahal dia baru aja ketolak pinjol gara-gara KTP-nya ke bawah terbang.",
+   "words": [
+    {
+     "word": "Walaupun",
+     "s": -0.1,
+     "e": 0.44
+    },
+    {
+     "word": "begitu,",
+     "s": 0.44,
+     "e": 0.84
+    },
+    {
+     "word": "Angin",
+     "s": 1.04,
+     "e": 1.24
+    },
+    {
+     "word": "tetap",
+     "s": 1.24,
+     "e": 1.58
+    },
+    {
+     "word": "memilih",
+     "s": 1.58,
+     "e": 1.98
+    },
+    {
+     "word": "bahagia",
+     "s": 1.98,
+     "e": 2.42
+    },
+    {
+     "word": "selalu.",
+     "s": 2.42,
+     "e": 2.9
+    },
+    {
+     "word": "Padahal",
+     "s": 3.16,
+     "e": 3.76
+    },
+    {
+     "word": "dia",
+     "s": 3.76,
+     "e": 3.96
+    },
+    {
+     "word": "baru",
+     "s": 3.96,
+     "e": 4.22
+    },
+    {
+     "word": "aja",
+     "s": 4.22,
+     "e": 4.48
+    },
+    {
+     "word": "ketolak",
+     "s": 4.48,
+     "e": 4.94
+    },
+    {
+     "word": "pinjol",
+     "s": 4.94,
+     "e": 5.34
+    },
+    {
+     "word": "gara",
+     "s": 5.34,
+     "e": 5.6
+    },
+    {
+     "word": "-gara",
+     "s": 5.6,
+     "e": 5.86
+    },
+    {
+     "word": "KTP",
+     "s": 5.86,
+     "e": 6.28
+    },
+    {
+     "word": "-nya",
+     "s": 6.28,
+     "e": 6.48
+    },
+    {
+     "word": "ke",
+     "s": 6.48,
+     "e": 6.66
+    },
+    {
+     "word": "bawah",
+     "s": 6.66,
+     "e": 6.96
+    },
+    {
+     "word": "terbang.",
+     "s": 6.96,
+     "e": 7.3
+    }
+   ]
+  },
+  {
+   "take": "L05_s22",
+   "cov": 0.9,
+   "dur": 6.56,
+   "syl": 7.1,
+   "f0": 98,
+   "nada": 3.2,
+   "jeda": 0.45,
+   "heard": "Walaupun begitu, Angin tetap memilih bahagia selalu. Padahal dia baru aja ketolak pinjol gara-gara KTP-nya ke bawah terbang.",
+   "words": [
+    {
+     "word": "Walaupun",
+     "s": -0.1,
+     "e": 0.36
+    },
+    {
+     "word": "begitu,",
+     "s": 0.36,
+     "e": 0.74
+    },
+    {
+     "word": "Angin",
+     "s": 0.92,
+     "e": 1.12
+    },
+    {
+     "word": "tetap",
+     "s": 1.12,
+     "e": 1.4
+    },
+    {
+     "word": "memilih",
+     "s": 1.4,
+     "e": 1.78
+    },
+    {
+     "word": "bahagia",
+     "s": 1.78,
+     "e": 2.16
+    },
+    {
+     "word": "selalu.",
+     "s": 2.16,
+     "e": 2.6
+    },
+    {
+     "word": "Padahal",
+     "s": 2.86,
+     "e": 3.38
+    },
+    {
+     "word": "dia",
+     "s": 3.38,
+     "e": 3.56
+    },
+    {
+     "word": "baru",
+     "s": 3.56,
+     "e": 3.82
+    },
+    {
+     "word": "aja",
+     "s": 3.82,
+     "e": 4.04
+    },
+    {
+     "word": "ketolak",
+     "s": 4.04,
+     "e": 4.4
+    },
+    {
+     "word": "pinjol",
+     "s": 4.4,
+     "e": 4.8
+    },
+    {
+     "word": "gara",
+     "s": 4.8,
+     "e": 5.04
+    },
+    {
+     "word": "-gara",
+     "s": 5.04,
+     "e": 5.22
+    },
+    {
+     "word": "KTP",
+     "s": 5.22,
+     "e": 5.56
+    },
+    {
+     "word": "-nya",
+     "s": 5.56,
+     "e": 5.7
+    },
+    {
+     "word": "ke",
+     "s": 5.7,
+     "e": 5.86
+    },
+    {
+     "word": "bawah",
+     "s": 5.86,
+     "e": 6.08
+    },
+    {
+     "word": "terbang.",
+     "s": 6.08,
+     "e": 6.4
+    }
+   ]
+  },
+  {
+   "take": "L05_s33",
+   "cov": 0.9,
+   "dur": 7.36,
+   "syl": 6.3,
+   "f0": 103,
+   "nada": 3.2,
+   "jeda": 0.72,
+   "heard": "Walaupun begitu, angin tetap memilih bahagia selalu. Padahal dia baru aja ketolak pinjol gara-gara KTP-nya ke bawah terbang.",
+   "words": [
+    {
+     "word": "Walaupun",
+     "s": -0.1,
+     "e": 0.38
+    },
+    {
+     "word": "begitu,",
+     "s": 0.38,
+     "e": 0.76
+    },
+    {
+     "word": "angin",
+     "s": 1.24,
+     "e": 1.42
+    },
+    {
+     "word": "tetap",
+     "s": 1.42,
+     "e": 1.7
+    },
+    {
+     "word": "memilih",
+     "s": 1.7,
+     "e": 2.08
+    },
+    {
+     "word": "bahagia",
+     "s": 2.08,
+     "e": 2.48
+    },
+    {
+     "word": "selalu.",
+     "s": 2.48,
+     "e": 2.96
+    },
+    {
+     "word": "Padahal",
+     "s": 3.52,
+     "e": 4.08
+    },
+    {
+     "word": "dia",
+     "s": 4.08,
+     "e": 4.24
+    },
+    {
+     "word": "baru",
+     "s": 4.24,
+     "e": 4.5
+    },
+    {
+     "word": "aja",
+     "s": 4.5,
+     "e": 4.74
+    },
+    {
+     "word": "ketolak",
+     "s": 4.74,
+     "e": 5.12
+    },
+    {
+     "word": "pinjol",
+     "s": 5.12,
+     "e": 5.5
+    },
+    {
+     "word": "gara",
+     "s": 5.5,
+     "e": 5.74
+    },
+    {
+     "word": "-gara",
+     "s": 5.74,
+     "e": 5.96
+    },
+    {
+     "word": "KTP",
+     "s": 5.96,
+     "e": 6.34
+    },
+    {
+     "word": "-nya",
+     "s": 6.34,
+     "e": 6.52
+    },
+    {
+     "word": "ke",
+     "s": 6.52,
+     "e": 6.66
+    },
+    {
+     "word": "bawah",
+     "s": 6.66,
+     "e": 6.9
+    },
+    {
+     "word": "terbang.",
+     "s": 6.9,
+     "e": 7.2
+    }
+   ]
+  }
+ ],
+ "L06": [
+  {
+   "take": "L06_s11",
+   "cov": 1.0,
+   "dur": 6.67,
+   "syl": 5.3,
+   "f0": 129,
+   "nada": 3.8,
+   "jeda": 0.51,
+   "heard": "Buset sep, tanahnya makin tantrum. Kalau hari ini Kamis, besok Jumatnya mau ditaruh di mana? Kocak!",
+   "words": [
+    {
+     "word": "Buset",
+     "s": -0.1,
+     "e": 0.4
+    },
+    {
+     "word": "sep,",
+     "s": 0.4,
+     "e": 0.72
+    },
+    {
+     "word": "tanahnya",
+     "s": 0.92,
+     "e": 1.3
+    },
+    {
+     "word": "makin",
+     "s": 1.3,
+     "e": 1.6
+    },
+    {
+     "word": "tantrum.",
+     "s": 1.6,
+     "e": 2.02
+    },
+    {
+     "word": "Kalau",
+     "s": 2.34,
+     "e": 2.82
+    },
+    {
+     "word": "hari",
+     "s": 2.82,
+     "e": 3.04
+    },
+    {
+     "word": "ini",
+     "s": 3.04,
+     "e": 3.22
+    },
+    {
+     "word": "Kamis,",
+     "s": 3.22,
+     "e": 3.68
+    },
+    {
+     "word": "besok",
+     "s": 3.92,
+     "e": 4.38
+    },
+    {
+     "word": "Jumatnya",
+     "s": 4.38,
+     "e": 4.8
+    },
+    {
+     "word": "mau",
+     "s": 4.8,
+     "e": 5.0
+    },
+    {
+     "word": "ditaruh",
+     "s": 5.0,
+     "e": 5.3
+    },
+    {
+     "word": "di",
+     "s": 5.3,
+     "e": 5.42
+    },
+    {
+     "word": "mana?",
+     "s": 5.42,
+     "e": 5.66
+    },
+    {
+     "word": "Kocak!",
+     "s": 6.06,
+     "e": 6.56
+    }
+   ]
+  },
+  {
+   "take": "L06_s22",
+   "cov": 1.0,
+   "dur": 6.39,
+   "syl": 5.5,
+   "f0": 138,
+   "nada": 2.6,
+   "jeda": 0.36,
+   "heard": "Buset sep, tanahnya makin tantrum. Kalau hari ini Kamis, besok Jumatnya mau ditaruh di mana? Kocak?",
+   "words": [
+    {
+     "word": "Buset",
+     "s": -0.1,
+     "e": 0.34
+    },
+    {
+     "word": "sep,",
+     "s": 0.34,
+     "e": 0.64
+    },
+    {
+     "word": "tanahnya",
+     "s": 0.9,
+     "e": 1.28
+    },
+    {
+     "word": "makin",
+     "s": 1.28,
+     "e": 1.6
+    },
+    {
+     "word": "tantrum.",
+     "s": 1.6,
+     "e": 2.0
+    },
+    {
+     "word": "Kalau",
+     "s": 2.22,
+     "e": 2.58
+    },
+    {
+     "word": "hari",
+     "s": 2.58,
+     "e": 2.8
+    },
+    {
+     "word": "ini",
+     "s": 2.8,
+     "e": 2.96
+    },
+    {
+     "word": "Kamis,",
+     "s": 2.96,
+     "e": 3.4
+    },
+    {
+     "word": "besok",
+     "s": 3.64,
+     "e": 4.16
+    },
+    {
+     "word": "Jumatnya",
+     "s": 4.16,
+     "e": 4.56
+    },
+    {
+     "word": "mau",
+     "s": 4.56,
+     "e": 4.76
+    },
+    {
+     "word": "ditaruh",
+     "s": 4.76,
+     "e": 5.12
+    },
+    {
+     "word": "di",
+     "s": 5.12,
+     "e": 5.24
+    },
+    {
+     "word": "mana?",
+     "s": 5.24,
+     "e": 5.46
+    },
+    {
+     "word": "Kocak?",
+     "s": 5.78,
+     "e": 6.24
+    }
+   ]
+  },
+  {
+   "take": "L06_s33",
+   "cov": 1.0,
+   "dur": 6.88,
+   "syl": 5.1,
+   "f0": 145,
+   "nada": 2.8,
+   "jeda": 0.61,
+   "heard": "Buset, Sep. Tanahnya makin tantrum. Kalau hari ini Kamis, besok Jumatnya mau ditaruh di mana? Kocak.",
+   "words": [
+    {
+     "word": "Buset,",
+     "s": -0.1,
+     "e": 0.42
+    },
+    {
+     "word": "Sep.",
+     "s": 0.56,
+     "e": 0.68
+    },
+    {
+     "word": "Tanahnya",
+     "s": 1.18,
+     "e": 1.6
+    },
+    {
+     "word": "makin",
+     "s": 1.6,
+     "e": 1.94
+    },
+    {
+     "word": "tantrum.",
+     "s": 1.94,
+     "e": 2.4
+    },
+    {
+     "word": "Kalau",
+     "s": 2.74,
+     "e": 3.28
+    },
+    {
+     "word": "hari",
+     "s": 3.28,
+     "e": 3.5
+    },
+    {
+     "word": "ini",
+     "s": 3.5,
+     "e": 3.7
+    },
+    {
+     "word": "Kamis,",
+     "s": 3.7,
+     "e": 4.14
+    },
+    {
+     "word": "besok",
+     "s": 4.34,
+     "e": 4.82
+    },
+    {
+     "word": "Jumatnya",
+     "s": 4.82,
+     "e": 5.2
+    },
+    {
+     "word": "mau",
+     "s": 5.2,
+     "e": 5.38
+    },
+    {
+     "word": "ditaruh",
+     "s": 5.38,
+     "e": 5.7
+    },
+    {
+     "word": "di",
+     "s": 5.7,
+     "e": 5.82
+    },
+    {
+     "word": "mana?",
+     "s": 5.82,
+     "e": 6.02
+    },
+    {
+     "word": "Kocak.",
+     "s": 6.3,
+     "e": 6.78
+    }
+   ]
+  }
+ ],
+ "L07": [
+  {
+   "take": "L07_s11",
+   "cov": 1.0,
+   "dur": 4.75,
+   "syl": 5.5,
+   "f0": 137,
+   "nada": 1.8,
+   "jeda": 0.27,
+   "heard": "Santai dulu nggak sih, namanya juga air, kalau kering mah rengginang bangsat.",
+   "words": [
+    {
+     "word": "Santai",
+     "s": -0.1,
+     "e": 0.42
+    },
+    {
+     "word": "dulu",
+     "s": 0.42,
+     "e": 0.68
+    },
+    {
+     "word": "nggak",
+     "s": 0.68,
+     "e": 0.86
+    },
+    {
+     "word": "sih,",
+     "s": 0.86,
+     "e": 1.2
+    },
+    {
+     "word": "namanya",
+     "s": 1.46,
+     "e": 1.94
+    },
+    {
+     "word": "juga",
+     "s": 1.94,
+     "e": 2.18
+    },
+    {
+     "word": "air,",
+     "s": 2.18,
+     "e": 2.62
+    },
+    {
+     "word": "kalau",
+     "s": 2.88,
+     "e": 3.18
+    },
+    {
+     "word": "kering",
+     "s": 3.18,
+     "e": 3.48
+    },
+    {
+     "word": "mah",
+     "s": 3.48,
+     "e": 3.64
+    },
+    {
+     "word": "rengginang",
+     "s": 3.64,
+     "e": 4.12
+    },
+    {
+     "word": "bangsat.",
+     "s": 4.12,
+     "e": 4.64
+    }
+   ]
+  },
+  {
+   "take": "L07_s22",
+   "cov": 1.0,
+   "dur": 5.6,
+   "syl": 4.7,
+   "f0": 128,
+   "nada": 2.0,
+   "jeda": 0.46,
+   "heard": "Santai dulu gak sih? Namanya juga air. Kalau kering mah rengginang bangsat.",
+   "words": [
+    {
+     "word": "Santai",
+     "s": -0.1,
+     "e": 0.48
+    },
+    {
+     "word": "dulu",
+     "s": 0.48,
+     "e": 0.78
+    },
+    {
+     "word": "gak",
+     "s": 0.78,
+     "e": 0.98
+    },
+    {
+     "word": "sih?",
+     "s": 0.98,
+     "e": 1.28
+    },
+    {
+     "word": "Namanya",
+     "s": 1.76,
+     "e": 2.4
+    },
+    {
+     "word": "juga",
+     "s": 2.4,
+     "e": 2.7
+    },
+    {
+     "word": "air.",
+     "s": 2.7,
+     "e": 3.16
+    },
+    {
+     "word": "Kalau",
+     "s": 3.46,
+     "e": 3.84
+    },
+    {
+     "word": "kering",
+     "s": 3.84,
+     "e": 4.18
+    },
+    {
+     "word": "mah",
+     "s": 4.18,
+     "e": 4.38
+    },
+    {
+     "word": "rengginang",
+     "s": 4.38,
+     "e": 4.98
+    },
+    {
+     "word": "bangsat.",
+     "s": 4.98,
+     "e": 5.56
+    }
+   ]
+  },
+  {
+   "take": "L07_s33",
+   "cov": 1.0,
+   "dur": 5.28,
+   "syl": 5.0,
+   "f0": 134,
+   "nada": 2.5,
+   "jeda": 0.43,
+   "heard": "Santai dulu gak sih? Namanya juga air, kalau kering mah rengginang. Bangsat.",
+   "words": [
+    {
+     "word": "Santai",
+     "s": -0.1,
+     "e": 0.4
+    },
+    {
+     "word": "dulu",
+     "s": 0.4,
+     "e": 0.64
+    },
+    {
+     "word": "gak",
+     "s": 0.64,
+     "e": 0.82
+    },
+    {
+     "word": "sih?",
+     "s": 0.82,
+     "e": 1.08
+    },
+    {
+     "word": "Namanya",
+     "s": 1.4,
+     "e": 2.0
+    },
+    {
+     "word": "juga",
+     "s": 2.0,
+     "e": 2.24
+    },
+    {
+     "word": "air,",
+     "s": 2.24,
+     "e": 2.64
+    },
+    {
+     "word": "kalau",
+     "s": 2.88,
+     "e": 3.3
+    },
+    {
+     "word": "kering",
+     "s": 3.3,
+     "e": 3.6
+    },
+    {
+     "word": "mah",
+     "s": 3.6,
+     "e": 3.76
+    },
+    {
+     "word": "rengginang.",
+     "s": 3.76,
+     "e": 4.28
+    },
+    {
+     "word": "Bangsat.",
+     "s": 4.64,
+     "e": 5.18
+    }
+   ]
+  }
+ ],
+ "L08": [
+  {
+   "take": "L08_s11",
+   "cov": 1.0,
+   "dur": 7.46,
+   "syl": 5.5,
+   "f0": 130,
+   "nada": 2.9,
+   "jeda": 0.73,
+   "heard": "Biarkan sepeda tetap ilmu padi. Karena kalau Jumat digeser ke Selasa, kasihan Galon belum bayar kosan. Paham?",
+   "words": [
+    {
+     "word": "Biarkan",
+     "s": -0.1,
+     "e": 0.4
+    },
+    {
+     "word": "sepeda",
+     "s": 0.4,
+     "e": 0.84
+    },
+    {
+     "word": "tetap",
+     "s": 0.84,
+     "e": 1.12
+    },
+    {
+     "word": "ilmu",
+     "s": 1.12,
+     "e": 1.4
+    },
+    {
+     "word": "padi.",
+     "s": 1.4,
+     "e": 1.72
+    },
+    {
+     "word": "Karena",
+     "s": 1.94,
+     "e": 2.42
+    },
+    {
+     "word": "kalau",
+     "s": 2.42,
+     "e": 2.66
+    },
+    {
+     "word": "Jumat",
+     "s": 2.66,
+     "e": 3.02
+    },
+    {
+     "word": "digeser",
+     "s": 3.02,
+     "e": 3.5
+    },
+    {
+     "word": "ke",
+     "s": 3.5,
+     "e": 3.6
+    },
+    {
+     "word": "Selasa,",
+     "s": 3.6,
+     "e": 4.02
+    },
+    {
+     "word": "kasihan",
+     "s": 4.56,
+     "e": 4.96
+    },
+    {
+     "word": "Galon",
+     "s": 4.96,
+     "e": 5.2
+    },
+    {
+     "word": "belum",
+     "s": 5.2,
+     "e": 5.4
+    },
+    {
+     "word": "bayar",
+     "s": 5.4,
+     "e": 5.72
+    },
+    {
+     "word": "kosan.",
+     "s": 5.72,
+     "e": 6.14
+    },
+    {
+     "word": "Paham?",
+     "s": 6.58,
+     "e": 7.26
+    }
+   ]
+  },
+  {
+   "take": "L08_s22",
+   "cov": 1.0,
+   "dur": 9.6,
+   "syl": 4.3,
+   "f0": 125,
+   "nada": 2.6,
+   "jeda": 1.11,
+   "heard": "Biarkan sepeda tetap ilmu padi. Karena kalau Jumat digeser ke Selasa, kasihan Galon belum bayar kosan. Paham?",
+   "words": [
+    {
+     "word": "Biarkan",
+     "s": -0.1,
+     "e": 0.46
+    },
+    {
+     "word": "sepeda",
+     "s": 0.46,
+     "e": 0.96
+    },
+    {
+     "word": "tetap",
+     "s": 0.96,
+     "e": 1.34
+    },
+    {
+     "word": "ilmu",
+     "s": 1.34,
+     "e": 1.7
+    },
+    {
+     "word": "padi.",
+     "s": 1.7,
+     "e": 2.04
+    },
+    {
+     "word": "Karena",
+     "s": 3.14,
+     "e": 3.56
+    },
+    {
+     "word": "kalau",
+     "s": 3.56,
+     "e": 3.86
+    },
+    {
+     "word": "Jumat",
+     "s": 3.86,
+     "e": 4.28
+    },
+    {
+     "word": "digeser",
+     "s": 4.28,
+     "e": 4.78
+    },
+    {
+     "word": "ke",
+     "s": 4.78,
+     "e": 4.92
+    },
+    {
+     "word": "Selasa,",
+     "s": 4.92,
+     "e": 5.4
+    },
+    {
+     "word": "kasihan",
+     "s": 5.94,
+     "e": 6.38
+    },
+    {
+     "word": "Galon",
+     "s": 6.38,
+     "e": 6.72
+    },
+    {
+     "word": "belum",
+     "s": 6.72,
+     "e": 7.02
+    },
+    {
+     "word": "bayar",
+     "s": 7.02,
+     "e": 7.38
+    },
+    {
+     "word": "kosan.",
+     "s": 7.38,
+     "e": 7.86
+    },
+    {
+     "word": "Paham?",
+     "s": 8.56,
+     "e": 9.4
+    }
+   ]
+  },
+  {
+   "take": "L08_s33",
+   "cov": 1.0,
+   "dur": 7.84,
+   "syl": 5.3,
+   "f0": 131,
+   "nada": 2.8,
+   "jeda": 0.66,
+   "heard": "Biarkan sepeda tetap ilmu padi. Karena kalau Jumat digeser ke Selasa, kasihan Galon belum bayar kosan. Paham?",
+   "words": [
+    {
+     "word": "Biarkan",
+     "s": -0.1,
+     "e": 0.42
+    },
+    {
+     "word": "sepeda",
+     "s": 0.42,
+     "e": 0.9
+    },
+    {
+     "word": "tetap",
+     "s": 0.9,
+     "e": 1.2
+    },
+    {
+     "word": "ilmu",
+     "s": 1.2,
+     "e": 1.54
+    },
+    {
+     "word": "padi.",
+     "s": 1.54,
+     "e": 1.88
+    },
+    {
+     "word": "Karena",
+     "s": 2.22,
+     "e": 2.88
+    },
+    {
+     "word": "kalau",
+     "s": 2.88,
+     "e": 3.14
+    },
+    {
+     "word": "Jumat",
+     "s": 3.14,
+     "e": 3.5
+    },
+    {
+     "word": "digeser",
+     "s": 3.5,
+     "e": 3.94
+    },
+    {
+     "word": "ke",
+     "s": 3.94,
+     "e": 4.06
+    },
+    {
+     "word": "Selasa,",
+     "s": 4.06,
+     "e": 4.5
+    },
+    {
+     "word": "kasihan",
+     "s": 5.02,
+     "e": 5.42
+    },
+    {
+     "word": "Galon",
+     "s": 5.42,
+     "e": 5.66
+    },
+    {
+     "word": "belum",
+     "s": 5.66,
+     "e": 5.9
+    },
+    {
+     "word": "bayar",
+     "s": 5.9,
+     "e": 6.22
+    },
+    {
+     "word": "kosan.",
+     "s": 6.22,
+     "e": 6.68
+    },
+    {
+     "word": "Paham?",
+     "s": 7.08,
+     "e": 7.68
+    }
+   ]
+  }
+ ],
+ "L09": [
+  {
+   "take": "L09_s11",
+   "cov": 1.0,
+   "dur": 4.77,
+   "syl": 5.1,
+   "f0": 109,
+   "nada": 2.5,
+   "jeda": 0.48,
+   "heard": "Anjing, gue gak ngerti maksudnya. Tapi menyala banget kata-kata lo, Sep.",
+   "words": [
+    {
+     "word": "Anjing,",
+     "s": -0.1,
+     "e": 0.48
+    },
+    {
+     "word": "gue",
+     "s": 1.02,
+     "e": 1.18
+    },
+    {
+     "word": "gak",
+     "s": 1.18,
+     "e": 1.32
+    },
+    {
+     "word": "ngerti",
+     "s": 1.32,
+     "e": 1.74
+    },
+    {
+     "word": "maksudnya.",
+     "s": 1.74,
+     "e": 2.3
+    },
+    {
+     "word": "Tapi",
+     "s": 2.56,
+     "e": 3.04
+    },
+    {
+     "word": "menyala",
+     "s": 3.04,
+     "e": 3.44
+    },
+    {
+     "word": "banget",
+     "s": 3.44,
+     "e": 3.72
+    },
+    {
+     "word": "kata",
+     "s": 3.72,
+     "e": 4.0
+    },
+    {
+     "word": "-kata",
+     "s": 4.0,
+     "e": 4.24
+    },
+    {
+     "word": "lo,",
+     "s": 4.24,
+     "e": 4.42
+    },
+    {
+     "word": "Sep.",
+     "s": 4.54,
+     "e": 4.64
+    }
+   ]
+  },
+  {
+   "take": "L09_s22",
+   "cov": 1.0,
+   "dur": 4.74,
+   "syl": 5.1,
+   "f0": 116,
+   "nada": 3.1,
+   "jeda": 0.46,
+   "heard": "Anjing, gue gak ngerti maksudnya. Tapi menyala banget kata-kata lo, Sep.",
+   "words": [
+    {
+     "word": "Anjing,",
+     "s": -0.1,
+     "e": 0.4
+    },
+    {
+     "word": "gue",
+     "s": 0.98,
+     "e": 1.12
+    },
+    {
+     "word": "gak",
+     "s": 1.12,
+     "e": 1.26
+    },
+    {
+     "word": "ngerti",
+     "s": 1.26,
+     "e": 1.62
+    },
+    {
+     "word": "maksudnya.",
+     "s": 1.62,
+     "e": 2.16
+    },
+    {
+     "word": "Tapi",
+     "s": 2.4,
+     "e": 2.88
+    },
+    {
+     "word": "menyala",
+     "s": 2.88,
+     "e": 3.26
+    },
+    {
+     "word": "banget",
+     "s": 3.26,
+     "e": 3.6
+    },
+    {
+     "word": "kata",
+     "s": 3.6,
+     "e": 3.9
+    },
+    {
+     "word": "-kata",
+     "s": 3.9,
+     "e": 4.18
+    },
+    {
+     "word": "lo,",
+     "s": 4.18,
+     "e": 4.4
+    },
+    {
+     "word": "Sep.",
+     "s": 4.52,
+     "e": 4.62
+    }
+   ]
+  },
+  {
+   "take": "L09_s33",
+   "cov": 0.92,
+   "dur": 5.24,
+   "syl": 4.6,
+   "f0": 129,
+   "nada": 3.1,
+   "jeda": 0.5,
+   "heard": "Anjing, gue gak ngerti maksudnya. Tapi menyala banget kata-kata lo, Seth.",
+   "words": [
+    {
+     "word": "Anjing,",
+     "s": -0.1,
+     "e": 0.54
+    },
+    {
+     "word": "gue",
+     "s": 0.92,
+     "e": 1.14
+    },
+    {
+     "word": "gak",
+     "s": 1.14,
+     "e": 1.3
+    },
+    {
+     "word": "ngerti",
+     "s": 1.3,
+     "e": 1.72
+    },
+    {
+     "word": "maksudnya.",
+     "s": 1.72,
+     "e": 2.28
+    },
+    {
+     "word": "Tapi",
+     "s": 2.48,
+     "e": 3.1
+    },
+    {
+     "word": "menyala",
+     "s": 3.1,
+     "e": 3.56
+    },
+    {
+     "word": "banget",
+     "s": 3.56,
+     "e": 3.86
+    },
+    {
+     "word": "kata",
+     "s": 3.86,
+     "e": 4.14
+    },
+    {
+     "word": "-kata",
+     "s": 4.14,
+     "e": 4.4
+    },
+    {
+     "word": "lo,",
+     "s": 4.4,
+     "e": 4.64
+    },
+    {
+     "word": "Seth.",
+     "s": 4.96,
+     "e": 5.14
+    }
+   ]
+  }
+ ],
+ "L10": [
+  {
+   "take": "L10_s11",
+   "cov": 1.0,
+   "dur": 5.25,
+   "syl": 6.4,
+   "f0": 101,
+   "nada": 1.9,
+   "jeda": 0.76,
+   "heard": "Makanya jangan tidur jam 3 sore habis kehujanan. Apalagi perut belum kemasukan nasi.",
+   "words": [
+    {
+     "word": "Makanya",
+     "s": -0.1,
+     "e": 0.32
+    },
+    {
+     "word": "jangan",
+     "s": 0.32,
+     "e": 0.54
+    },
+    {
+     "word": "tidur",
+     "s": 0.54,
+     "e": 0.92
+    },
+    {
+     "word": "jam",
+     "s": 0.92,
+     "e": 1.08
+    },
+    {
+     "word": "3",
+     "s": 1.08,
+     "e": 1.28
+    },
+    {
+     "word": "sore",
+     "s": 1.28,
+     "e": 1.62
+    },
+    {
+     "word": "habis",
+     "s": 1.62,
+     "e": 1.98
+    },
+    {
+     "word": "kehujanan.",
+     "s": 1.98,
+     "e": 2.46
+    },
+    {
+     "word": "Apalagi",
+     "s": 3.02,
+     "e": 3.7
+    },
+    {
+     "word": "perut",
+     "s": 3.7,
+     "e": 4.02
+    },
+    {
+     "word": "belum",
+     "s": 4.02,
+     "e": 4.22
+    },
+    {
+     "word": "kemasukan",
+     "s": 4.22,
+     "e": 4.72
+    },
+    {
+     "word": "nasi.",
+     "s": 4.72,
+     "e": 5.08
+    }
+   ]
+  },
+  {
+   "take": "L10_s22",
+   "cov": 1.0,
+   "dur": 4.8,
+   "syl": 7.0,
+   "f0": 111,
+   "nada": 2.7,
+   "jeda": 0.56,
+   "heard": "Makanya jangan tidur jam 3 sore habis kehujanan. Apalagi perut belum kemasukan nasi.",
+   "words": [
+    {
+     "word": "Makanya",
+     "s": -0.1,
+     "e": 0.34
+    },
+    {
+     "word": "jangan",
+     "s": 0.34,
+     "e": 0.54
+    },
+    {
+     "word": "tidur",
+     "s": 0.54,
+     "e": 0.9
+    },
+    {
+     "word": "jam",
+     "s": 0.9,
+     "e": 1.08
+    },
+    {
+     "word": "3",
+     "s": 1.08,
+     "e": 1.26
+    },
+    {
+     "word": "sore",
+     "s": 1.26,
+     "e": 1.54
+    },
+    {
+     "word": "habis",
+     "s": 1.54,
+     "e": 1.84
+    },
+    {
+     "word": "kehujanan.",
+     "s": 1.84,
+     "e": 2.36
+    },
+    {
+     "word": "Apalagi",
+     "s": 2.82,
+     "e": 3.38
+    },
+    {
+     "word": "perut",
+     "s": 3.38,
+     "e": 3.66
+    },
+    {
+     "word": "belum",
+     "s": 3.66,
+     "e": 3.84
+    },
+    {
+     "word": "kemasukan",
+     "s": 3.84,
+     "e": 4.32
+    },
+    {
+     "word": "nasi.",
+     "s": 4.32,
+     "e": 4.66
+    }
+   ]
+  },
+  {
+   "take": "L10_s33",
+   "cov": 1.0,
+   "dur": 4.86,
+   "syl": 6.9,
+   "f0": 119,
+   "nada": 3.1,
+   "jeda": 0.23,
+   "heard": "Makanya jangan tidur jam 3 sore habis kehujanan, apalagi perut belum kemasukan nasi.",
+   "words": [
+    {
+     "word": "Makanya",
+     "s": -0.1,
+     "e": 0.42
+    },
+    {
+     "word": "jangan",
+     "s": 0.42,
+     "e": 0.66
+    },
+    {
+     "word": "tidur",
+     "s": 0.66,
+     "e": 1.02
+    },
+    {
+     "word": "jam",
+     "s": 1.02,
+     "e": 1.22
+    },
+    {
+     "word": "3",
+     "s": 1.22,
+     "e": 1.44
+    },
+    {
+     "word": "sore",
+     "s": 1.44,
+     "e": 1.76
+    },
+    {
+     "word": "habis",
+     "s": 1.76,
+     "e": 2.1
+    },
+    {
+     "word": "kehujanan,",
+     "s": 2.1,
+     "e": 2.6
+    },
+    {
+     "word": "apalagi",
+     "s": 2.82,
+     "e": 3.34
+    },
+    {
+     "word": "perut",
+     "s": 3.34,
+     "e": 3.62
+    },
+    {
+     "word": "belum",
+     "s": 3.62,
+     "e": 3.86
+    },
+    {
+     "word": "kemasukan",
+     "s": 3.86,
+     "e": 4.38
+    },
+    {
+     "word": "nasi.",
+     "s": 4.38,
+     "e": 4.72
+    }
+   ]
+  }
+ ]
+}

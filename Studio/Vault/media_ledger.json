@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "studio_root": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI",
   "created_at": "2026-12-30T17:55:03+07:00",
-  "updated_at": "2026-12-30T17:56:16+07:00",
+  "updated_at": "2026-12-30T20:33:52+07:00",
   "entries": [
     {
       "id": "master_rig:c7e84138818d:0001",
@@ -1525,6 +1525,114 @@
       "size_bytes": 6358542,
       "source_mtime": "2026-12-29T05:42:22+07:00",
       "archived_at": "2026-12-30T17:55:04+07:00",
+      "drive_file_id": null,
+      "drive_uploaded_at": null
+    },
+    {
+      "id": "audio_master:7be0a2d9a2aa:0128",
+      "category": "audio_master",
+      "source_relpath": "Studio/Engine-V6-Lab/Batch-V6.2/E03/Audio/Asep_Ep3_master.wav",
+      "archive_relpath": "Studio/Vault/Immutable-Archive/2026-12-30/Audio__Asep_Ep3_master__7be0a2d9a2.wav",
+      "sha256": "7be0a2d9a2aaf0240ceda58e6ff142bfc2077ff0e72ea8a6717487691d6b450e",
+      "size_bytes": 16620044,
+      "source_mtime": "2026-12-30T18:31:25+07:00",
+      "archived_at": "2026-12-30T20:33:51+07:00",
+      "drive_file_id": null,
+      "drive_uploaded_at": null
+    },
+    {
+      "id": "audio_master:5cc6d40b4a21:0129",
+      "category": "audio_master",
+      "source_relpath": "Studio/Engine-V6-Lab/Batch-V6.2/E03/Audio/stems/dialog.wav",
+      "archive_relpath": "Studio/Vault/Immutable-Archive/2026-12-30/stems__dialog__5cc6d40b4a.wav",
+      "sha256": "5cc6d40b4a21e986523221bd5c68decdf25a4d7c2745e11adbadac28b0a4f569",
+      "size_bytes": 11080044,
+      "source_mtime": "2026-12-30T18:31:25+07:00",
+      "archived_at": "2026-12-30T20:33:51+07:00",
+      "drive_file_id": null,
+      "drive_uploaded_at": null
+    },
+    {
+      "id": "audio_master:d28592b39dbb:0130",
+      "category": "audio_master",
+      "source_relpath": "Studio/Engine-V6-Lab/Batch-V6.2/E03/keluar/dialog.wav",
+      "archive_relpath": "Studio/Vault/Immutable-Archive/2026-12-30/keluar__dialog__d28592b39d.wav",
+      "sha256": "d28592b39dbb8796adcba0abe3b7686b01cff0c872e05b5a186956b448a1a9eb",
+      "size_bytes": 22160088,
+      "source_mtime": "2026-12-30T18:33:08+07:00",
+      "archived_at": "2026-12-30T20:33:51+07:00",
+      "drive_file_id": null,
+      "drive_uploaded_at": null
+    },
+    {
+      "id": "audio_master:0be41ebb5c58:0131",
+      "category": "audio_master",
+      "source_relpath": "Studio/Engine-V6-Lab/Batch-V6.2/P02/suara/jangkar/bagas_ardi.wav",
+      "archive_relpath": "Studio/Vault/Immutable-Archive/2026-12-30/jangkar__bagas_ardi__0be41ebb5c.wav",
+      "sha256": "0be41ebb5c58ca08f931e7a9d2aed34e39b06526f7b72d63e0f954bf9bd13073",
+      "size_bytes": 718926,
+      "source_mtime": "2026-12-30T18:22:22+07:00",
+      "archived_at": "2026-12-30T20:33:51+07:00",
+      "drive_file_id": null,
+      "drive_uploaded_at": null
+    },
+    {
+      "id": "audio_master:ef6f65697022:0132",
+      "category": "audio_master",
+      "source_relpath": "Studio/Engine-V6-Lab/Batch-V6.2/P02/keluar/dialog.wav",
+      "archive_relpath": "Studio/Vault/Immutable-Archive/2026-12-30/keluar__dialog__ef6f656970.wav",
+      "sha256": "ef6f6569702287d5c071335c47402912a9e3a84e361a65e765cd3788926f429a",
+      "size_bytes": 32496088,
+      "source_mtime": "2026-12-30T19:56:46+07:00",
+      "archived_at": "2026-12-30T20:33:51+07:00",
+      "drive_file_id": null,
+      "drive_uploaded_at": null
+    },
+    {
+      "id": "audio_master:628dab205ff7:0133",
+      "category": "audio_master",
+      "source_relpath": "Studio/Engine-V6-Lab/Batch-V6.2/P03/keluar/dialog.wav",
+      "archive_relpath": "Studio/Vault/Immutable-Archive/2026-12-30/keluar__dialog__628dab205f.wav",
+      "sha256": "628dab205ff7285cfae7e0e172c90ac011437f21523242fe42ab12e46d18c282",
+      "size_bytes": 37312088,
+      "source_mtime": "2026-12-30T19:56:48+07:00",
+      "archived_at": "2026-12-30T20:33:51+07:00",
+      "drive_file_id": null,
+      "drive_uploaded_at": null
+    },
+    {
+      "id": "video:0fdece63ce7a:0134",
+      "category": "video",
+      "source_relpath": "Studio/Engine-V6-Lab/Batch-V6.2/FINAL-HD/SB01_P01_JanganHentikanOrangSerakah_V62_FINAL_HD.mp4",
+      "archive_relpath": "Studio/Vault/Immutable-Archive/2026-12-30/FINAL-HD__SB01_P01_JanganHentikanOrangSerakah_V62_FINAL_HD__0fdece63ce.mp4",
+      "sha256": "0fdece63ce7a4d44f29388bf10baf1a34668db5835506520fd5442eb62ea86f0",
+      "size_bytes": 104402829,
+      "source_mtime": "2026-12-30T20:33:49+07:00",
+      "archived_at": "2026-12-30T20:33:51+07:00",
+      "drive_file_id": null,
+      "drive_uploaded_at": null
+    },
+    {
+      "id": "video:0fdece63ce7a:0135",
+      "category": "video",
+      "source_relpath": "Studio/Engine-V6-Lab/Batch-V6.2/P01/keluar/SB01_P01_JanganHentikanOrangSerakah_V62_FINAL_HD.mp4",
+      "archive_relpath": "Studio/Vault/Immutable-Archive/2026-12-30/FINAL-HD__SB01_P01_JanganHentikanOrangSerakah_V62_FINAL_HD__0fdece63ce.mp4",
+      "sha256": "0fdece63ce7a4d44f29388bf10baf1a34668db5835506520fd5442eb62ea86f0",
+      "size_bytes": 104402829,
+      "source_mtime": "2026-12-30T20:33:49+07:00",
+      "archived_at": "2026-12-30T20:33:51+07:00",
+      "drive_file_id": null,
+      "drive_uploaded_at": null
+    },
+    {
+      "id": "audio_master:ab38a875b32b:0136",
+      "category": "audio_master",
+      "source_relpath": "Studio/Engine-V6-Lab/Batch-V6.2/P01/keluar/dialog.wav",
+      "archive_relpath": "Studio/Vault/Immutable-Archive/2026-12-30/keluar__dialog__ab38a875b3.wav",
+      "sha256": "ab38a875b32bc09aa5f5278b839ff4448e3c4288b6c5438c039b652984b19e9d",
+      "size_bytes": 33568088,
+      "source_mtime": "2026-12-30T18:29:44+07:00",
+      "archived_at": "2026-12-30T20:33:51+07:00",
       "drive_file_id": null,
       "drive_uploaded_at": null
     }

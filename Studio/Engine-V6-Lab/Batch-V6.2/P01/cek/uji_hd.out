@@ -1,0 +1,11 @@
+test_gelas_bagas_tegak_di_tangan_dan_jauh_dari_meja (uji_v62.Gerak.test_gelas_bagas_tegak_di_tangan_dan_jauh_dari_meja) ... ok
+test_semua_shot_yang_dirakit_lolos (uji_v62.Hasil.test_semua_shot_yang_dirakit_lolos) ... ok
+test_pilihan_terukur_dan_bernada_pria (uji_v62.Suara.test_pilihan_terukur_dan_bernada_pria) ... ok
+test_ucapan_mengikuti_pilihan (uji_v62.Suara.test_ucapan_mengikuti_pilihan) ... ok
+test_kata_harus_cocok_dengan_ucapan (uji_v62.Subtitle.test_kata_harus_cocok_dengan_ucapan) ... ok
+test_urut_dan_tidak_bertumpuk (uji_v62.Subtitle.test_urut_dan_tidak_bertumpuk) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.002s
+
+OK

@@ -1,0 +1,102 @@
+[
+ {
+  "id": "L01",
+  "shot": "Sh01",
+  "speaker": "asep",
+  "instruct": "Suara pria muda Jakarta malas ngantuk agak serak menggerutu datar tapi santai",
+  "tts_text": "Apaan lagi dah, bangsat. Jam tiga sore tanah segala nelpon.",
+  "sub_id": "Apaan lagi dah, [b*ngsat]. / Jam tiga sore [tanah segala nelpon].",
+  "sub_en": "What now, damn it. Three in the afternoon and the literal ground is calling me.",
+  "pause": 0.12
+ },
+ {
+  "id": "L02",
+  "shot": "Sh01",
+  "speaker": "tanah",
+  "instruct": "Suara pria bapak-bapak panik gemetar hampir menangis lewat sambungan telepon",
+  "tts_text": "Sep, tolongin gue Sep! Bapak gue barusan kena air, sekarang dia becek nggak bisa bangun!",
+  "sub_id": "Tolongin gue, Sep! Bapak gue barusan [kena air], / sekarang dia becek nggak bisa bangun!",
+  "sub_en": "Help me Asep! My dad just got hit by water—now he's muddy and can't get up!",
+  "pause": 0.18
+ },
+ {
+  "id": "L03",
+  "shot": "Sh02",
+  "speaker": "dedi",
+  "instruct": "Suara pria muda Jakarta panik heboh melapor kejadian aneh",
+  "tts_text": "Anjir Sep, hujannya malah milih sepeda doang! Sekarang sepedanya meriang minta dikerokin pake koin gopek!",
+  "sub_id": "Anjir Sep, hujannya malah [milih sepeda doang]! / Sepedanya meriang minta dikerokin!",
+  "sub_en": "Bro, the rain singled out the bike! Now it's got the chills begging for a coin scrape!",
+  "pause": 0.15
+ },
+ {
+  "id": "L04",
+  "shot": "Sh02",
+  "speaker": "narator",
+  "instruct": "Suara narator thriller sangat serius berat seolah ini bencana nasional",
+  "tts_text": "Masalahnya makin runyam, karena standar sepedanya belum makan nasi dari kemarin.",
+  "sub_id": "Masalahnya makin runyam. Standar sepedanya / [belum makan nasi] dari kemarin.",
+  "sub_en": "Matters grew dire—the bike's kickstand hadn't had rice since yesterday.",
+  "pause": 0.2
+ },
+ {
+  "id": "L05",
+  "shot": "Sh03",
+  "speaker": "narator",
+  "instruct": "Suara narator pria hangat filosofis penuh rasa haru seperti film peraih piala",
+  "tts_text": "Walaupun begitu, angin tetap memilih bahagia selalu. Padahal dia baru aja ketolak pinjol gara-gara KTP-nya kebawa terbang.",
+  "sub_id": "Walaupun begitu, [angin tetap bahagia] selalu. / Padahal baru ketolak [pinjol] gara-gara KTP-nya terbang.",
+  "sub_en": "Even so, the wind stayed happy forever—despite getting rejected for a loan after its ID blew away.",
+  "pause": 0.22
+ },
+ {
+  "id": "L06",
+  "shot": "Sh04",
+  "speaker": "dedi",
+  "instruct": "Suara pria muda putus asa berteriak dramatis penuh emosi",
+  "tts_text": "Buset Sep, tanahnya makin tantrum! Kalau hari ini Kamis, besok Jumatnya mau ditaruh di mana, kocak?!",
+  "sub_id": "Kalau hari ini Kamis, terus besok / [Jumatnya mau ditaruh di mana], kocak?!",
+  "sub_en": "If today is Thursday, where the hell do we put Friday tomorrow?!",
+  "pause": 0.4
+ },
+ {
+  "id": "L07",
+  "shot": "Sh05",
+  "speaker": "asep",
+  "instruct": "Suara pria muda rendah, kalem, cool jamet tongkrongan, datar tapi sok bijak banget",
+  "tts_text": "Santai dulu nggak sih. Namanya juga air, kalau kering mah rengginang, bangsat.",
+  "sub_id": "Santai dulu nggak sih. Namanya juga air, / kalau kering mah [rengginang, b*ngsat].",
+  "sub_en": "Chill out first, bro. Water is water—if it's dry it's a cracker, damn it.",
+  "pause": 0.25
+ },
+ {
+  "id": "L08",
+  "shot": "Sh06",
+  "speaker": "asep",
+  "instruct": "Suara pria muda super cool, dalam, tenang berwibawa di atas dentuman musik",
+  "tts_text": "Biarkan sepeda tetap ilmu padi. Karena kalau Jumat digeser ke Selasa, kasihan galon belum bayar kosan. Paham?",
+  "sub_id": "Biarkan sepeda tetap [ilmu padi]. Kalau Jumat ke Selasa, / kasihan [galon belum bayar kosan]. Paham?",
+  "sub_en": "Let the bicycle stay humble. Move Friday to Tuesday and the water jug can't pay rent. Got it?",
+  "pause": 0.3
+ },
+ {
+  "id": "L09",
+  "shot": "Sh07",
+  "speaker": "dedi",
+  "instruct": "Suara pria muda berbisik takjub, terharu dan merinding kagum",
+  "tts_text": "Anjing. Gue nggak ngerti maksudnya, tapi menyala banget kata-kata lo, Sep.",
+  "sub_id": "[Anj*ng]. Gue nggak ngerti maksudnya, / tapi [menyala banget] kata-kata lo, Sep.",
+  "sub_en": "Damn. I understood zero percent of that, yet your words are straight fire, Asep.",
+  "pause": 0.22
+ },
+ {
+  "id": "L10",
+  "shot": "Sh08",
+  "speaker": "narator",
+  "instruct": "Suara narator pria datar dingin memberi peringatan serius",
+  "tts_text": "Makanya jangan tidur jam tiga sore habis kehujanan. Apalagi perut belum kemasukan nasi.",
+  "sub_id": "Jangan tidur [jam tiga sore] habis kehujanan. / Apalagi perut belum kemasukan nasi.",
+  "sub_en": "That's why you never nap at 3 PM after the rain—especially without rice in your belly.",
+  "pause": 0.35
+ }
+]

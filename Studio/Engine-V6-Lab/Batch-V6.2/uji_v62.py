@@ -17,7 +17,7 @@ class Subtitle(unittest.TestCase):
         c = get("cues.json")
         for a, b in zip(c, c[1:]): s.assertLess(a["start"], a["end"]); s.assertLessEqual(a["end"], b["start"]+1e-6)
     def test_kata_harus_cocok_dengan_ucapan(s):
-        src = (P/"audio.py").read_text(); ns = {"re": re}; i = src.index("def bersih"); exec(src[i:src.index("def baca_cues")], ns)
+        src = (B/"audio.py").read_text(); ns = {"re": re}; i = src.index("def bersih"); exec(src[i:src.index("def cues_naskah")], ns)
         kata = [dict(word=w, s=i*.5, e=i*.5+.4) for i, w in enumerate("CCTV depan sudah beres sejak bulan".split())]
         s.assertEqual(ns["potong_cue"](["[CCTV depan] sudah beres", "sejak bulan"], kata, 10), [10, 12])
         with s.assertRaises(ValueError): ns["potong_cue"](["CCTV depan"], kata, 10)
