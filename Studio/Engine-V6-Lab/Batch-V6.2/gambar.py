@@ -33,7 +33,7 @@ import sb01_core as core
 import sb01_set as stage
 sys.path[:0] = [str(KODE / EP), str(KODE)]
 import tata
-from bersama import akhir, cicil, gagang, halus, hemat, mata, tipis
+from bersama import akhir, cicil, gagang, halus, hemat, jembatan, mata, tipis, gerak
 
 TEX = [SERIES / "Blender/tex", *(SB / f"Part-0{i}/Blender/tex" for i in (1, 2))]
 core.texp = lambda f: str(next((d / f for d in TEX if (d / f).exists()), TEX[0] / f))
@@ -536,6 +536,7 @@ def workbench(sc):
 
 
 def run(s, upd, chars=(), objs=(), lights=(), cuts=(), props=(), last3d=None, post=None):
+    jembatan(ec.Bake, EP, NN)
     B = ec.Bake(s.f0, s.f1)
     if HD:
         for l in lights:
@@ -576,6 +577,8 @@ def run(s, upd, chars=(), objs=(), lights=(), cuts=(), props=(), last3d=None, po
     (CWD / "cek").mkdir(exist_ok=True)
     (CWD / f"cek/gerak_{NN}.json").write_text(json.dumps(fix.report(), indent=1))
     sc = s.sc
+    if os.environ.get("V62_GERAK"):
+        return gerak(sc, s.f0, s.f1, set(cuts))
     if HD:
         if os.environ.get("V62_KASAR") != "1":
             for c in chars:

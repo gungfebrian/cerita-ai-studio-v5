@@ -209,3 +209,93 @@ def hemat():
             kecil += 1
     bpy.data.orphans_purge(do_recursive=True)
     print(f"[HEMAT] mesh dipakai bersama={sama} peta 1K={kecil}")
+
+
+# Gerak patah satu frame bawaan skrip asli -> gerak mengalir. (episode, shot): [(rig, bagian, dari, sampai)], nomor frame episode.
+# bagian: "kepala" = kepala saja, "badan" = semua kecuali jari, "semua" = semua tulang.
+JEMBATAN = {
+    ("P01", "02"): [("RIG_Bagas", "kepala", 181, 192)],  # Om Aris mengangkat muka setelah tanda tangan
+    ("P02", "01"): [("RIG_BagasH", "badan", 6, 14), ("RIG_BagasH", "badan", 58, 67), ("RIG_BagasH", "badan", 67, 73), ("RIG_Bagas", "badan", 83, 92), ("RIG_Bagas", "badan", 92, 97)],  # menepuk bahu Damar
+    ("P02", "02"): [("RIG_Bagas", "badan", 430, 435)],  # sentakan badan tanpa alasan
+    ("P02", "03"): [("RIG_Bagas", "badan", 759, 766), ("RIG_Bagas", "badan", 767, 773)],  # tangan bergeser supaya jempol sampai ke tombol kirim
+    ("P03", "01"): [("RIG_Damar", "semua", 57, 69), ("RIG_Hendra", "semua", 57, 69)],  # berjalan lalu berhenti
+    ("P03", "05"): [("RIG_Damar", "kepala", 1148, 1160)],
+    ("P03", "06"): [("RIG_Bagas", "kepala", 1353, 1367)],
+    ("P03", "07"): [("RIG_Bagas.001", "semua", 1712, 1724), ("RIG_Bagas.002", "semua", 1712, 1724)],
+    ("E03", "02"): [("Arm_Dedi", "kepala", 297, 309), ("Arm_Dedi", "kepala", 334, 346)],
+}
+
+
+def jembatan(Bake, ep, nn, geser=0):
+    """Pasang di Bake.write: di dalam jendela, pose mengalir dari pose awal ke pose akhir jendela."""
+    daftar, asli = JEMBATAN.get((ep, nn), []), Bake.write
+
+    def campur(a, arr, i, j):
+        x, y = arr[i].copy(), arr[j].copy()
+        if a == "rotation_quaternion":
+            x, y = x / np.linalg.norm(x), y / np.linalg.norm(y)
+            y = -y if np.dot(x, y) < 0 else y
+        elif a == "rotation_euler":
+            y = x + (y - x + np.pi) % (2 * np.pi) - np.pi
+        for k in range(i + 1, j):
+            u = (k - i) / (j - i)
+            u = u * u * (3 - 2 * u)
+            v = x + (y - x) * u
+            if a == "rotation_quaternion":
+                th = math.acos(min(1.0, float(np.dot(x, y))))
+                v = v / np.linalg.norm(v) if th < 1e-4 else (math.sin((1 - u) * th) * x + math.sin(u * th) * y) / math.sin(th)
+            arr[k] = v
+
+    def write(s, cuts=()):
+        for (idb, path), (st, a, n, arr) in s.ch.items():
+            for rig, bagian, dari, sampai in daftar:
+                tulang = path.split('"')[1] if path.startswith("pose.bones") else ""
+                i, j = dari - geser - s.f0, sampai - geser - s.f0
+                if idb.name != rig or not tulang or i < 0 or j >= s.nf or (bagian == "kepala" and tulang != "head"):
+                    continue
+                if bagian == "badan" and not tulang.split(".")[0] in ("root", "hips", "spine", "chest", "neck", "head", "upperarm", "lowerarm", "wrist", "hand", "upperleg", "lowerleg", "foot", "toes"):
+                    continue
+                campur(a, arr, i, j)
+                s.jembatan = getattr(s, "jembatan", 0) + 1
+        if getattr(s, "jembatan", 0):
+            print(f"[TATA] gerak dihaluskan: {s.jembatan} kanal", flush=True)
+        return asli(s, cuts)
+
+    Bake.write = write
+
+
+def gerak(sc, f0, f1, cuts, geser=0):
+    """V62_GERAK=1: pindai kepala dan tangan semua tokoh tiap frame, laporkan lompatan yang bukan pergantian kamera. Tidak merender."""
+    from math import degrees
+    for o in bpy.data.objects:
+        if o.type == "MESH":
+            o.hide_viewport = True
+    rig = [o for o in bpy.data.objects if o.type == "ARMATURE" and "head" in o.pose.bones]
+    data = {}
+    for f in range(f0, f1 + 1):
+        sc.frame_set(f)
+        dg = bpy.context.evaluated_depsgraph_get()
+        for o in rig:
+            e = o.evaluated_get(dg)
+            for b in ("head", "chest", "hand.l", "hand.r", "wrist.l", "wrist.r"):
+                if b in e.pose.bones:
+                    m = e.matrix_world @ e.pose.bones[b].matrix
+                    data.setdefault((o.name, b), []).append((m.to_quaternion(), m.to_translation()))
+    n = 0
+    for (o, b), d in data.items():
+        put = [degrees(2 * math.acos(min(1, abs(x[0].dot(y[0]))))) for x, y in zip(d, d[1:])]
+        jrk = [(x[1] - y[1]).length for x, y in zip(d, d[1:])]
+        for i in range(len(put)):
+            f = f0 + i + 1
+            if f in cuts:
+                continue
+            w = lambda v: sorted(v[max(0, i - 5):i] + v[i + 1:i + 6])[-3:][0] if len(v) > 6 else 0
+            if (b == "head" and put[i] > 7 and put[i] > 2.5 * w(put)) or (b != "head" and jrk[i] > .05 and jrk[i] > 2.5 * w(jrk)):
+                n += 1
+                print(f"[LOMPAT] f{f + geser} {o} {b} {put[i]:.0f} derajat {jrk[i] * 100:.0f} cm")
+    for f in [int(x) - geser for x in os.environ["V62_GERAK"].split(",") if int(x) > 1]:  # deret angka di sekitar satu frame
+        for (o, b), d in data.items():
+            if b in ("head", "chest", "wrist.l", "wrist.r"):
+                r = range(max(0, f - f0 - 9), min(len(d) - 1, f - f0 + 9))
+                print(f"[LOMPAT] deret f{f + geser} {o} {b}", " ".join(f"{degrees(2 * math.acos(min(1, abs(d[i][0].dot(d[i + 1][0]))))):.0f}/{(d[i][1] - d[i + 1][1]).length * 100:.0f}" for i in r), "mulai", f0 + r[0] + 1 + geser)
+    print(f"[GERAK] {len(rig)} rig, {f1 - f0 + 1} frame, {n} lompatan", flush=True)

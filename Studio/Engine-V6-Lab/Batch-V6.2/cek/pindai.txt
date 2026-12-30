@@ -1,0 +1,21 @@
+## P01 Sh02 149-420
+[GERAK] 2 rig, 272 frame, 0 lompatan
+## P02 Sh01 1-187
+[GERAK] 4 rig, 187 frame, 0 lompatan
+## P02 Sh02 188-465
+[GERAK] 2 rig, 278 frame, 0 lompatan
+## P02 Sh03 466-773
+[GERAK] 2 rig, 308 frame, 0 lompatan
+## P03 Sh01 1-221
+[GERAK] 3 rig, 221 frame, 0 lompatan
+## P03 Sh05 1100-1307
+[GERAK] 2 rig, 208 frame, 0 lompatan
+## P03 Sh06 1308-1604
+[GERAK] 3 rig, 297 frame, 0 lompatan
+## P03 Sh07 1605-1745
+[GERAK] 3 rig, 141 frame, 0 lompatan
+## E03 Sh02 238-470
+[LOMPAT] f239 Arm_Dedi hand.r 2 derajat 19 cm
+[LOMPAT] f239 Arm_Dedi wrist.r 5 derajat 19 cm
+[GERAK] 1 rig, 233 frame, 2 lompatan
+{"backend": "libproc", "child_code": 0, "elapsed_s": 22.828, "exit_code": 0, "group_peak_mib": 1187.703, "interval_s": 0.5, "limit_mib": 2048.0, "max_live_processes": 3, "min_observed_free_gib": 75.552, "reserve_gib": 30.0, "samples": 46, "sigkill": false, "status": "completed", "timeout_s": 300.0, "timestamp_utc": "2026-12-30T13:48:21+00:00", "wait4_peak_mib": 1190.781}

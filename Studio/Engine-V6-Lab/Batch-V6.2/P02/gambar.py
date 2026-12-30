@@ -25,7 +25,7 @@ import sb01_core as core
 core.PART, core.PN = SB / "Part-02", "02"
 import set_p02 as v5
 import set_p03 as v5c
-from bersama import cicil, gagang, halus, kedip_v6
+from bersama import cicil, gagang, halus, jembatan, kedip_v6, gerak
 DAY, kelvin, light = v5.DAY, v5.kelvin, v5.light
 
 STILL = [int(x) for x in os.environ.get("V62_STILL", "").split(",") if x]
@@ -45,10 +45,15 @@ class Actor(ec.LibraryChar):
 
 ec.LibraryChar = Actor
 job["folder"] = str(CWD / "cek")
+jembatan(ec.Bake, "P02", NN, geser)
 sc, tracks, _, _, _, clear, stages = ec.bake_episode(job)
 (CWD / f"cek/gerak_{NN}.json").write_text(json.dumps(dict(kamera_ke_kepala_m=clear)))
 dekat = {w: round(max((r.get("miss", 0) for r in t if r), default=0) * 1000, 1) for w, t in tracks.items()}
 print(f"[TATA] Sh{NN} gerak siap {time.time() - T0:.1f} dtk, selisih kontak maks mm {dekat}, kamera ke kepala {clear}", flush=True)
+
+if os.environ.get("V62_GERAK"):
+    gerak(sc, 1, sc.frame_end, {c["from"] for c in cuts}, geser)
+    sys.exit(0)
 
 # ---- satu set per proses: yang memuat frame pertama yang belum ada ----
 where = lambda f: next(c for c in reversed(cuts) if c["from"] <= f)

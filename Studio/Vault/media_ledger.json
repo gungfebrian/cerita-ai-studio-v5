@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "studio_root": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI",
   "created_at": "2026-12-30T17:55:03+07:00",
-  "updated_at": "2026-12-30T20:37:48+07:00",
+  "updated_at": "2026-12-30T20:51:43+07:00",
   "entries": [
     {
       "id": "master_rig:c7e84138818d:0001",
@@ -1669,6 +1669,30 @@
       "size_bytes": 33568088,
       "source_mtime": "2026-12-30T20:35:38+07:00",
       "archived_at": "2026-12-30T20:37:47+07:00",
+      "drive_file_id": null,
+      "drive_uploaded_at": null
+    },
+    {
+      "id": "video:572657a3fc61:0140",
+      "category": "video",
+      "source_relpath": "Studio/Engine-V6-Lab/Batch-V6.2/FINAL-HD/SB01_P01_JanganHentikanOrangSerakah_V62_FINAL_HD.mp4",
+      "archive_relpath": "Studio/Vault/Immutable-Archive/2026-12-30/FINAL-HD__SB01_P01_JanganHentikanOrangSerakah_V62_FINAL_HD__572657a3fc.mp4",
+      "sha256": "572657a3fc61af10d8520ab0b6de7996eb1b9c6e530e695b97277e2550f4d01f",
+      "size_bytes": 104432148,
+      "source_mtime": "2026-12-30T20:51:40+07:00",
+      "archived_at": "2026-12-30T20:51:42+07:00",
+      "drive_file_id": null,
+      "drive_uploaded_at": null
+    },
+    {
+      "id": "video:572657a3fc61:0141",
+      "category": "video",
+      "source_relpath": "Studio/Engine-V6-Lab/Batch-V6.2/P01/keluar/SB01_P01_JanganHentikanOrangSerakah_V62_FINAL_HD.mp4",
+      "archive_relpath": "Studio/Vault/Immutable-Archive/2026-12-30/FINAL-HD__SB01_P01_JanganHentikanOrangSerakah_V62_FINAL_HD__572657a3fc.mp4",
+      "sha256": "572657a3fc61af10d8520ab0b6de7996eb1b9c6e530e695b97277e2550f4d01f",
+      "size_bytes": 104432148,
+      "source_mtime": "2026-12-30T20:51:40+07:00",
+      "archived_at": "2026-12-30T20:51:42+07:00",
       "drive_file_id": null,
       "drive_uploaded_at": null
     }
