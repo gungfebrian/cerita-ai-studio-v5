@@ -1,0 +1,1962 @@
+{
+ "L01": [
+  {
+   "take": "L01_s11",
+   "cov": 0.8,
+   "dur": 3.52,
+   "syl": 2.8,
+   "f0": 110,
+   "peak": 0.99,
+   "heard": "Dipannya parkir Bank 5.000",
+   "words": [
+    {
+     "word": "Dipannya",
+     "s": -0.1,
+     "e": 0.34
+    },
+    {
+     "word": "parkir",
+     "s": 0.34,
+     "e": 0.76
+    },
+    {
+     "word": "Bank",
+     "s": 0.76,
+     "e": 1.82
+    },
+    {
+     "word": "5",
+     "s": 1.82,
+     "e": 3.04
+    },
+    {
+     "word": ".000",
+     "s": 3.04,
+     "e": 3.36
+    }
+   ]
+  },
+  {
+   "take": "L01_s22",
+   "cov": 0.8,
+   "dur": 1.92,
+   "syl": 5.2,
+   "f0": 122,
+   "peak": 0.95,
+   "heard": "Dipannya parkir bank, 5.000.",
+   "words": [
+    {
+     "word": "Dipannya",
+     "s": -0.1,
+     "e": 0.34
+    },
+    {
+     "word": "parkir",
+     "s": 0.34,
+     "e": 0.74
+    },
+    {
+     "word": "bank,",
+     "s": 0.74,
+     "e": 0.94
+    },
+    {
+     "word": "5",
+     "s": 1.16,
+     "e": 1.52
+    },
+    {
+     "word": ".000.",
+     "s": 1.52,
+     "e": 1.76
+    }
+   ]
+  },
+  {
+   "take": "L01_s33",
+   "cov": 0.8,
+   "dur": 2.64,
+   "syl": 3.8,
+   "f0": 104,
+   "peak": 0.83,
+   "heard": "Dipannya parkir bank. 5.000.",
+   "words": [
+    {
+     "word": "Dipannya",
+     "s": -0.1,
+     "e": 0.3
+    },
+    {
+     "word": "parkir",
+     "s": 0.3,
+     "e": 0.62
+    },
+    {
+     "word": "bank.",
+     "s": 0.62,
+     "e": 0.82
+    },
+    {
+     "word": "5",
+     "s": 1.82,
+     "e": 2.18
+    },
+    {
+     "word": ".000.",
+     "s": 2.18,
+     "e": 2.4
+    }
+   ]
+  },
+  {
+   "take": "L01_s44",
+   "cov": 0.8,
+   "dur": 2.88,
+   "syl": 3.5,
+   "f0": 112,
+   "peak": 0.99,
+   "heard": "Dipanya Parkir Bank 5.000",
+   "words": [
+    {
+     "word": "Dipanya",
+     "s": -0.1,
+     "e": 0.34
+    },
+    {
+     "word": "Parkir",
+     "s": 0.34,
+     "e": 0.76
+    },
+    {
+     "word": "Bank",
+     "s": 0.76,
+     "e": 1.38
+    },
+    {
+     "word": "5",
+     "s": 1.38,
+     "e": 2.48
+    },
+    {
+     "word": ".000",
+     "s": 2.48,
+     "e": 2.76
+    }
+   ]
+  }
+ ],
+ "L02": [
+  {
+   "take": "L02_s11",
+   "cov": 1.0,
+   "dur": 2.24,
+   "syl": 4.0,
+   "f0": 119,
+   "peak": 0.63,
+   "heard": "Lah, tulisannya parkir gratis.",
+   "words": [
+    {
+     "word": "Lah,",
+     "s": -0.1,
+     "e": 0.34
+    },
+    {
+     "word": "tulisannya",
+     "s": 0.64,
+     "e": 1.1
+    },
+    {
+     "word": "parkir",
+     "s": 1.1,
+     "e": 1.48
+    },
+    {
+     "word": "gratis.",
+     "s": 1.48,
+     "e": 2.02
+    }
+   ]
+  },
+  {
+   "take": "L02_s22",
+   "cov": 1.0,
+   "dur": 2.16,
+   "syl": 4.2,
+   "f0": 142,
+   "peak": 0.44,
+   "heard": "Lah, tulisannya parkir gratis.",
+   "words": [
+    {
+     "word": "Lah,",
+     "s": -0.1,
+     "e": 0.24
+    },
+    {
+     "word": "tulisannya",
+     "s": 0.52,
+     "e": 1.02
+    },
+    {
+     "word": "parkir",
+     "s": 1.02,
+     "e": 1.4
+    },
+    {
+     "word": "gratis.",
+     "s": 1.4,
+     "e": 1.94
+    }
+   ]
+  },
+  {
+   "take": "L02_s33",
+   "cov": 1.0,
+   "dur": 2.06,
+   "syl": 4.4,
+   "f0": 120,
+   "peak": 0.62,
+   "heard": "Lah, tulisannya parkir gratis.",
+   "words": [
+    {
+     "word": "Lah,",
+     "s": -0.1,
+     "e": 0.24
+    },
+    {
+     "word": "tulisannya",
+     "s": 0.54,
+     "e": 0.98
+    },
+    {
+     "word": "parkir",
+     "s": 0.98,
+     "e": 1.36
+    },
+    {
+     "word": "gratis.",
+     "s": 1.36,
+     "e": 1.86
+    }
+   ]
+  },
+  {
+   "take": "L02_s44",
+   "cov": 1.0,
+   "dur": 2.08,
+   "syl": 4.3,
+   "f0": 133,
+   "peak": 0.63,
+   "heard": "Lah, tulisannya parkir gratis.",
+   "words": [
+    {
+     "word": "Lah,",
+     "s": -0.1,
+     "e": 0.24
+    },
+    {
+     "word": "tulisannya",
+     "s": 0.56,
+     "e": 1.0
+    },
+    {
+     "word": "parkir",
+     "s": 1.0,
+     "e": 1.36
+    },
+    {
+     "word": "gratis.",
+     "s": 1.36,
+     "e": 1.9
+    }
+   ]
+  }
+ ],
+ "L03": [
+  {
+   "take": "L03_s11",
+   "cov": 1.0,
+   "dur": 3.04,
+   "syl": 4.3,
+   "f0": 109,
+   "peak": 0.89,
+   "heard": "Itu tokonya. Motornya, 10.000.",
+   "words": [
+    {
+     "word": "Itu",
+     "s": -0.1,
+     "e": 0.2
+    },
+    {
+     "word": "tokonya.",
+     "s": 0.2,
+     "e": 0.64
+    },
+    {
+     "word": "Motornya,",
+     "s": 1.36,
+     "e": 2.04
+    },
+    {
+     "word": "10",
+     "s": 2.28,
+     "e": 2.62
+    },
+    {
+     "word": ".000.",
+     "s": 2.62,
+     "e": 2.88
+    }
+   ]
+  },
+  {
+   "take": "L03_s22",
+   "cov": 1.0,
+   "dur": 2.88,
+   "syl": 4.5,
+   "f0": 109,
+   "peak": 0.73,
+   "heard": "Itu tokonya. Motornya, 10.000.",
+   "words": [
+    {
+     "word": "Itu",
+     "s": -0.1,
+     "e": 0.18
+    },
+    {
+     "word": "tokonya.",
+     "s": 0.18,
+     "e": 0.58
+    },
+    {
+     "word": "Motornya,",
+     "s": 1.02,
+     "e": 1.7
+    },
+    {
+     "word": "10",
+     "s": 2.0,
+     "e": 2.4
+    },
+    {
+     "word": ".000.",
+     "s": 2.4,
+     "e": 2.68
+    }
+   ]
+  },
+  {
+   "take": "L03_s33",
+   "cov": 0.6,
+   "dur": 3.36,
+   "syl": 3.9,
+   "f0": 126,
+   "peak": 0.89,
+   "heard": "Itu tokonya. Motornya, Rp10.000.",
+   "words": [
+    {
+     "word": "Itu",
+     "s": -0.1,
+     "e": 0.2
+    },
+    {
+     "word": "tokonya.",
+     "s": 0.2,
+     "e": 0.66
+    },
+    {
+     "word": "Motornya,",
+     "s": 1.24,
+     "e": 2.08
+    },
+    {
+     "word": "Rp10",
+     "s": 2.34,
+     "e": 2.88
+    },
+    {
+     "word": ".000.",
+     "s": 2.88,
+     "e": 3.12
+    }
+   ]
+  },
+  {
+   "take": "L03_s44",
+   "cov": 1.0,
+   "dur": 3.66,
+   "syl": 3.6,
+   "f0": 115,
+   "peak": 0.89,
+   "heard": "Itu tokonya. Motornya? 10 ribu.",
+   "words": [
+    {
+     "word": "Itu",
+     "s": -0.1,
+     "e": 0.2
+    },
+    {
+     "word": "tokonya.",
+     "s": 0.2,
+     "e": 0.66
+    },
+    {
+     "word": "Motornya?",
+     "s": 1.16,
+     "e": 2.02
+    },
+    {
+     "word": "10",
+     "s": 2.44,
+     "e": 3.06
+    },
+    {
+     "word": "ribu.",
+     "s": 3.06,
+     "e": 3.44
+    }
+   ]
+  }
+ ],
+ "L04": [
+  {
+   "take": "L04_s11",
+   "cov": 1.0,
+   "dur": 1.07,
+   "syl": 5.6,
+   "f0": 145,
+   "peak": 0.77,
+   "heard": "cuma numpang lewat.",
+   "words": [
+    {
+     "word": "cuma",
+     "s": -0.1,
+     "e": 0.26
+    },
+    {
+     "word": "numpang",
+     "s": 0.26,
+     "e": 0.62
+    },
+    {
+     "word": "lewat.",
+     "s": 0.62,
+     "e": 0.94
+    }
+   ]
+  },
+  {
+   "take": "L04_s22",
+   "cov": 1.0,
+   "dur": 1.28,
+   "syl": 4.7,
+   "f0": 145,
+   "peak": 0.51,
+   "heard": "cuma numpang lewat.",
+   "words": [
+    {
+     "word": "cuma",
+     "s": -0.1,
+     "e": 0.26
+    },
+    {
+     "word": "numpang",
+     "s": 0.26,
+     "e": 0.82
+    },
+    {
+     "word": "lewat.",
+     "s": 0.82,
+     "e": 1.16
+    }
+   ]
+  },
+  {
+   "take": "L04_s33",
+   "cov": 1.0,
+   "dur": 1.28,
+   "syl": 4.7,
+   "f0": 121,
+   "peak": 0.55,
+   "heard": "cuma numpang lewat",
+   "words": [
+    {
+     "word": "cuma",
+     "s": -0.1,
+     "e": 0.32
+    },
+    {
+     "word": "numpang",
+     "s": 0.32,
+     "e": 0.78
+    },
+    {
+     "word": "lewat",
+     "s": 0.78,
+     "e": 1.18
+    }
+   ]
+  },
+  {
+   "take": "L04_s44",
+   "cov": 1.0,
+   "dur": 1.05,
+   "syl": 5.7,
+   "f0": 144,
+   "peak": 0.52,
+   "heard": "cuma numpang lewat.",
+   "words": [
+    {
+     "word": "cuma",
+     "s": -0.1,
+     "e": 0.24
+    },
+    {
+     "word": "numpang",
+     "s": 0.24,
+     "e": 0.6
+    },
+    {
+     "word": "lewat.",
+     "s": 0.6,
+     "e": 0.92
+    }
+   ]
+  }
+ ],
+ "L05": [
+  {
+   "take": "L05_s11",
+   "cov": 0.25,
+   "dur": 1.76,
+   "syl": 4.5,
+   "f0": 117,
+   "peak": 0.64,
+   "heard": "Lewat Rp20.000.",
+   "words": [
+    {
+     "word": "Lewat",
+     "s": -0.1,
+     "e": 0.4
+    },
+    {
+     "word": "Rp20",
+     "s": 0.4,
+     "e": 1.2
+    },
+    {
+     "word": ".000.",
+     "s": 1.2,
+     "e": 1.62
+    }
+   ]
+  },
+  {
+   "take": "L05_s22",
+   "cov": 0.0,
+   "dur": 1.4,
+   "syl": 5.7,
+   "f0": 145,
+   "peak": 0.61,
+   "heard": "Lawat Kepadran",
+   "words": [
+    {
+     "word": "Lawat",
+     "s": -0.1,
+     "e": 0.46
+    },
+    {
+     "word": "Kepadran",
+     "s": 0.46,
+     "e": 1.18
+    }
+   ]
+  },
+  {
+   "take": "L05_s33",
+   "cov": 0.17,
+   "dur": 2.6,
+   "syl": 3.1,
+   "f0": 131,
+   "peak": 0.65,
+   "heard": "Alawat dua pulsi in-downling-ga.",
+   "words": [
+    {
+     "word": "Alawat",
+     "s": -0.1,
+     "e": 0.7
+    },
+    {
+     "word": "dua",
+     "s": 0.7,
+     "e": 1.1
+    },
+    {
+     "word": "pulsi",
+     "s": 1.1,
+     "e": 1.76
+    },
+    {
+     "word": "in",
+     "s": 1.76,
+     "e": 1.86
+    },
+    {
+     "word": "-downling",
+     "s": 1.86,
+     "e": 2.26
+    },
+    {
+     "word": "-ga.",
+     "s": 2.26,
+     "e": 2.4
+    }
+   ]
+  },
+  {
+   "take": "L05_s44",
+   "cov": 1.0,
+   "dur": 1.92,
+   "syl": 4.2,
+   "f0": 120,
+   "peak": 0.51,
+   "heard": "Lewat 20 ribu.",
+   "words": [
+    {
+     "word": "Lewat",
+     "s": -0.1,
+     "e": 0.46
+    },
+    {
+     "word": "20",
+     "s": 0.46,
+     "e": 1.34
+    },
+    {
+     "word": "ribu.",
+     "s": 1.34,
+     "e": 1.88
+    }
+   ]
+  }
+ ],
+ "L06": [
+  {
+   "take": "L06_s11",
+   "cov": 0.25,
+   "dur": 1.6,
+   "syl": 5.0,
+   "f0": 144,
+   "peak": 0.89,
+   "heard": "Napas, Rp50.000.",
+   "words": [
+    {
+     "word": "Napas,",
+     "s": -0.1,
+     "e": 0.5
+    },
+    {
+     "word": "Rp50",
+     "s": 0.84,
+     "e": 1.14
+    },
+    {
+     "word": ".000.",
+     "s": 1.14,
+     "e": 1.4
+    }
+   ]
+  },
+  {
+   "take": "L06_s22",
+   "cov": 0.25,
+   "dur": 1.76,
+   "syl": 4.5,
+   "f0": 150,
+   "peak": 0.72,
+   "heard": "Napas, Rp50.000.",
+   "words": [
+    {
+     "word": "Napas,",
+     "s": -0.1,
+     "e": 0.48
+    },
+    {
+     "word": "Rp50",
+     "s": 0.7,
+     "e": 1.36
+    },
+    {
+     "word": ".000.",
+     "s": 1.36,
+     "e": 1.6
+    }
+   ]
+  },
+  {
+   "take": "L06_s33",
+   "cov": 1.0,
+   "dur": 1.76,
+   "syl": 4.5,
+   "f0": 126,
+   "peak": 0.9,
+   "heard": "Napas, 50 ribu.",
+   "words": [
+    {
+     "word": "Napas,",
+     "s": -0.1,
+     "e": 0.44
+    },
+    {
+     "word": "50",
+     "s": 0.72,
+     "e": 1.24
+    },
+    {
+     "word": "ribu.",
+     "s": 1.24,
+     "e": 1.64
+    }
+   ]
+  },
+  {
+   "take": "L06_s44",
+   "cov": 1.0,
+   "dur": 2.07,
+   "syl": 3.9,
+   "f0": 142,
+   "peak": 0.85,
+   "heard": "Napas? 50 ribu.",
+   "words": [
+    {
+     "word": "Napas?",
+     "s": -0.1,
+     "e": 0.52
+    },
+    {
+     "word": "50",
+     "s": 0.82,
+     "e": 1.54
+    },
+    {
+     "word": "ribu.",
+     "s": 1.54,
+     "e": 1.9
+    }
+   ]
+  }
+ ],
+ "L07": [
+  {
+   "take": "L07_s11",
+   "cov": 1.0,
+   "dur": 4.48,
+   "syl": 4.0,
+   "f0": 94,
+   "peak": 0.59,
+   "heard": "Woy, bulan. Parkir dari zaman dinosaurus belum bayar.",
+   "words": [
+    {
+     "word": "Woy,",
+     "s": -0.1,
+     "e": 0.34
+    },
+    {
+     "word": "bulan.",
+     "s": 0.58,
+     "e": 0.96
+    },
+    {
+     "word": "Parkir",
+     "s": 1.34,
+     "e": 2.1
+    },
+    {
+     "word": "dari",
+     "s": 2.1,
+     "e": 2.34
+    },
+    {
+     "word": "zaman",
+     "s": 2.34,
+     "e": 2.62
+    },
+    {
+     "word": "dinosaurus",
+     "s": 2.62,
+     "e": 3.44
+    },
+    {
+     "word": "belum",
+     "s": 3.44,
+     "e": 3.8
+    },
+    {
+     "word": "bayar.",
+     "s": 3.8,
+     "e": 4.3
+    }
+   ]
+  },
+  {
+   "take": "L07_s22",
+   "cov": 1.0,
+   "dur": 4.55,
+   "syl": 4.0,
+   "f0": 92,
+   "peak": 0.82,
+   "heard": "Woy, bulan, parkir dari zaman dinosaurus belum bayar.",
+   "words": [
+    {
+     "word": "Woy,",
+     "s": -0.1,
+     "e": 0.34
+    },
+    {
+     "word": "bulan,",
+     "s": 0.72,
+     "e": 1.12
+    },
+    {
+     "word": "parkir",
+     "s": 1.38,
+     "e": 1.96
+    },
+    {
+     "word": "dari",
+     "s": 1.96,
+     "e": 2.2
+    },
+    {
+     "word": "zaman",
+     "s": 2.2,
+     "e": 2.5
+    },
+    {
+     "word": "dinosaurus",
+     "s": 2.5,
+     "e": 3.28
+    },
+    {
+     "word": "belum",
+     "s": 3.28,
+     "e": 3.8
+    },
+    {
+     "word": "bayar.",
+     "s": 3.8,
+     "e": 4.34
+    }
+   ]
+  },
+  {
+   "take": "L07_s33",
+   "cov": 0.88,
+   "dur": 3.96,
+   "syl": 4.5,
+   "f0": 75,
+   "peak": 0.7,
+   "heard": "Wai bulan, parkir dari zaman dinosaurus, belum bayar.",
+   "words": [
+    {
+     "word": "Wai",
+     "s": -0.1,
+     "e": 0.28
+    },
+    {
+     "word": "bulan,",
+     "s": 0.28,
+     "e": 0.7
+    },
+    {
+     "word": "parkir",
+     "s": 1.08,
+     "e": 1.42
+    },
+    {
+     "word": "dari",
+     "s": 1.42,
+     "e": 1.64
+    },
+    {
+     "word": "zaman",
+     "s": 1.64,
+     "e": 1.92
+    },
+    {
+     "word": "dinosaurus,",
+     "s": 1.92,
+     "e": 2.82
+    },
+    {
+     "word": "belum",
+     "s": 2.9,
+     "e": 3.24
+    },
+    {
+     "word": "bayar.",
+     "s": 3.24,
+     "e": 3.76
+    }
+   ]
+  },
+  {
+   "take": "L07_s44",
+   "cov": 1.0,
+   "dur": 4.61,
+   "syl": 3.9,
+   "f0": 88,
+   "peak": 0.72,
+   "heard": "Woi bulan, parkir dari zaman dinosaurus belum bayar.",
+   "words": [
+    {
+     "word": "Woi",
+     "s": -0.1,
+     "e": 0.42
+    },
+    {
+     "word": "bulan,",
+     "s": 0.42,
+     "e": 0.92
+    },
+    {
+     "word": "parkir",
+     "s": 1.5,
+     "e": 1.94
+    },
+    {
+     "word": "dari",
+     "s": 1.94,
+     "e": 2.18
+    },
+    {
+     "word": "zaman",
+     "s": 2.18,
+     "e": 2.48
+    },
+    {
+     "word": "dinosaurus",
+     "s": 2.48,
+     "e": 3.38
+    },
+    {
+     "word": "belum",
+     "s": 3.38,
+     "e": 3.84
+    },
+    {
+     "word": "bayar.",
+     "s": 3.84,
+     "e": 4.4
+    }
+   ]
+  }
+ ],
+ "L08": [
+  {
+   "take": "L08_s11",
+   "cov": 0.83,
+   "dur": 3.34,
+   "syl": 4.2,
+   "f0": 85,
+   "peak": 0.62,
+   "heard": "Aset, tidur 8 jam, 8 miliar.",
+   "words": [
+    {
+     "word": "Aset,",
+     "s": -0.1,
+     "e": 0.46
+    },
+    {
+     "word": "tidur",
+     "s": 0.64,
+     "e": 1.02
+    },
+    {
+     "word": "8",
+     "s": 1.02,
+     "e": 1.26
+    },
+    {
+     "word": "jam,",
+     "s": 1.26,
+     "e": 1.74
+    },
+    {
+     "word": "8",
+     "s": 2.1,
+     "e": 2.54
+    },
+    {
+     "word": "miliar.",
+     "s": 2.54,
+     "e": 3.1
+    }
+   ]
+  },
+  {
+   "take": "L08_s22",
+   "cov": 1.0,
+   "dur": 3.47,
+   "syl": 4.0,
+   "f0": 87,
+   "peak": 0.67,
+   "heard": "ASEP, tidur 8 jam, 8 miliar.",
+   "words": [
+    {
+     "word": "ASEP,",
+     "s": -0.1,
+     "e": 0.54
+    },
+    {
+     "word": "tidur",
+     "s": 0.68,
+     "e": 1.24
+    },
+    {
+     "word": "8",
+     "s": 1.24,
+     "e": 1.48
+    },
+    {
+     "word": "jam,",
+     "s": 1.48,
+     "e": 1.86
+    },
+    {
+     "word": "8",
+     "s": 2.44,
+     "e": 2.66
+    },
+    {
+     "word": "miliar.",
+     "s": 2.66,
+     "e": 3.2
+    }
+   ]
+  },
+  {
+   "take": "L08_s33",
+   "cov": 1.0,
+   "dur": 3.52,
+   "syl": 4.0,
+   "f0": 91,
+   "peak": 0.66,
+   "heard": "ASEP, tidur 8 jam, 8 miliar.",
+   "words": [
+    {
+     "word": "ASEP,",
+     "s": -0.1,
+     "e": 0.58
+    },
+    {
+     "word": "tidur",
+     "s": 0.78,
+     "e": 1.12
+    },
+    {
+     "word": "8",
+     "s": 1.12,
+     "e": 1.42
+    },
+    {
+     "word": "jam,",
+     "s": 1.42,
+     "e": 1.9
+    },
+    {
+     "word": "8",
+     "s": 2.26,
+     "e": 2.74
+    },
+    {
+     "word": "miliar.",
+     "s": 2.74,
+     "e": 3.32
+    }
+   ]
+  },
+  {
+   "take": "L08_s44",
+   "cov": 1.0,
+   "dur": 3.36,
+   "syl": 4.2,
+   "f0": 100,
+   "peak": 0.54,
+   "heard": "ASEP, tidur 8 jam, 8 miliar.",
+   "words": [
+    {
+     "word": "ASEP,",
+     "s": -0.1,
+     "e": 0.62
+    },
+    {
+     "word": "tidur",
+     "s": 0.76,
+     "e": 1.1
+    },
+    {
+     "word": "8",
+     "s": 1.1,
+     "e": 1.38
+    },
+    {
+     "word": "jam,",
+     "s": 1.38,
+     "e": 1.82
+    },
+    {
+     "word": "8",
+     "s": 2.16,
+     "e": 2.6
+    },
+    {
+     "word": "miliar.",
+     "s": 2.6,
+     "e": 3.16
+    }
+   ]
+  }
+ ],
+ "L09": [
+  {
+   "take": "L09_s11",
+   "cov": 1.0,
+   "dur": 1.28,
+   "syl": 4.7,
+   "f0": 140,
+   "peak": 0.57,
+   "heard": "Karcisnya mana bang?",
+   "words": [
+    {
+     "word": "Karcisnya",
+     "s": -0.1,
+     "e": 0.56
+    },
+    {
+     "word": "mana",
+     "s": 0.56,
+     "e": 0.82
+    },
+    {
+     "word": "bang?",
+     "s": 0.82,
+     "e": 1.1
+    }
+   ]
+  },
+  {
+   "take": "L09_s22",
+   "cov": 1.0,
+   "dur": 1.92,
+   "syl": 3.1,
+   "f0": 142,
+   "peak": 0.63,
+   "heard": "Karcisnya mana? Bang.",
+   "words": [
+    {
+     "word": "Karcisnya",
+     "s": -0.1,
+     "e": 0.6
+    },
+    {
+     "word": "mana?",
+     "s": 0.6,
+     "e": 0.9
+    },
+    {
+     "word": "Bang.",
+     "s": 1.28,
+     "e": 1.7
+    }
+   ]
+  },
+  {
+   "take": "L09_s33",
+   "cov": 0.67,
+   "dur": 1.52,
+   "syl": 4.0,
+   "f0": 157,
+   "peak": 0.51,
+   "heard": "Karsisnya mana bang?",
+   "words": [
+    {
+     "word": "Karsisnya",
+     "s": -0.1,
+     "e": 0.68
+    },
+    {
+     "word": "mana",
+     "s": 0.68,
+     "e": 0.94
+    },
+    {
+     "word": "bang?",
+     "s": 0.94,
+     "e": 1.24
+    }
+   ]
+  },
+  {
+   "take": "L09_s44",
+   "cov": 1.0,
+   "dur": 1.6,
+   "syl": 3.7,
+   "f0": 150,
+   "peak": 0.69,
+   "heard": "Karcisnya mana bang?",
+   "words": [
+    {
+     "word": "Karcisnya",
+     "s": -0.1,
+     "e": 0.62
+    },
+    {
+     "word": "mana",
+     "s": 0.62,
+     "e": 0.88
+    },
+    {
+     "word": "bang?",
+     "s": 0.88,
+     "e": 1.28
+    }
+   ]
+  }
+ ],
+ "L10": [
+  {
+   "take": "L10_s11",
+   "cov": 1.0,
+   "dur": 1.28,
+   "syl": 5.5,
+   "f0": 81,
+   "peak": 0.6,
+   "heard": "Ketinggalan di rumah.",
+   "words": [
+    {
+     "word": "Ketinggalan",
+     "s": -0.1,
+     "e": 0.66
+    },
+    {
+     "word": "di",
+     "s": 0.66,
+     "e": 0.74
+    },
+    {
+     "word": "rumah.",
+     "s": 0.74,
+     "e": 1.0
+    }
+   ]
+  },
+  {
+   "take": "L10_s22",
+   "cov": 1.0,
+   "dur": 1.28,
+   "syl": 5.5,
+   "f0": 90,
+   "peak": 0.5,
+   "heard": "Ketinggalan di rumah",
+   "words": [
+    {
+     "word": "Ketinggalan",
+     "s": -0.1,
+     "e": 0.66
+    },
+    {
+     "word": "di",
+     "s": 0.66,
+     "e": 0.76
+    },
+    {
+     "word": "rumah",
+     "s": 0.76,
+     "e": 1.0
+    }
+   ]
+  },
+  {
+   "take": "L10_s33",
+   "cov": 1.0,
+   "dur": 1.28,
+   "syl": 5.5,
+   "f0": 102,
+   "peak": 0.54,
+   "heard": "Ketinggalan di rumah",
+   "words": [
+    {
+     "word": "Ketinggalan",
+     "s": -0.1,
+     "e": 0.64
+    },
+    {
+     "word": "di",
+     "s": 0.64,
+     "e": 0.74
+    },
+    {
+     "word": "rumah",
+     "s": 0.74,
+     "e": 1.0
+    }
+   ]
+  },
+  {
+   "take": "L10_s44",
+   "cov": 1.0,
+   "dur": 1.44,
+   "syl": 4.9,
+   "f0": 101,
+   "peak": 0.68,
+   "heard": "Ketinggalan di rumah",
+   "words": [
+    {
+     "word": "Ketinggalan",
+     "s": -0.1,
+     "e": 0.74
+    },
+    {
+     "word": "di",
+     "s": 0.74,
+     "e": 0.86
+    },
+    {
+     "word": "rumah",
+     "s": 0.86,
+     "e": 1.1
+    }
+   ]
+  }
+ ],
+ "L11": [
+  {
+   "take": "L11_s11",
+   "cov": 1.0,
+   "dur": 2.4,
+   "syl": 4.2,
+   "f0": 125,
+   "peak": 0.65,
+   "heard": "Nggak ada karcis, berarti gratis.",
+   "words": [
+    {
+     "word": "Nggak",
+     "s": -0.1,
+     "e": 0.24
+    },
+    {
+     "word": "ada",
+     "s": 0.24,
+     "e": 0.38
+    },
+    {
+     "word": "karcis,",
+     "s": 0.38,
+     "e": 0.9
+    },
+    {
+     "word": "berarti",
+     "s": 1.14,
+     "e": 1.62
+    },
+    {
+     "word": "gratis.",
+     "s": 1.62,
+     "e": 2.24
+    }
+   ]
+  },
+  {
+   "take": "L11_s22",
+   "cov": 1.0,
+   "dur": 2.08,
+   "syl": 4.8,
+   "f0": 132,
+   "peak": 0.73,
+   "heard": "Nggak ada karcis berarti gratis.",
+   "words": [
+    {
+     "word": "Nggak",
+     "s": -0.1,
+     "e": 0.22
+    },
+    {
+     "word": "ada",
+     "s": 0.22,
+     "e": 0.38
+    },
+    {
+     "word": "karcis",
+     "s": 0.38,
+     "e": 0.82
+    },
+    {
+     "word": "berarti",
+     "s": 0.82,
+     "e": 1.3
+    },
+    {
+     "word": "gratis.",
+     "s": 1.3,
+     "e": 1.9
+    }
+   ]
+  },
+  {
+   "take": "L11_s33",
+   "cov": 1.0,
+   "dur": 2.54,
+   "syl": 3.9,
+   "f0": 120,
+   "peak": 0.65,
+   "heard": "Nggak ada karcis, berarti gratis.",
+   "words": [
+    {
+     "word": "Nggak",
+     "s": -0.1,
+     "e": 0.22
+    },
+    {
+     "word": "ada",
+     "s": 0.22,
+     "e": 0.44
+    },
+    {
+     "word": "karcis,",
+     "s": 0.44,
+     "e": 0.96
+    },
+    {
+     "word": "berarti",
+     "s": 1.24,
+     "e": 1.72
+    },
+    {
+     "word": "gratis.",
+     "s": 1.72,
+     "e": 2.34
+    }
+   ]
+  },
+  {
+   "take": "L11_s44",
+   "cov": 1.0,
+   "dur": 2.4,
+   "syl": 4.2,
+   "f0": 130,
+   "peak": 0.53,
+   "heard": "Nggak ada karcis, berarti gratis.",
+   "words": [
+    {
+     "word": "Nggak",
+     "s": -0.1,
+     "e": 0.24
+    },
+    {
+     "word": "ada",
+     "s": 0.24,
+     "e": 0.38
+    },
+    {
+     "word": "karcis,",
+     "s": 0.38,
+     "e": 0.88
+    },
+    {
+     "word": "berarti",
+     "s": 1.1,
+     "e": 1.68
+    },
+    {
+     "word": "gratis.",
+     "s": 1.68,
+     "e": 2.26
+    }
+   ]
+  }
+ ],
+ "L12": [
+  {
+   "take": "L12_s11",
+   "cov": 1.0,
+   "dur": 3.2,
+   "syl": 2.2,
+   "f0": 140,
+   "peak": 0.56,
+   "heard": "Mundur, bang, terus, terus.",
+   "words": [
+    {
+     "word": "Mundur,",
+     "s": -0.1,
+     "e": 0.66
+    },
+    {
+     "word": "bang,",
+     "s": 0.86,
+     "e": 1.24
+    },
+    {
+     "word": "terus,",
+     "s": 1.74,
+     "e": 2.1
+    },
+    {
+     "word": "terus.",
+     "s": 2.62,
+     "e": 2.82
+    }
+   ]
+  },
+  {
+   "take": "L12_s22",
+   "cov": 1.0,
+   "dur": 3.2,
+   "syl": 2.2,
+   "f0": 128,
+   "peak": 0.46,
+   "heard": "Mundur bang. Terus. Terus.",
+   "words": [
+    {
+     "word": "Mundur",
+     "s": -0.1,
+     "e": 0.58
+    },
+    {
+     "word": "bang.",
+     "s": 0.58,
+     "e": 0.9
+    },
+    {
+     "word": "Terus.",
+     "s": 1.36,
+     "e": 2.24
+    },
+    {
+     "word": "Terus.",
+     "s": 2.44,
+     "e": 3.06
+    }
+   ]
+  },
+  {
+   "take": "L12_s33",
+   "cov": 1.0,
+   "dur": 3.36,
+   "syl": 2.1,
+   "f0": 134,
+   "peak": 0.53,
+   "heard": "Mundur bang. Terus. Terus.",
+   "words": [
+    {
+     "word": "Mundur",
+     "s": -0.1,
+     "e": 0.4
+    },
+    {
+     "word": "bang.",
+     "s": 0.4,
+     "e": 0.64
+    },
+    {
+     "word": "Terus.",
+     "s": 1.38,
+     "e": 1.88
+    },
+    {
+     "word": "Terus.",
+     "s": 2.38,
+     "e": 3.16
+    }
+   ]
+  },
+  {
+   "take": "L12_s44",
+   "cov": 1.0,
+   "dur": 3.52,
+   "syl": 2.0,
+   "f0": 124,
+   "peak": 0.63,
+   "heard": "Mundur, bang, terus, terus.",
+   "words": [
+    {
+     "word": "Mundur,",
+     "s": -0.1,
+     "e": 0.62
+    },
+    {
+     "word": "bang,",
+     "s": 0.98,
+     "e": 1.24
+    },
+    {
+     "word": "terus,",
+     "s": 1.98,
+     "e": 2.18
+    },
+    {
+     "word": "terus.",
+     "s": 2.8,
+     "e": 3.14
+    }
+   ]
+  }
+ ],
+ "L13": [
+  {
+   "take": "L13_s11",
+   "cov": 1.0,
+   "dur": 1.44,
+   "syl": 1.4,
+   "f0": 142,
+   "peak": 0.62,
+   "heard": "Nah, stop.",
+   "words": [
+    {
+     "word": "Nah,",
+     "s": -0.1,
+     "e": 0.36
+    },
+    {
+     "word": "stop.",
+     "s": 0.96,
+     "e": 1.18
+    }
+   ]
+  },
+  {
+   "take": "L13_s22",
+   "cov": 1.0,
+   "dur": 1.12,
+   "syl": 1.8,
+   "f0": 113,
+   "peak": 0.64,
+   "heard": "Nah, stop.",
+   "words": [
+    {
+     "word": "Nah,",
+     "s": -0.1,
+     "e": 0.32
+    },
+    {
+     "word": "stop.",
+     "s": 0.76,
+     "e": 0.94
+    }
+   ]
+  },
+  {
+   "take": "L13_s33",
+   "cov": 1.0,
+   "dur": 2.43,
+   "syl": 0.8,
+   "f0": 128,
+   "peak": 0.65,
+   "heard": "Nah, stop.",
+   "words": [
+    {
+     "word": "Nah,",
+     "s": -0.1,
+     "e": 0.32
+    },
+    {
+     "word": "stop.",
+     "s": 0.82,
+     "e": 0.98
+    }
+   ]
+  },
+  {
+   "take": "L13_s44",
+   "cov": 1.0,
+   "dur": 1.45,
+   "syl": 1.4,
+   "f0": 130,
+   "peak": 0.62,
+   "heard": "Nah, stop.",
+   "words": [
+    {
+     "word": "Nah,",
+     "s": -0.1,
+     "e": 0.44
+    },
+    {
+     "word": "stop.",
+     "s": 0.72,
+     "e": 1.16
+    }
+   ]
+  }
+ ],
+ "L14": [
+  {
+   "take": "L14_s11",
+   "cov": 1.0,
+   "dur": 3.63,
+   "syl": 2.5,
+   "f0": 83,
+   "peak": 0.62,
+   "heard": "Kanan dikit bantalnya. Nah. Pas.",
+   "words": [
+    {
+     "word": "Kanan",
+     "s": -0.1,
+     "e": 0.36
+    },
+    {
+     "word": "dikit",
+     "s": 0.36,
+     "e": 0.64
+    },
+    {
+     "word": "bantalnya.",
+     "s": 0.64,
+     "e": 1.2
+    },
+    {
+     "word": "Nah.",
+     "s": 1.72,
+     "e": 2.4
+    },
+    {
+     "word": "Pas.",
+     "s": 2.78,
+     "e": 3.38
+    }
+   ]
+  },
+  {
+   "take": "L14_s22",
+   "cov": 1.0,
+   "dur": 4.07,
+   "syl": 2.2,
+   "f0": 83,
+   "peak": 0.93,
+   "heard": "Kanan dikit bantalnya. Nah. Pas.",
+   "words": [
+    {
+     "word": "Kanan",
+     "s": -0.1,
+     "e": 0.4
+    },
+    {
+     "word": "dikit",
+     "s": 0.4,
+     "e": 0.66
+    },
+    {
+     "word": "bantalnya.",
+     "s": 0.66,
+     "e": 1.2
+    },
+    {
+     "word": "Nah.",
+     "s": 2.06,
+     "e": 2.62
+    },
+    {
+     "word": "Pas.",
+     "s": 3.2,
+     "e": 3.82
+    }
+   ]
+  },
+  {
+   "take": "L14_s33",
+   "cov": 1.0,
+   "dur": 2.37,
+   "syl": 3.8,
+   "f0": 90,
+   "peak": 0.71,
+   "heard": "Kanan dikit bantalnya. Nah, pas.",
+   "words": [
+    {
+     "word": "Kanan",
+     "s": -0.1,
+     "e": 0.3
+    },
+    {
+     "word": "dikit",
+     "s": 0.3,
+     "e": 0.54
+    },
+    {
+     "word": "bantalnya.",
+     "s": 0.54,
+     "e": 1.04
+    },
+    {
+     "word": "Nah,",
+     "s": 1.26,
+     "e": 1.6
+    },
+    {
+     "word": "pas.",
+     "s": 1.84,
+     "e": 2.12
+    }
+   ]
+  },
+  {
+   "take": "L14_s44",
+   "cov": 1.0,
+   "dur": 2.72,
+   "syl": 3.3,
+   "f0": 92,
+   "peak": 0.61,
+   "heard": "Kanan dikit bantalnya. Nah, pas.",
+   "words": [
+    {
+     "word": "Kanan",
+     "s": -0.1,
+     "e": 0.36
+    },
+    {
+     "word": "dikit",
+     "s": 0.36,
+     "e": 0.6
+    },
+    {
+     "word": "bantalnya.",
+     "s": 0.6,
+     "e": 1.14
+    },
+    {
+     "word": "Nah,",
+     "s": 1.46,
+     "e": 1.94
+    },
+    {
+     "word": "pas.",
+     "s": 2.26,
+     "e": 2.52
+    }
+   ]
+  }
+ ],
+ "L15": [
+  {
+   "take": "L15_s11",
+   "cov": 0.5,
+   "dur": 1.28,
+   "syl": 5.5,
+   "f0": 94,
+   "peak": 0.71,
+   "heard": "Rp2.000 aja bang.",
+   "words": [
+    {
+     "word": "Rp2",
+     "s": -0.1,
+     "e": 0.28
+    },
+    {
+     "word": ".000",
+     "s": 0.28,
+     "e": 0.5
+    },
+    {
+     "word": "aja",
+     "s": 0.5,
+     "e": 0.76
+    },
+    {
+     "word": "bang.",
+     "s": 0.76,
+     "e": 1.08
+    }
+   ]
+  },
+  {
+   "take": "L15_s22",
+   "cov": 0.5,
+   "dur": 1.76,
+   "syl": 4.0,
+   "f0": 97,
+   "peak": 0.61,
+   "heard": "Rp2.000 aja, bang.",
+   "words": [
+    {
+     "word": "Rp2",
+     "s": -0.1,
+     "e": 0.32
+    },
+    {
+     "word": ".000",
+     "s": 0.32,
+     "e": 0.56
+    },
+    {
+     "word": "aja,",
+     "s": 0.56,
+     "e": 0.82
+    },
+    {
+     "word": "bang.",
+     "s": 1.2,
+     "e": 1.54
+    }
+   ]
+  },
+  {
+   "take": "L15_s33",
+   "cov": 0.5,
+   "dur": 1.6,
+   "syl": 4.4,
+   "f0": 93,
+   "peak": 0.57,
+   "heard": "Rp2.000 aja, bang.",
+   "words": [
+    {
+     "word": "Rp2",
+     "s": -0.1,
+     "e": 0.28
+    },
+    {
+     "word": ".000",
+     "s": 0.28,
+     "e": 0.5
+    },
+    {
+     "word": "aja,",
+     "s": 0.5,
+     "e": 0.72
+    },
+    {
+     "word": "bang.",
+     "s": 1.12,
+     "e": 1.4
+    }
+   ]
+  },
+  {
+   "take": "L15_s44",
+   "cov": 0.5,
+   "dur": 1.28,
+   "syl": 5.5,
+   "f0": 83,
+   "peak": 0.65,
+   "heard": "Rp2.000 aja bang?",
+   "words": [
+    {
+     "word": "Rp2",
+     "s": -0.1,
+     "e": 0.28
+    },
+    {
+     "word": ".000",
+     "s": 0.28,
+     "e": 0.5
+    },
+    {
+     "word": "aja",
+     "s": 0.5,
+     "e": 0.72
+    },
+    {
+     "word": "bang?",
+     "s": 0.72,
+     "e": 1.08
+    }
+   ]
+  }
+ ]
+}

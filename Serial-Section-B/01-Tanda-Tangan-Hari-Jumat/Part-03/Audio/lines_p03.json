@@ -1,0 +1,110 @@
+[
+ {
+  "id": "L01",
+  "shot": "Sh01",
+  "speaker": "narator",
+  "instruct": "Suara narator pria tenang, dingin, misterius, tempo rapat",
+  "tts_text": "Om Aris yakin malam kematian kakaknya tidak meninggalkan jejak karena si si tivi depan garasi sudah dimatikan. Dia lupa di balik pagar belakang ada pos kopi kecil yang buka dua puluh empat jam.",
+  "sub_id": "Om Aris yakin [malam kematian kakaknya] tanpa jejak. / Dia lupa ada pos kopi 24 jam di [balik pagar].",
+  "sub_en": "Uncle Aris was sure the night his brother died left no trace. He forgot the 24-hour coffee post out back."
+ },
+ {
+  "id": "L02",
+  "shot": "Sh02",
+  "speaker": "asep",
+  "instruct": "Suara pria muda ngantuk santai, malas tapi jujur apa adanya",
+  "tts_text": "Oh, mobil hitam gede malam sebulan lalu itu? Inget lah Bang. Jam sebelas lewat empat belas lampu jauhnya nembak muka gue pas lagi bobo cantik, sampe es kopi gue tumpah.",
+  "sub_id": "\"Jam [23:14] lampu jauhnya nembak muka gue / pas lagi [bobo cantik], sampe es kopi tumpah.\"",
+  "sub_en": "\"At 11:14 PM its high beams blasted my face mid-beauty-sleep and spilled my iced coffee.\""
+ },
+ {
+  "id": "L03",
+  "shot": "Sh03",
+  "speaker": "asep",
+  "instruct": "Suara pria muda cuek sambil menyerahkan kartu memori kecil",
+  "tts_text": "Nih cabut aja memorinya di HP tiang situ, Bang. Gue pasang buat jagain galon sama tabung gas kalau ketiduran. Bilangin yang punya mobil, sekali lagi nyorot dipan gue, melayang nih Swallow.",
+  "sub_id": "\"Cabut aja [memorinya], gue pasang buat jagain tabung gas. / Sekali lagi nyorot dipan gue, melayang nih [Swallow].\"",
+  "sub_en": "\"Pull the memory card—I rigged that phone to watch my gas tanks. Flash my bed again and my flip-flop flies.\""
+ },
+ {
+  "id": "L04",
+  "shot": "Sh03",
+  "speaker": "narator",
+  "instruct": "Suara narator pria tajam, membeberkan bukti satu per satu",
+  "tts_text": "Di dalam kartu memori kecil itu terekam jelas pelat mobil Om Aris, motor Bagas yang menyusul dua menit kemudian, serta suara pintu kantor dibanting.",
+  "sub_id": "Terekam jelas: [pelat mobil Om Aris], / motor Bagas, dan suara pintu kantor dibanting.",
+  "sub_en": "Crystal clear: Uncle Aris's license plate, Bagas's bike, and the office door slamming."
+ },
+ {
+  "id": "L05",
+  "shot": "Sh04",
+  "speaker": "aris",
+  "instruct": "Suara pria paruh baya manis palsu namun mendesak cepat",
+  "tts_text": "Keputusan kamu sudah paling bener, Mar. Daripada rumah ibumu disita bank, biar Om yang ambil alih penuh kepengurusan CV ini.",
+  "sub_id": "\"Daripada [rumah ibumu] disita bank, / biar Om ambil alih penuh [kepengurusan CV] ini.\"",
+  "sub_en": "\"Rather than letting the bank seize your mom's house, let me take full control of the CV.\""
+ },
+ {
+  "id": "L06",
+  "shot": "Sh05",
+  "speaker": "damar",
+  "instruct": "Suara pria muda tenang, sopan, datar tanpa emosi",
+  "tts_text": "Kertas printernya habis di halaman tiga, Om. Sisanya aturan tanggung jawab utang CV ada di map notaris. Om mau baca halaman keempatnya dulu?",
+  "sub_id": "\"Kertasnya habis di [halaman tiga], Om. / Om mau baca aturan utang di [halaman keempat] dulu?\"",
+  "sub_en": "\"The paper ran out on page three, Uncle. Want to read the debt rules on page four first?\""
+ },
+ {
+  "id": "L07",
+  "shot": "Sh06",
+  "speaker": "aris",
+  "instruct": "Suara pria paruh baya meremehkan dan terburu-buru",
+  "tts_text": "Ah, formalitas notaris biasa. Sini pena-nya, Om tanda tangan sekarang biar besok beres.",
+  "sub_id": "\"Ah, formalitas biasa. Sini penanya, / Om [tanda tangan sekarang] biar beres.\"",
+  "sub_en": "\"Just standard formalities. Hand me the pen, I'll sign right now.\""
+ },
+ {
+  "id": "L08",
+  "shot": "Sh06",
+  "speaker": "narator",
+  "instruct": "Suara narator pria berat, menekan kata terakhir dengan tenang",
+  "tts_text": "Damar sudah memberi kesempatan terakhir untuk membaca. Dan tepat pukul sembilan malam, Om Aris mengunci nasibnya sendiri di atas materai.",
+  "sub_id": "Pukul sembilan malam, Om Aris mengunci / [nasibnya sendiri] di atas materai.",
+  "sub_en": "At 9 PM sharp, Uncle Aris sealed his own fate across the stamp duty."
+ },
+ {
+  "id": "L09",
+  "shot": "Sh07",
+  "speaker": "narator",
+  "instruct": "Suara narator pria tenang dengan nada ironi tipis",
+  "tts_text": "Sabtu pagi, Om Aris datang ke garasi untuk menikmati kursi barunya. Tapi tamu pertama yang datang bukan pembeli armada.",
+  "sub_id": "Sabtu pagi Om Aris menikmati [kursi barunya]. / Tapi tamu pertamanya bukan pembeli armada.",
+  "sub_en": "Saturday morning Aris came to enjoy his new chair. His first guests weren't truck buyers."
+ },
+ {
+  "id": "L10",
+  "shot": "Sh08",
+  "speaker": "narator",
+  "instruct": "Suara narator pria tegas dan puas, tempo padat",
+  "tts_text": "Jumat sore sebelum tanda tangan, Damar sudah menyerahkan bukti penggelapan faktur itu ke bank dan kantor pajak. Rekening gelap tempat Om Aris menyimpan uang curiannya langsung dibekukan.",
+  "sub_id": "Damar sudah melapor bukti [penggelapan faktur] itu. / Rekening gelap uang curian Om Aris langsung [dibekukan].",
+  "sub_en": "Damar had reported the invoice fraud. The shell account holding Aris's stolen cash was frozen."
+ },
+ {
+  "id": "L11",
+  "shot": "Sh08",
+  "speaker": "narator",
+  "instruct": "Suara narator pria menghantam pelan, dingin penuh wibawa",
+  "tts_text": "Sementara tagihan kredit solar satu koma empat miliar tetap jatuh tempo, dan kini sah menyita harta pribadi pengurus penuh CV yang baru: Aris Wijaya.",
+  "sub_id": "Sementara kredit [Rp 1,4 miliar] tetap jatuh tempo, / dan kini sah menyita rumah pribadi [Aris Wijaya].",
+  "sub_en": "Meanwhile, the 1.4-billion credit came due—now legally targeting Aris Wijaya's own home."
+ },
+ {
+  "id": "L12",
+  "shot": "Sh09",
+  "speaker": "narator",
+  "instruct": "Suara narator pria menggantung penuh teka-teki",
+  "tts_text": "Om Aris sadar dia masuk perangkap. Tapi bukannya menyerah, Senin pagi dia melakukan satu hal keji di depan makam kakaknya sendiri.",
+  "sub_id": "BERSAMBUNG — Fitnah keji apa yang dibuat / Om Aris di depan [makam ayah Damar]?",
+  "sub_en": "TO BE CONTINUED — What vile stunt did Aris pull at Damar's father's grave?"
+ }
+]

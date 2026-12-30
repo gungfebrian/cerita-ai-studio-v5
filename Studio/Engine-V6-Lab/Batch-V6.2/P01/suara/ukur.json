@@ -1,0 +1,3152 @@
+{
+ "lama_bagas(V5)": {
+  "cakupan": 0.94,
+  "indo": 0.996,
+  "lain": [
+   [
+    "ms",
+    0.002
+   ],
+   [
+    "en",
+    0.001
+   ]
+  ],
+  "dtk": 5.92,
+  "f0": 105,
+  "variasi_nada": 2.8,
+  "dengar": "CCTV depan sudah beres sejak bulan lalu, ya, besok pagi biar bagas yang bujuk damar pelan-pelan.",
+  "kata": [
+   {
+    "word": "CCTV",
+    "s": -0.1,
+    "e": 0.42
+   },
+   {
+    "word": "depan",
+    "s": 0.42,
+    "e": 1.02
+   },
+   {
+    "word": "sudah",
+    "s": 1.02,
+    "e": 1.26
+   },
+   {
+    "word": "beres",
+    "s": 1.26,
+    "e": 1.62
+   },
+   {
+    "word": "sejak",
+    "s": 1.62,
+    "e": 1.92
+   },
+   {
+    "word": "bulan",
+    "s": 1.92,
+    "e": 2.18
+   },
+   {
+    "word": "lalu,",
+    "s": 2.18,
+    "e": 2.5
+   },
+   {
+    "word": "ya,",
+    "s": 2.64,
+    "e": 2.86
+   },
+   {
+    "word": "besok",
+    "s": 3.1,
+    "e": 3.5
+   },
+   {
+    "word": "pagi",
+    "s": 3.5,
+    "e": 3.8
+   },
+   {
+    "word": "biar",
+    "s": 3.8,
+    "e": 4.08
+   },
+   {
+    "word": "bagas",
+    "s": 4.08,
+    "e": 4.4
+   },
+   {
+    "word": "yang",
+    "s": 4.4,
+    "e": 4.54
+   },
+   {
+    "word": "bujuk",
+    "s": 4.54,
+    "e": 4.86
+   },
+   {
+    "word": "damar",
+    "s": 4.86,
+    "e": 5.2
+   },
+   {
+    "word": "pelan",
+    "s": 5.2,
+    "e": 5.46
+   },
+   {
+    "word": "-pelan.",
+    "s": 5.46,
+    "e": 5.76
+   }
+  ]
+ },
+ "pilot_bagas(Codex)": {
+  "cakupan": 0.94,
+  "indo": 0.994,
+  "lain": [
+   [
+    "ms",
+    0.003
+   ],
+   [
+    "en",
+    0.002
+   ]
+  ],
+  "dtk": 6.01,
+  "f0": 99,
+  "variasi_nada": 3.6,
+  "dengar": "CCTV depan sudah beres sejak bulan lalu ya. Besok pagi biar bagas yang bujuk damar pelan-pelan.",
+  "kata": [
+   {
+    "word": "CCTV",
+    "s": -0.1,
+    "e": 0.42
+   },
+   {
+    "word": "depan",
+    "s": 0.42,
+    "e": 1.06
+   },
+   {
+    "word": "sudah",
+    "s": 1.06,
+    "e": 1.28
+   },
+   {
+    "word": "beres",
+    "s": 1.28,
+    "e": 1.62
+   },
+   {
+    "word": "sejak",
+    "s": 1.62,
+    "e": 1.9
+   },
+   {
+    "word": "bulan",
+    "s": 1.9,
+    "e": 2.16
+   },
+   {
+    "word": "lalu",
+    "s": 2.16,
+    "e": 2.44
+   },
+   {
+    "word": "ya.",
+    "s": 2.44,
+    "e": 2.66
+   },
+   {
+    "word": "Besok",
+    "s": 3.04,
+    "e": 3.54
+   },
+   {
+    "word": "pagi",
+    "s": 3.54,
+    "e": 3.84
+   },
+   {
+    "word": "biar",
+    "s": 3.84,
+    "e": 4.06
+   },
+   {
+    "word": "bagas",
+    "s": 4.06,
+    "e": 4.38
+   },
+   {
+    "word": "yang",
+    "s": 4.38,
+    "e": 4.5
+   },
+   {
+    "word": "bujuk",
+    "s": 4.5,
+    "e": 4.84
+   },
+   {
+    "word": "damar",
+    "s": 4.84,
+    "e": 5.2
+   },
+   {
+    "word": "pelan",
+    "s": 5.2,
+    "e": 5.5
+   },
+   {
+    "word": "-pelan.",
+    "s": 5.5,
+    "e": 5.84
+   }
+  ]
+ },
+ "lama_narator": {
+  "cakupan": 1.0,
+  "indo": 0.995,
+  "lain": [
+   [
+    "ms",
+    0.003
+   ],
+   [
+    "en",
+    0.0
+   ]
+  ],
+  "dtk": 4.73,
+  "f0": 110,
+  "variasi_nada": 3.2,
+  "dengar": "Itu bagas. Sepupu yang paling keras menangis sambil memeluk bahu damar di pemakaman ayahnya.",
+  "kata": [
+   {
+    "word": "Itu",
+    "s": -0.1,
+    "e": 0.2
+   },
+   {
+    "word": "bagas.",
+    "s": 0.2,
+    "e": 0.66
+   },
+   {
+    "word": "Sepupu",
+    "s": 0.84,
+    "e": 1.38
+   },
+   {
+    "word": "yang",
+    "s": 1.38,
+    "e": 1.52
+   },
+   {
+    "word": "paling",
+    "s": 1.52,
+    "e": 1.78
+   },
+   {
+    "word": "keras",
+    "s": 1.78,
+    "e": 2.04
+   },
+   {
+    "word": "menangis",
+    "s": 2.04,
+    "e": 2.42
+   },
+   {
+    "word": "sambil",
+    "s": 2.42,
+    "e": 2.76
+   },
+   {
+    "word": "memeluk",
+    "s": 2.76,
+    "e": 3.08
+   },
+   {
+    "word": "bahu",
+    "s": 3.08,
+    "e": 3.3
+   },
+   {
+    "word": "damar",
+    "s": 3.3,
+    "e": 3.6
+   },
+   {
+    "word": "di",
+    "s": 3.6,
+    "e": 3.72
+   },
+   {
+    "word": "pemakaman",
+    "s": 3.72,
+    "e": 4.16
+   },
+   {
+    "word": "ayahnya.",
+    "s": 4.16,
+    "e": 4.6
+   }
+  ]
+ },
+ "bagas_ardi_lanjut_s19": {
+  "cakupan": 0.94,
+  "indo": 0.998,
+  "lain": [
+   [
+    "ms",
+    0.001
+   ],
+   [
+    "en",
+    0.0
+   ]
+  ],
+  "dtk": 5.2,
+  "f0": 111,
+  "variasi_nada": 2.9,
+  "dengar": "CCTV depan sudah beres sejak bulan lalu ya. Besok pagi biar bagas yang bujuk damar pelan-pelan.",
+  "kata": [
+   {
+    "word": "CCTV",
+    "s": -0.1,
+    "e": 0.42
+   },
+   {
+    "word": "depan",
+    "s": 0.42,
+    "e": 0.86
+   },
+   {
+    "word": "sudah",
+    "s": 0.86,
+    "e": 1.02
+   },
+   {
+    "word": "beres",
+    "s": 1.02,
+    "e": 1.32
+   },
+   {
+    "word": "sejak",
+    "s": 1.32,
+    "e": 1.54
+   },
+   {
+    "word": "bulan",
+    "s": 1.54,
+    "e": 1.76
+   },
+   {
+    "word": "lalu",
+    "s": 1.76,
+    "e": 1.98
+   },
+   {
+    "word": "ya.",
+    "s": 1.98,
+    "e": 2.1
+   },
+   {
+    "word": "Besok",
+    "s": 2.84,
+    "e": 3.28
+   },
+   {
+    "word": "pagi",
+    "s": 3.28,
+    "e": 3.52
+   },
+   {
+    "word": "biar",
+    "s": 3.52,
+    "e": 3.74
+   },
+   {
+    "word": "bagas",
+    "s": 3.74,
+    "e": 3.98
+   },
+   {
+    "word": "yang",
+    "s": 3.98,
+    "e": 4.08
+   },
+   {
+    "word": "bujuk",
+    "s": 4.08,
+    "e": 4.28
+   },
+   {
+    "word": "damar",
+    "s": 4.28,
+    "e": 4.54
+   },
+   {
+    "word": "pelan",
+    "s": 4.54,
+    "e": 4.74
+   },
+   {
+    "word": "-pelan.",
+    "s": 4.74,
+    "e": 5.0
+   }
+  ]
+ },
+ "bagas_ardi_lanjut_s7": {
+  "cakupan": 0.94,
+  "indo": 0.998,
+  "lain": [
+   [
+    "ms",
+    0.001
+   ],
+   [
+    "en",
+    0.0
+   ]
+  ],
+  "dtk": 5.32,
+  "f0": 110,
+  "variasi_nada": 2.9,
+  "dengar": "CCTV depan sudah beres sejak bulan lalu ya. Besok pagi biar bagas yang bujuk damar pelan-pelan.",
+  "kata": [
+   {
+    "word": "CCTV",
+    "s": -0.1,
+    "e": 0.48
+   },
+   {
+    "word": "depan",
+    "s": 0.48,
+    "e": 0.94
+   },
+   {
+    "word": "sudah",
+    "s": 0.94,
+    "e": 1.12
+   },
+   {
+    "word": "beres",
+    "s": 1.12,
+    "e": 1.4
+   },
+   {
+    "word": "sejak",
+    "s": 1.4,
+    "e": 1.62
+   },
+   {
+    "word": "bulan",
+    "s": 1.62,
+    "e": 1.84
+   },
+   {
+    "word": "lalu",
+    "s": 1.84,
+    "e": 2.08
+   },
+   {
+    "word": "ya.",
+    "s": 2.08,
+    "e": 2.22
+   },
+   {
+    "word": "Besok",
+    "s": 2.76,
+    "e": 3.24
+   },
+   {
+    "word": "pagi",
+    "s": 3.24,
+    "e": 3.48
+   },
+   {
+    "word": "biar",
+    "s": 3.48,
+    "e": 3.72
+   },
+   {
+    "word": "bagas",
+    "s": 3.72,
+    "e": 3.96
+   },
+   {
+    "word": "yang",
+    "s": 3.96,
+    "e": 4.06
+   },
+   {
+    "word": "bujuk",
+    "s": 4.06,
+    "e": 4.32
+   },
+   {
+    "word": "damar",
+    "s": 4.32,
+    "e": 4.6
+   },
+   {
+    "word": "pelan",
+    "s": 4.6,
+    "e": 4.82
+   },
+   {
+    "word": "-pelan.",
+    "s": 4.82,
+    "e": 5.12
+   }
+  ]
+ },
+ "bagas_ardi_s19": {
+  "cakupan": 0.94,
+  "indo": 0.998,
+  "lain": [
+   [
+    "ms",
+    0.001
+   ],
+   [
+    "en",
+    0.0
+   ]
+  ],
+  "dtk": 5.72,
+  "f0": 117,
+  "variasi_nada": 2.9,
+  "dengar": "CCTV depan sudah beres sejak bulan lalu ya. Besok pagi biar bagas yang bujuk damar pelan-pelan.",
+  "kata": [
+   {
+    "word": "CCTV",
+    "s": -0.1,
+    "e": 0.58
+   },
+   {
+    "word": "depan",
+    "s": 0.58,
+    "e": 1.26
+   },
+   {
+    "word": "sudah",
+    "s": 1.26,
+    "e": 1.44
+   },
+   {
+    "word": "beres",
+    "s": 1.44,
+    "e": 1.76
+   },
+   {
+    "word": "sejak",
+    "s": 1.76,
+    "e": 2.02
+   },
+   {
+    "word": "bulan",
+    "s": 2.02,
+    "e": 2.28
+   },
+   {
+    "word": "lalu",
+    "s": 2.28,
+    "e": 2.56
+   },
+   {
+    "word": "ya.",
+    "s": 2.56,
+    "e": 2.7
+   },
+   {
+    "word": "Besok",
+    "s": 3.02,
+    "e": 3.46
+   },
+   {
+    "word": "pagi",
+    "s": 3.46,
+    "e": 3.72
+   },
+   {
+    "word": "biar",
+    "s": 3.72,
+    "e": 3.98
+   },
+   {
+    "word": "bagas",
+    "s": 3.98,
+    "e": 4.28
+   },
+   {
+    "word": "yang",
+    "s": 4.28,
+    "e": 4.38
+   },
+   {
+    "word": "bujuk",
+    "s": 4.38,
+    "e": 4.66
+   },
+   {
+    "word": "damar",
+    "s": 4.66,
+    "e": 4.96
+   },
+   {
+    "word": "pelan",
+    "s": 4.96,
+    "e": 5.2
+   },
+   {
+    "word": "-pelan.",
+    "s": 5.2,
+    "e": 5.5
+   }
+  ]
+ },
+ "bagas_ardi_s7": {
+  "cakupan": 1.0,
+  "indo": 0.998,
+  "lain": [
+   [
+    "ms",
+    0.001
+   ],
+   [
+    "en",
+    0.0
+   ]
+  ],
+  "dtk": 5.12,
+  "f0": 113,
+  "variasi_nada": 3.5,
+  "dengar": "CCTV depan sudah beres sejak bulan lalu. Yah, besok pagi biar bagas yang bujuk damar pelan-pelan.",
+  "kata": [
+   {
+    "word": "CCTV",
+    "s": -0.1,
+    "e": 0.4
+   },
+   {
+    "word": "depan",
+    "s": 0.4,
+    "e": 0.92
+   },
+   {
+    "word": "sudah",
+    "s": 0.92,
+    "e": 1.12
+   },
+   {
+    "word": "beres",
+    "s": 1.12,
+    "e": 1.38
+   },
+   {
+    "word": "sejak",
+    "s": 1.38,
+    "e": 1.62
+   },
+   {
+    "word": "bulan",
+    "s": 1.62,
+    "e": 1.84
+   },
+   {
+    "word": "lalu.",
+    "s": 1.84,
+    "e": 2.12
+   },
+   {
+    "word": "Yah,",
+    "s": 2.26,
+    "e": 2.5
+   },
+   {
+    "word": "besok",
+    "s": 2.88,
+    "e": 3.14
+   },
+   {
+    "word": "pagi",
+    "s": 3.14,
+    "e": 3.38
+   },
+   {
+    "word": "biar",
+    "s": 3.38,
+    "e": 3.6
+   },
+   {
+    "word": "bagas",
+    "s": 3.6,
+    "e": 3.86
+   },
+   {
+    "word": "yang",
+    "s": 3.86,
+    "e": 3.98
+   },
+   {
+    "word": "bujuk",
+    "s": 3.98,
+    "e": 4.24
+   },
+   {
+    "word": "damar",
+    "s": 4.24,
+    "e": 4.5
+   },
+   {
+    "word": "pelan",
+    "s": 4.5,
+    "e": 4.72
+   },
+   {
+    "word": "-pelan.",
+    "s": 4.72,
+    "e": 4.96
+   }
+  ]
+ },
+ "bagas_asli_s19": {
+  "cakupan": 0.94,
+  "indo": 0.997,
+  "lain": [
+   [
+    "ms",
+    0.002
+   ],
+   [
+    "en",
+    0.0
+   ]
+  ],
+  "dtk": 6.56,
+  "f0": 257,
+  "variasi_nada": 2.4,
+  "dengar": "CCTV depan sudah beres sejak bulan lalu ya. Besok pagi biar bagas yang bujuk damar pelan-pelan.",
+  "kata": [
+   {
+    "word": "CCTV",
+    "s": -0.1,
+    "e": 0.46
+   },
+   {
+    "word": "depan",
+    "s": 0.46,
+    "e": 1.12
+   },
+   {
+    "word": "sudah",
+    "s": 1.12,
+    "e": 1.36
+   },
+   {
+    "word": "beres",
+    "s": 1.36,
+    "e": 1.72
+   },
+   {
+    "word": "sejak",
+    "s": 1.72,
+    "e": 2.02
+   },
+   {
+    "word": "bulan",
+    "s": 2.02,
+    "e": 2.3
+   },
+   {
+    "word": "lalu",
+    "s": 2.3,
+    "e": 2.66
+   },
+   {
+    "word": "ya.",
+    "s": 2.66,
+    "e": 2.78
+   },
+   {
+    "word": "Besok",
+    "s": 3.38,
+    "e": 4.02
+   },
+   {
+    "word": "pagi",
+    "s": 4.02,
+    "e": 4.34
+   },
+   {
+    "word": "biar",
+    "s": 4.34,
+    "e": 4.6
+   },
+   {
+    "word": "bagas",
+    "s": 4.6,
+    "e": 4.94
+   },
+   {
+    "word": "yang",
+    "s": 4.94,
+    "e": 5.08
+   },
+   {
+    "word": "bujuk",
+    "s": 5.08,
+    "e": 5.38
+   },
+   {
+    "word": "damar",
+    "s": 5.38,
+    "e": 5.76
+   },
+   {
+    "word": "pelan",
+    "s": 5.76,
+    "e": 6.04
+   },
+   {
+    "word": "-pelan.",
+    "s": 6.04,
+    "e": 6.4
+   }
+  ]
+ },
+ "bagas_asli_s7": {
+  "cakupan": 0.94,
+  "indo": 0.998,
+  "lain": [
+   [
+    "ms",
+    0.001
+   ],
+   [
+    "en",
+    0.0
+   ]
+  ],
+  "dtk": 7.2,
+  "f0": 217,
+  "variasi_nada": 2.4,
+  "dengar": "Sisi TV depan sudah beres sejak bulan lalu ya. Besok pagi biar bagas yang bujuk damar pelan-pelan.",
+  "kata": [
+   {
+    "word": "Sisi",
+    "s": -0.1,
+    "e": 0.64
+   },
+   {
+    "word": "TV",
+    "s": 0.64,
+    "e": 1.24
+   },
+   {
+    "word": "depan",
+    "s": 1.24,
+    "e": 1.6
+   },
+   {
+    "word": "sudah",
+    "s": 1.6,
+    "e": 1.82
+   },
+   {
+    "word": "beres",
+    "s": 1.82,
+    "e": 2.26
+   },
+   {
+    "word": "sejak",
+    "s": 2.26,
+    "e": 2.64
+   },
+   {
+    "word": "bulan",
+    "s": 2.64,
+    "e": 2.92
+   },
+   {
+    "word": "lalu",
+    "s": 2.92,
+    "e": 3.22
+   },
+   {
+    "word": "ya.",
+    "s": 3.22,
+    "e": 3.38
+   },
+   {
+    "word": "Besok",
+    "s": 3.92,
+    "e": 4.56
+   },
+   {
+    "word": "pagi",
+    "s": 4.56,
+    "e": 4.86
+   },
+   {
+    "word": "biar",
+    "s": 4.86,
+    "e": 5.1
+   },
+   {
+    "word": "bagas",
+    "s": 5.1,
+    "e": 5.54
+   },
+   {
+    "word": "yang",
+    "s": 5.54,
+    "e": 5.66
+   },
+   {
+    "word": "bujuk",
+    "s": 5.66,
+    "e": 5.96
+   },
+   {
+    "word": "damar",
+    "s": 5.96,
+    "e": 6.32
+   },
+   {
+    "word": "pelan",
+    "s": 6.32,
+    "e": 6.62
+   },
+   {
+    "word": "-pelan.",
+    "s": 6.62,
+    "e": 6.96
+   }
+  ]
+ },
+ "bagas_desain_lisan_s19": {
+  "cakupan": 0.94,
+  "indo": 0.997,
+  "lain": [
+   [
+    "en",
+    0.001
+   ],
+   [
+    "ms",
+    0.001
+   ]
+  ],
+  "dtk": 7.2,
+  "f0": 304,
+  "variasi_nada": 2.8,
+  "dengar": "CCTV depan udah beres dari bulan lalu ya. Besok pagi biar bagas aja yang bujuk damar. Pelan-pelan.",
+  "kata": [
+   {
+    "word": "CCTV",
+    "s": -0.1,
+    "e": 0.44
+   },
+   {
+    "word": "depan",
+    "s": 0.44,
+    "e": 1.04
+   },
+   {
+    "word": "udah",
+    "s": 1.04,
+    "e": 1.46
+   },
+   {
+    "word": "beres",
+    "s": 1.46,
+    "e": 1.8
+   },
+   {
+    "word": "dari",
+    "s": 1.8,
+    "e": 1.96
+   },
+   {
+    "word": "bulan",
+    "s": 1.96,
+    "e": 2.26
+   },
+   {
+    "word": "lalu",
+    "s": 2.26,
+    "e": 2.6
+   },
+   {
+    "word": "ya.",
+    "s": 2.6,
+    "e": 2.78
+   },
+   {
+    "word": "Besok",
+    "s": 3.4,
+    "e": 4.08
+   },
+   {
+    "word": "pagi",
+    "s": 4.08,
+    "e": 4.42
+   },
+   {
+    "word": "biar",
+    "s": 4.42,
+    "e": 4.8
+   },
+   {
+    "word": "bagas",
+    "s": 4.8,
+    "e": 5.12
+   },
+   {
+    "word": "aja",
+    "s": 5.12,
+    "e": 5.32
+   },
+   {
+    "word": "yang",
+    "s": 5.32,
+    "e": 5.48
+   },
+   {
+    "word": "bujuk",
+    "s": 5.48,
+    "e": 5.72
+   },
+   {
+    "word": "damar.",
+    "s": 5.72,
+    "e": 6.12
+   },
+   {
+    "word": "Pelan",
+    "s": 6.32,
+    "e": 6.72
+   },
+   {
+    "word": "-pelan.",
+    "s": 6.72,
+    "e": 7.08
+   }
+  ]
+ },
+ "bagas_desain_lisan_s31": {
+  "cakupan": 0.94,
+  "indo": 0.996,
+  "lain": [
+   [
+    "ms",
+    0.002
+   ],
+   [
+    "en",
+    0.001
+   ]
+  ],
+  "dtk": 8.32,
+  "f0": 225,
+  "variasi_nada": 1.9,
+  "dengar": "CCTV depan udah beres dari bulan lalu ya. Besok pagi, biar bagas aja yang bujuk damar. Pelan-pelan.",
+  "kata": [
+   {
+    "word": "CCTV",
+    "s": -0.1,
+    "e": 0.52
+   },
+   {
+    "word": "depan",
+    "s": 0.52,
+    "e": 1.04
+   },
+   {
+    "word": "udah",
+    "s": 1.04,
+    "e": 1.28
+   },
+   {
+    "word": "beres",
+    "s": 1.28,
+    "e": 1.78
+   },
+   {
+    "word": "dari",
+    "s": 1.78,
+    "e": 1.98
+   },
+   {
+    "word": "bulan",
+    "s": 1.98,
+    "e": 2.3
+   },
+   {
+    "word": "lalu",
+    "s": 2.3,
+    "e": 2.62
+   },
+   {
+    "word": "ya.",
+    "s": 2.62,
+    "e": 2.8
+   },
+   {
+    "word": "Besok",
+    "s": 3.7,
+    "e": 4.38
+   },
+   {
+    "word": "pagi,",
+    "s": 4.38,
+    "e": 4.84
+   },
+   {
+    "word": "biar",
+    "s": 5.12,
+    "e": 5.44
+   },
+   {
+    "word": "bagas",
+    "s": 5.44,
+    "e": 5.8
+   },
+   {
+    "word": "aja",
+    "s": 5.8,
+    "e": 6.06
+   },
+   {
+    "word": "yang",
+    "s": 6.06,
+    "e": 6.2
+   },
+   {
+    "word": "bujuk",
+    "s": 6.2,
+    "e": 6.48
+   },
+   {
+    "word": "damar.",
+    "s": 6.48,
+    "e": 6.92
+   },
+   {
+    "word": "Pelan",
+    "s": 7.18,
+    "e": 7.84
+   },
+   {
+    "word": "-pelan.",
+    "s": 7.84,
+    "e": 8.2
+   }
+  ]
+ },
+ "bagas_desain_lisan_s43": {
+  "cakupan": 0.94,
+  "indo": 0.997,
+  "lain": [
+   [
+    "en",
+    0.001
+   ],
+   [
+    "ms",
+    0.001
+   ]
+  ],
+  "dtk": 8.0,
+  "f0": 195,
+  "variasi_nada": 1.9,
+  "dengar": "CCTV depan udah beres dari bulan lalu ya. Besok pagi, biar bagas aja yang bujuk damar. Pelan-pelan.",
+  "kata": [
+   {
+    "word": "CCTV",
+    "s": -0.1,
+    "e": 0.38
+   },
+   {
+    "word": "depan",
+    "s": 0.38,
+    "e": 0.88
+   },
+   {
+    "word": "udah",
+    "s": 0.88,
+    "e": 1.04
+   },
+   {
+    "word": "beres",
+    "s": 1.04,
+    "e": 1.4
+   },
+   {
+    "word": "dari",
+    "s": 1.4,
+    "e": 1.6
+   },
+   {
+    "word": "bulan",
+    "s": 1.6,
+    "e": 1.9
+   },
+   {
+    "word": "lalu",
+    "s": 1.9,
+    "e": 2.2
+   },
+   {
+    "word": "ya.",
+    "s": 2.2,
+    "e": 2.36
+   },
+   {
+    "word": "Besok",
+    "s": 3.44,
+    "e": 4.04
+   },
+   {
+    "word": "pagi,",
+    "s": 4.04,
+    "e": 4.56
+   },
+   {
+    "word": "biar",
+    "s": 4.76,
+    "e": 5.06
+   },
+   {
+    "word": "bagas",
+    "s": 5.06,
+    "e": 5.38
+   },
+   {
+    "word": "aja",
+    "s": 5.38,
+    "e": 5.62
+   },
+   {
+    "word": "yang",
+    "s": 5.62,
+    "e": 5.8
+   },
+   {
+    "word": "bujuk",
+    "s": 5.8,
+    "e": 6.1
+   },
+   {
+    "word": "damar.",
+    "s": 6.1,
+    "e": 6.56
+   },
+   {
+    "word": "Pelan",
+    "s": 6.96,
+    "e": 7.56
+   },
+   {
+    "word": "-pelan.",
+    "s": 7.56,
+    "e": 7.82
+   }
+  ]
+ },
+ "bagas_desain_lisan_s7": {
+  "cakupan": 0.94,
+  "indo": 0.998,
+  "lain": [
+   [
+    "ms",
+    0.001
+   ],
+   [
+    "en",
+    0.0
+   ]
+  ],
+  "dtk": 8.96,
+  "f0": 214,
+  "variasi_nada": 3.8,
+  "dengar": "Sisi TV depan udah beres dari bulan lalu ya. Besok pagi biar bagas aja yang bujuk damar pelan-pelan.",
+  "kata": [
+   {
+    "word": "Sisi",
+    "s": -0.1,
+    "e": 0.64
+   },
+   {
+    "word": "TV",
+    "s": 0.64,
+    "e": 1.24
+   },
+   {
+    "word": "depan",
+    "s": 1.24,
+    "e": 1.8
+   },
+   {
+    "word": "udah",
+    "s": 1.8,
+    "e": 2.02
+   },
+   {
+    "word": "beres",
+    "s": 2.02,
+    "e": 2.46
+   },
+   {
+    "word": "dari",
+    "s": 2.46,
+    "e": 2.66
+   },
+   {
+    "word": "bulan",
+    "s": 2.66,
+    "e": 2.98
+   },
+   {
+    "word": "lalu",
+    "s": 2.98,
+    "e": 3.28
+   },
+   {
+    "word": "ya.",
+    "s": 3.28,
+    "e": 3.44
+   },
+   {
+    "word": "Besok",
+    "s": 3.86,
+    "e": 4.7
+   },
+   {
+    "word": "pagi",
+    "s": 4.7,
+    "e": 5.24
+   },
+   {
+    "word": "biar",
+    "s": 5.24,
+    "e": 5.94
+   },
+   {
+    "word": "bagas",
+    "s": 5.94,
+    "e": 6.36
+   },
+   {
+    "word": "aja",
+    "s": 6.36,
+    "e": 6.58
+   },
+   {
+    "word": "yang",
+    "s": 6.58,
+    "e": 6.7
+   },
+   {
+    "word": "bujuk",
+    "s": 6.7,
+    "e": 6.96
+   },
+   {
+    "word": "damar",
+    "s": 6.96,
+    "e": 7.5
+   },
+   {
+    "word": "pelan",
+    "s": 7.5,
+    "e": 8.32
+   },
+   {
+    "word": "-pelan.",
+    "s": 8.32,
+    "e": 8.76
+   }
+  ]
+ },
+ "bagas_desain_s19": {
+  "cakupan": 0.94,
+  "indo": 0.995,
+  "lain": [
+   [
+    "ms",
+    0.003
+   ],
+   [
+    "en",
+    0.001
+   ]
+  ],
+  "dtk": 5.75,
+  "f0": 299,
+  "variasi_nada": 2.6,
+  "dengar": "CCTV depan sudah beres sejak bulan lalu ya. Besok pagi biar bagas yang bujuk damar pelan-pelan.",
+  "kata": [
+   {
+    "word": "CCTV",
+    "s": -0.1,
+    "e": 0.4
+   },
+   {
+    "word": "depan",
+    "s": 0.4,
+    "e": 0.86
+   },
+   {
+    "word": "sudah",
+    "s": 0.86,
+    "e": 1.08
+   },
+   {
+    "word": "beres",
+    "s": 1.08,
+    "e": 1.44
+   },
+   {
+    "word": "sejak",
+    "s": 1.44,
+    "e": 1.68
+   },
+   {
+    "word": "bulan",
+    "s": 1.68,
+    "e": 1.92
+   },
+   {
+    "word": "lalu",
+    "s": 1.92,
+    "e": 2.22
+   },
+   {
+    "word": "ya.",
+    "s": 2.22,
+    "e": 2.38
+   },
+   {
+    "word": "Besok",
+    "s": 2.74,
+    "e": 3.34
+   },
+   {
+    "word": "pagi",
+    "s": 3.34,
+    "e": 3.62
+   },
+   {
+    "word": "biar",
+    "s": 3.62,
+    "e": 3.88
+   },
+   {
+    "word": "bagas",
+    "s": 3.88,
+    "e": 4.18
+   },
+   {
+    "word": "yang",
+    "s": 4.18,
+    "e": 4.3
+   },
+   {
+    "word": "bujuk",
+    "s": 4.3,
+    "e": 4.6
+   },
+   {
+    "word": "damar",
+    "s": 4.6,
+    "e": 4.92
+   },
+   {
+    "word": "pelan",
+    "s": 4.92,
+    "e": 5.18
+   },
+   {
+    "word": "-pelan.",
+    "s": 5.18,
+    "e": 5.54
+   }
+  ]
+ },
+ "bagas_desain_s31": {
+  "cakupan": 0.94,
+  "indo": 0.997,
+  "lain": [
+   [
+    "ms",
+    0.001
+   ],
+   [
+    "en",
+    0.0
+   ]
+  ],
+  "dtk": 7.02,
+  "f0": 169,
+  "variasi_nada": 1.0,
+  "dengar": "CCTV depan sudah beres sejak bulan lalu ya. Besok pagi, biar bagas yang bujuk damar pelan-pelan.",
+  "kata": [
+   {
+    "word": "CCTV",
+    "s": -0.1,
+    "e": 0.5
+   },
+   {
+    "word": "depan",
+    "s": 0.5,
+    "e": 1.02
+   },
+   {
+    "word": "sudah",
+    "s": 1.02,
+    "e": 1.24
+   },
+   {
+    "word": "beres",
+    "s": 1.24,
+    "e": 1.62
+   },
+   {
+    "word": "sejak",
+    "s": 1.62,
+    "e": 1.9
+   },
+   {
+    "word": "bulan",
+    "s": 1.9,
+    "e": 2.16
+   },
+   {
+    "word": "lalu",
+    "s": 2.16,
+    "e": 2.46
+   },
+   {
+    "word": "ya.",
+    "s": 2.46,
+    "e": 2.64
+   },
+   {
+    "word": "Besok",
+    "s": 3.24,
+    "e": 3.92
+   },
+   {
+    "word": "pagi,",
+    "s": 3.92,
+    "e": 4.36
+   },
+   {
+    "word": "biar",
+    "s": 4.78,
+    "e": 4.96
+   },
+   {
+    "word": "bagas",
+    "s": 4.96,
+    "e": 5.32
+   },
+   {
+    "word": "yang",
+    "s": 5.32,
+    "e": 5.46
+   },
+   {
+    "word": "bujuk",
+    "s": 5.46,
+    "e": 5.78
+   },
+   {
+    "word": "damar",
+    "s": 5.78,
+    "e": 6.16
+   },
+   {
+    "word": "pelan",
+    "s": 6.16,
+    "e": 6.44
+   },
+   {
+    "word": "-pelan.",
+    "s": 6.44,
+    "e": 6.8
+   }
+  ]
+ },
+ "bagas_desain_s43": {
+  "cakupan": 0.94,
+  "indo": 0.998,
+  "lain": [
+   [
+    "ms",
+    0.001
+   ],
+   [
+    "en",
+    0.0
+   ]
+  ],
+  "dtk": 6.56,
+  "f0": 213,
+  "variasi_nada": 0.9,
+  "dengar": "CCTV depan sudah beres sejak bulan lalu ya. Besok pagi biar bagas yang bujuk damar pelan-pelan.",
+  "kata": [
+   {
+    "word": "CCTV",
+    "s": -0.1,
+    "e": 0.38
+   },
+   {
+    "word": "depan",
+    "s": 0.38,
+    "e": 0.86
+   },
+   {
+    "word": "sudah",
+    "s": 0.86,
+    "e": 1.06
+   },
+   {
+    "word": "beres",
+    "s": 1.06,
+    "e": 1.42
+   },
+   {
+    "word": "sejak",
+    "s": 1.42,
+    "e": 1.68
+   },
+   {
+    "word": "bulan",
+    "s": 1.68,
+    "e": 1.98
+   },
+   {
+    "word": "lalu",
+    "s": 1.98,
+    "e": 2.26
+   },
+   {
+    "word": "ya.",
+    "s": 2.26,
+    "e": 2.44
+   },
+   {
+    "word": "Besok",
+    "s": 3.52,
+    "e": 4.12
+   },
+   {
+    "word": "pagi",
+    "s": 4.12,
+    "e": 4.46
+   },
+   {
+    "word": "biar",
+    "s": 4.46,
+    "e": 4.76
+   },
+   {
+    "word": "bagas",
+    "s": 4.76,
+    "e": 5.06
+   },
+   {
+    "word": "yang",
+    "s": 5.06,
+    "e": 5.18
+   },
+   {
+    "word": "bujuk",
+    "s": 5.18,
+    "e": 5.46
+   },
+   {
+    "word": "damar",
+    "s": 5.46,
+    "e": 5.84
+   },
+   {
+    "word": "pelan",
+    "s": 5.84,
+    "e": 6.12
+   },
+   {
+    "word": "-pelan.",
+    "s": 6.12,
+    "e": 6.44
+   }
+  ]
+ },
+ "bagas_desain_s7": {
+  "cakupan": 0.94,
+  "indo": 0.997,
+  "lain": [
+   [
+    "en",
+    0.001
+   ],
+   [
+    "ms",
+    0.001
+   ]
+  ],
+  "dtk": 7.84,
+  "f0": 224,
+  "variasi_nada": 2.0,
+  "dengar": "Sisi TV depan sudah beres sejak bulan lalu ya. Besok pagi biar bagas yang bujuk damar pelan-pelan.",
+  "kata": [
+   {
+    "word": "Sisi",
+    "s": -0.1,
+    "e": 0.64
+   },
+   {
+    "word": "TV",
+    "s": 0.64,
+    "e": 1.3
+   },
+   {
+    "word": "depan",
+    "s": 1.3,
+    "e": 1.84
+   },
+   {
+    "word": "sudah",
+    "s": 1.84,
+    "e": 2.14
+   },
+   {
+    "word": "beres",
+    "s": 2.14,
+    "e": 2.6
+   },
+   {
+    "word": "sejak",
+    "s": 2.6,
+    "e": 2.88
+   },
+   {
+    "word": "bulan",
+    "s": 2.88,
+    "e": 3.16
+   },
+   {
+    "word": "lalu",
+    "s": 3.16,
+    "e": 3.52
+   },
+   {
+    "word": "ya.",
+    "s": 3.52,
+    "e": 3.72
+   },
+   {
+    "word": "Besok",
+    "s": 4.26,
+    "e": 4.98
+   },
+   {
+    "word": "pagi",
+    "s": 4.98,
+    "e": 5.3
+   },
+   {
+    "word": "biar",
+    "s": 5.3,
+    "e": 5.6
+   },
+   {
+    "word": "bagas",
+    "s": 5.6,
+    "e": 5.96
+   },
+   {
+    "word": "yang",
+    "s": 5.96,
+    "e": 6.1
+   },
+   {
+    "word": "bujuk",
+    "s": 6.1,
+    "e": 6.52
+   },
+   {
+    "word": "damar",
+    "s": 6.52,
+    "e": 7.02
+   },
+   {
+    "word": "pelan",
+    "s": 7.02,
+    "e": 7.3
+   },
+   {
+    "word": "-pelan.",
+    "s": 7.3,
+    "e": 7.7
+   }
+  ]
+ },
+ "bagas_lisan_s19": {
+  "cakupan": 0.89,
+  "indo": 0.998,
+  "lain": [
+   [
+    "ms",
+    0.001
+   ],
+   [
+    "en",
+    0.0
+   ]
+  ],
+  "dtk": 5.44,
+  "f0": 116,
+  "variasi_nada": 2.9,
+  "dengar": "CCTV depan udah beres dari bulan lalu ya. Besok pagi bir bagas aja yang bujuk damar. Pelan-pelan.",
+  "kata": [
+   {
+    "word": "CCTV",
+    "s": -0.1,
+    "e": 0.6
+   },
+   {
+    "word": "depan",
+    "s": 0.6,
+    "e": 1.22
+   },
+   {
+    "word": "udah",
+    "s": 1.22,
+    "e": 1.34
+   },
+   {
+    "word": "beres",
+    "s": 1.34,
+    "e": 1.62
+   },
+   {
+    "word": "dari",
+    "s": 1.62,
+    "e": 1.78
+   },
+   {
+    "word": "bulan",
+    "s": 1.78,
+    "e": 2.0
+   },
+   {
+    "word": "lalu",
+    "s": 2.0,
+    "e": 2.22
+   },
+   {
+    "word": "ya.",
+    "s": 2.22,
+    "e": 2.38
+   },
+   {
+    "word": "Besok",
+    "s": 2.62,
+    "e": 2.9
+   },
+   {
+    "word": "pagi",
+    "s": 2.9,
+    "e": 3.1
+   },
+   {
+    "word": "bir",
+    "s": 3.1,
+    "e": 3.24
+   },
+   {
+    "word": "bagas",
+    "s": 3.24,
+    "e": 3.52
+   },
+   {
+    "word": "aja",
+    "s": 3.52,
+    "e": 3.68
+   },
+   {
+    "word": "yang",
+    "s": 3.68,
+    "e": 3.84
+   },
+   {
+    "word": "bujuk",
+    "s": 3.84,
+    "e": 4.06
+   },
+   {
+    "word": "damar.",
+    "s": 4.06,
+    "e": 4.4
+   },
+   {
+    "word": "Pelan",
+    "s": 4.64,
+    "e": 5.0
+   },
+   {
+    "word": "-pelan.",
+    "s": 5.0,
+    "e": 5.28
+   }
+  ]
+ },
+ "bagas_lisan_s31": {
+  "cakupan": 0.94,
+  "indo": 0.998,
+  "lain": [
+   [
+    "ms",
+    0.001
+   ],
+   [
+    "en",
+    0.0
+   ]
+  ],
+  "dtk": 5.84,
+  "f0": 111,
+  "variasi_nada": 3.1,
+  "dengar": "CCTV depan udah beres dari bulan lalu ya. Besok pagi biar bagas aja yang bujuk damar. Pelan-pelan.",
+  "kata": [
+   {
+    "word": "CCTV",
+    "s": -0.1,
+    "e": 0.34
+   },
+   {
+    "word": "depan",
+    "s": 0.34,
+    "e": 0.72
+   },
+   {
+    "word": "udah",
+    "s": 0.72,
+    "e": 0.82
+   },
+   {
+    "word": "beres",
+    "s": 0.82,
+    "e": 1.1
+   },
+   {
+    "word": "dari",
+    "s": 1.1,
+    "e": 1.24
+   },
+   {
+    "word": "bulan",
+    "s": 1.24,
+    "e": 1.5
+   },
+   {
+    "word": "lalu",
+    "s": 1.5,
+    "e": 1.72
+   },
+   {
+    "word": "ya.",
+    "s": 1.72,
+    "e": 1.84
+   },
+   {
+    "word": "Besok",
+    "s": 2.24,
+    "e": 2.76
+   },
+   {
+    "word": "pagi",
+    "s": 2.76,
+    "e": 3.0
+   },
+   {
+    "word": "biar",
+    "s": 3.0,
+    "e": 3.22
+   },
+   {
+    "word": "bagas",
+    "s": 3.22,
+    "e": 3.48
+   },
+   {
+    "word": "aja",
+    "s": 3.48,
+    "e": 3.62
+   },
+   {
+    "word": "yang",
+    "s": 3.62,
+    "e": 3.78
+   },
+   {
+    "word": "bujuk",
+    "s": 3.78,
+    "e": 4.04
+   },
+   {
+    "word": "damar.",
+    "s": 4.04,
+    "e": 4.42
+   },
+   {
+    "word": "Pelan",
+    "s": 4.92,
+    "e": 5.4
+   },
+   {
+    "word": "-pelan.",
+    "s": 5.4,
+    "e": 5.64
+   }
+  ]
+ },
+ "bagas_lisan_s43": {
+  "cakupan": 0.94,
+  "indo": 0.998,
+  "lain": [
+   [
+    "ms",
+    0.001
+   ],
+   [
+    "en",
+    0.0
+   ]
+  ],
+  "dtk": 4.8,
+  "f0": 99,
+  "variasi_nada": 3.1,
+  "dengar": "CCTV depan udah beres dari bulan lalu ya. Besok pagi biar bagas aja yang bujuk damar. Pelan-pelan.",
+  "kata": [
+   {
+    "word": "CCTV",
+    "s": -0.1,
+    "e": 0.34
+   },
+   {
+    "word": "depan",
+    "s": 0.34,
+    "e": 0.66
+   },
+   {
+    "word": "udah",
+    "s": 0.66,
+    "e": 0.76
+   },
+   {
+    "word": "beres",
+    "s": 0.76,
+    "e": 1.02
+   },
+   {
+    "word": "dari",
+    "s": 1.02,
+    "e": 1.14
+   },
+   {
+    "word": "bulan",
+    "s": 1.14,
+    "e": 1.36
+   },
+   {
+    "word": "lalu",
+    "s": 1.36,
+    "e": 1.58
+   },
+   {
+    "word": "ya.",
+    "s": 1.58,
+    "e": 1.72
+   },
+   {
+    "word": "Besok",
+    "s": 2.02,
+    "e": 2.38
+   },
+   {
+    "word": "pagi",
+    "s": 2.38,
+    "e": 2.6
+   },
+   {
+    "word": "biar",
+    "s": 2.6,
+    "e": 2.78
+   },
+   {
+    "word": "bagas",
+    "s": 2.78,
+    "e": 3.02
+   },
+   {
+    "word": "aja",
+    "s": 3.02,
+    "e": 3.18
+   },
+   {
+    "word": "yang",
+    "s": 3.18,
+    "e": 3.3
+   },
+   {
+    "word": "bujuk",
+    "s": 3.3,
+    "e": 3.5
+   },
+   {
+    "word": "damar.",
+    "s": 3.5,
+    "e": 3.84
+   },
+   {
+    "word": "Pelan",
+    "s": 4.14,
+    "e": 4.44
+   },
+   {
+    "word": "-pelan.",
+    "s": 4.44,
+    "e": 4.68
+   }
+  ]
+ },
+ "bagas_lisan_s7": {
+  "cakupan": 0.94,
+  "indo": 0.998,
+  "lain": [
+   [
+    "ms",
+    0.001
+   ],
+   [
+    "en",
+    0.0
+   ]
+  ],
+  "dtk": 6.34,
+  "f0": 103,
+  "variasi_nada": 3.0,
+  "dengar": "CCTV depan udah beres dari bulan lalu ya. Besok pagi biar bagas aja yang bujuk damar. Pelan-pelan.",
+  "kata": [
+   {
+    "word": "CCTV",
+    "s": -0.1,
+    "e": 0.4
+   },
+   {
+    "word": "depan",
+    "s": 0.4,
+    "e": 0.96
+   },
+   {
+    "word": "udah",
+    "s": 0.96,
+    "e": 1.36
+   },
+   {
+    "word": "beres",
+    "s": 1.36,
+    "e": 1.64
+   },
+   {
+    "word": "dari",
+    "s": 1.64,
+    "e": 1.78
+   },
+   {
+    "word": "bulan",
+    "s": 1.78,
+    "e": 2.0
+   },
+   {
+    "word": "lalu",
+    "s": 2.0,
+    "e": 2.24
+   },
+   {
+    "word": "ya.",
+    "s": 2.24,
+    "e": 2.42
+   },
+   {
+    "word": "Besok",
+    "s": 2.84,
+    "e": 3.28
+   },
+   {
+    "word": "pagi",
+    "s": 3.28,
+    "e": 3.54
+   },
+   {
+    "word": "biar",
+    "s": 3.54,
+    "e": 3.76
+   },
+   {
+    "word": "bagas",
+    "s": 3.76,
+    "e": 4.04
+   },
+   {
+    "word": "aja",
+    "s": 4.04,
+    "e": 4.26
+   },
+   {
+    "word": "yang",
+    "s": 4.26,
+    "e": 4.42
+   },
+   {
+    "word": "bujuk",
+    "s": 4.42,
+    "e": 4.66
+   },
+   {
+    "word": "damar.",
+    "s": 4.66,
+    "e": 5.02
+   },
+   {
+    "word": "Pelan",
+    "s": 5.36,
+    "e": 5.84
+   },
+   {
+    "word": "-pelan.",
+    "s": 5.84,
+    "e": 6.14
+   }
+  ]
+ },
+ "narator_ardi_lanjut_s19": {
+  "cakupan": 1.0,
+  "indo": 0.997,
+  "lain": [
+   [
+    "ms",
+    0.002
+   ],
+   [
+    "en",
+    0.0
+   ]
+  ],
+  "dtk": 5.01,
+  "f0": 105,
+  "variasi_nada": 3.7,
+  "dengar": "Itu Bagas, sepupu yang paling keras menangis, sambil memeluk bahu damar di pemakaman ayahnya.",
+  "kata": [
+   {
+    "word": "Itu",
+    "s": -0.1,
+    "e": 0.28
+   },
+   {
+    "word": "Bagas,",
+    "s": 0.28,
+    "e": 0.72
+   },
+   {
+    "word": "sepupu",
+    "s": 0.9,
+    "e": 1.38
+   },
+   {
+    "word": "yang",
+    "s": 1.38,
+    "e": 1.5
+   },
+   {
+    "word": "paling",
+    "s": 1.5,
+    "e": 1.7
+   },
+   {
+    "word": "keras",
+    "s": 1.7,
+    "e": 1.94
+   },
+   {
+    "word": "menangis,",
+    "s": 1.94,
+    "e": 2.4
+   },
+   {
+    "word": "sambil",
+    "s": 2.54,
+    "e": 2.94
+   },
+   {
+    "word": "memeluk",
+    "s": 2.94,
+    "e": 3.24
+   },
+   {
+    "word": "bahu",
+    "s": 3.24,
+    "e": 3.46
+   },
+   {
+    "word": "damar",
+    "s": 3.46,
+    "e": 3.76
+   },
+   {
+    "word": "di",
+    "s": 3.76,
+    "e": 3.9
+   },
+   {
+    "word": "pemakaman",
+    "s": 3.9,
+    "e": 4.34
+   },
+   {
+    "word": "ayahnya.",
+    "s": 4.34,
+    "e": 4.78
+   }
+  ]
+ },
+ "narator_ardi_lanjut_s7": {
+  "cakupan": 1.0,
+  "indo": 0.997,
+  "lain": [
+   [
+    "ms",
+    0.002
+   ],
+   [
+    "en",
+    0.0
+   ]
+  ],
+  "dtk": 4.56,
+  "f0": 100,
+  "variasi_nada": 3.6,
+  "dengar": "Itu Bagas, sepupu yang paling keras menangis sambil memeluk bahu damar di pemakaman ayahnya.",
+  "kata": [
+   {
+    "word": "Itu",
+    "s": -0.1,
+    "e": 0.28
+   },
+   {
+    "word": "Bagas,",
+    "s": 0.28,
+    "e": 0.74
+   },
+   {
+    "word": "sepupu",
+    "s": 1.06,
+    "e": 1.48
+   },
+   {
+    "word": "yang",
+    "s": 1.48,
+    "e": 1.58
+   },
+   {
+    "word": "paling",
+    "s": 1.58,
+    "e": 1.78
+   },
+   {
+    "word": "keras",
+    "s": 1.78,
+    "e": 2.0
+   },
+   {
+    "word": "menangis",
+    "s": 2.0,
+    "e": 2.34
+   },
+   {
+    "word": "sambil",
+    "s": 2.34,
+    "e": 2.62
+   },
+   {
+    "word": "memeluk",
+    "s": 2.62,
+    "e": 2.9
+   },
+   {
+    "word": "bahu",
+    "s": 2.9,
+    "e": 3.12
+   },
+   {
+    "word": "damar",
+    "s": 3.12,
+    "e": 3.4
+   },
+   {
+    "word": "di",
+    "s": 3.4,
+    "e": 3.5
+   },
+   {
+    "word": "pemakaman",
+    "s": 3.5,
+    "e": 3.9
+   },
+   {
+    "word": "ayahnya.",
+    "s": 3.9,
+    "e": 4.32
+   }
+  ]
+ },
+ "narator_ardi_s19": {
+  "cakupan": 1.0,
+  "indo": 0.997,
+  "lain": [
+   [
+    "ms",
+    0.002
+   ],
+   [
+    "en",
+    0.0
+   ]
+  ],
+  "dtk": 4.8,
+  "f0": 99,
+  "variasi_nada": 3.6,
+  "dengar": "Itu bagas. Sepupu yang paling keras menangis, sambil memeluk bahu damar di pemakaman ayahnya.",
+  "kata": [
+   {
+    "word": "Itu",
+    "s": -0.1,
+    "e": 0.2
+   },
+   {
+    "word": "bagas.",
+    "s": 0.2,
+    "e": 0.64
+   },
+   {
+    "word": "Sepupu",
+    "s": 0.96,
+    "e": 1.44
+   },
+   {
+    "word": "yang",
+    "s": 1.44,
+    "e": 1.52
+   },
+   {
+    "word": "paling",
+    "s": 1.52,
+    "e": 1.72
+   },
+   {
+    "word": "keras",
+    "s": 1.72,
+    "e": 1.94
+   },
+   {
+    "word": "menangis,",
+    "s": 1.94,
+    "e": 2.38
+   },
+   {
+    "word": "sambil",
+    "s": 2.52,
+    "e": 2.9
+   },
+   {
+    "word": "memeluk",
+    "s": 2.9,
+    "e": 3.16
+   },
+   {
+    "word": "bahu",
+    "s": 3.16,
+    "e": 3.38
+   },
+   {
+    "word": "damar",
+    "s": 3.38,
+    "e": 3.62
+   },
+   {
+    "word": "di",
+    "s": 3.62,
+    "e": 3.74
+   },
+   {
+    "word": "pemakaman",
+    "s": 3.74,
+    "e": 4.14
+   },
+   {
+    "word": "ayahnya.",
+    "s": 4.14,
+    "e": 4.6
+   }
+  ]
+ },
+ "narator_ardi_s7": {
+  "cakupan": 1.0,
+  "indo": 0.997,
+  "lain": [
+   [
+    "ms",
+    0.002
+   ],
+   [
+    "en",
+    0.0
+   ]
+  ],
+  "dtk": 4.8,
+  "f0": 105,
+  "variasi_nada": 3.2,
+  "dengar": "Itu Bagas, sepupu yang paling keras menangis, sambil memeluk bahu damar di pemakaman ayahnya.",
+  "kata": [
+   {
+    "word": "Itu",
+    "s": -0.1,
+    "e": 0.2
+   },
+   {
+    "word": "Bagas,",
+    "s": 0.2,
+    "e": 0.64
+   },
+   {
+    "word": "sepupu",
+    "s": 0.92,
+    "e": 1.28
+   },
+   {
+    "word": "yang",
+    "s": 1.28,
+    "e": 1.38
+   },
+   {
+    "word": "paling",
+    "s": 1.38,
+    "e": 1.58
+   },
+   {
+    "word": "keras",
+    "s": 1.58,
+    "e": 1.8
+   },
+   {
+    "word": "menangis,",
+    "s": 1.8,
+    "e": 2.26
+   },
+   {
+    "word": "sambil",
+    "s": 2.4,
+    "e": 2.8
+   },
+   {
+    "word": "memeluk",
+    "s": 2.8,
+    "e": 3.1
+   },
+   {
+    "word": "bahu",
+    "s": 3.1,
+    "e": 3.36
+   },
+   {
+    "word": "damar",
+    "s": 3.36,
+    "e": 3.64
+   },
+   {
+    "word": "di",
+    "s": 3.64,
+    "e": 3.76
+   },
+   {
+    "word": "pemakaman",
+    "s": 3.76,
+    "e": 4.16
+   },
+   {
+    "word": "ayahnya.",
+    "s": 4.16,
+    "e": 4.58
+   }
+  ]
+ },
+ "narator_asli_s19": {
+  "cakupan": 1.0,
+  "indo": 0.996,
+  "lain": [
+   [
+    "ms",
+    0.003
+   ],
+   [
+    "en",
+    0.0
+   ]
+  ],
+  "dtk": 6.56,
+  "f0": 220,
+  "variasi_nada": 3.6,
+  "dengar": "Itu Bagas, sepupu yang paling keras menangis sambil memeluk bahu damar di pemakaman ayahnya.",
+  "kata": [
+   {
+    "word": "Itu",
+    "s": -0.1,
+    "e": 0.32
+   },
+   {
+    "word": "Bagas,",
+    "s": 0.32,
+    "e": 0.96
+   },
+   {
+    "word": "sepupu",
+    "s": 1.5,
+    "e": 2.0
+   },
+   {
+    "word": "yang",
+    "s": 2.0,
+    "e": 2.14
+   },
+   {
+    "word": "paling",
+    "s": 2.14,
+    "e": 2.42
+   },
+   {
+    "word": "keras",
+    "s": 2.42,
+    "e": 2.82
+   },
+   {
+    "word": "menangis",
+    "s": 2.82,
+    "e": 3.44
+   },
+   {
+    "word": "sambil",
+    "s": 3.44,
+    "e": 3.9
+   },
+   {
+    "word": "memeluk",
+    "s": 3.9,
+    "e": 4.36
+   },
+   {
+    "word": "bahu",
+    "s": 4.36,
+    "e": 4.66
+   },
+   {
+    "word": "damar",
+    "s": 4.66,
+    "e": 5.04
+   },
+   {
+    "word": "di",
+    "s": 5.04,
+    "e": 5.2
+   },
+   {
+    "word": "pemakaman",
+    "s": 5.2,
+    "e": 5.8
+   },
+   {
+    "word": "ayahnya.",
+    "s": 5.8,
+    "e": 6.36
+   }
+  ]
+ },
+ "narator_asli_s7": {
+  "cakupan": 1.0,
+  "indo": 0.998,
+  "lain": [
+   [
+    "ms",
+    0.002
+   ],
+   [
+    "en",
+    0.0
+   ]
+  ],
+  "dtk": 6.56,
+  "f0": 224,
+  "variasi_nada": 2.5,
+  "dengar": "Itu bagas sepupu yang paling keras menangis sambil memeluk bahu damar di pemakaman ayahnya.",
+  "kata": [
+   {
+    "word": "Itu",
+    "s": -0.1,
+    "e": 0.4
+   },
+   {
+    "word": "bagas",
+    "s": 0.4,
+    "e": 1.3
+   },
+   {
+    "word": "sepupu",
+    "s": 1.3,
+    "e": 2.4
+   },
+   {
+    "word": "yang",
+    "s": 2.4,
+    "e": 2.52
+   },
+   {
+    "word": "paling",
+    "s": 2.52,
+    "e": 2.76
+   },
+   {
+    "word": "keras",
+    "s": 2.76,
+    "e": 3.08
+   },
+   {
+    "word": "menangis",
+    "s": 3.08,
+    "e": 3.62
+   },
+   {
+    "word": "sambil",
+    "s": 3.62,
+    "e": 4.02
+   },
+   {
+    "word": "memeluk",
+    "s": 4.02,
+    "e": 4.4
+   },
+   {
+    "word": "bahu",
+    "s": 4.4,
+    "e": 4.72
+   },
+   {
+    "word": "damar",
+    "s": 4.72,
+    "e": 5.1
+   },
+   {
+    "word": "di",
+    "s": 5.1,
+    "e": 5.46
+   },
+   {
+    "word": "pemakaman",
+    "s": 5.46,
+    "e": 5.96
+   },
+   {
+    "word": "ayahnya.",
+    "s": 5.96,
+    "e": 6.42
+   }
+  ]
+ },
+ "narator_desain_s19": {
+  "cakupan": 1.0,
+  "indo": 0.995,
+  "lain": [
+   [
+    "ms",
+    0.004
+   ],
+   [
+    "en",
+    0.0
+   ]
+  ],
+  "dtk": 8.48,
+  "f0": 287,
+  "variasi_nada": 2.2,
+  "dengar": "Itu bagas sepupu yang paling keras menangis sambil memeluk bahu damar di pemakaman ayahnya.",
+  "kata": [
+   {
+    "word": "Itu",
+    "s": -0.1,
+    "e": 0.38
+   },
+   {
+    "word": "bagas",
+    "s": 0.38,
+    "e": 1.16
+   },
+   {
+    "word": "sepupu",
+    "s": 1.16,
+    "e": 2.24
+   },
+   {
+    "word": "yang",
+    "s": 2.24,
+    "e": 2.48
+   },
+   {
+    "word": "paling",
+    "s": 2.48,
+    "e": 2.84
+   },
+   {
+    "word": "keras",
+    "s": 2.84,
+    "e": 3.3
+   },
+   {
+    "word": "menangis",
+    "s": 3.3,
+    "e": 4.02
+   },
+   {
+    "word": "sambil",
+    "s": 4.02,
+    "e": 4.62
+   },
+   {
+    "word": "memeluk",
+    "s": 4.62,
+    "e": 5.14
+   },
+   {
+    "word": "bahu",
+    "s": 5.14,
+    "e": 5.52
+   },
+   {
+    "word": "damar",
+    "s": 5.52,
+    "e": 6.02
+   },
+   {
+    "word": "di",
+    "s": 6.02,
+    "e": 6.72
+   },
+   {
+    "word": "pemakaman",
+    "s": 6.72,
+    "e": 7.56
+   },
+   {
+    "word": "ayahnya.",
+    "s": 7.56,
+    "e": 8.3
+   }
+  ]
+ },
+ "narator_desain_s31": {
+  "cakupan": 1.0,
+  "indo": 0.996,
+  "lain": [
+   [
+    "ms",
+    0.003
+   ],
+   [
+    "en",
+    0.0
+   ]
+  ],
+  "dtk": 5.44,
+  "f0": 209,
+  "variasi_nada": 2.9,
+  "dengar": "Itu bagas, sepupu yang paling keras menangis sambil memeluk bahu damar di pemakaman ayahnya.",
+  "kata": [
+   {
+    "word": "Itu",
+    "s": -0.1,
+    "e": 0.22
+   },
+   {
+    "word": "bagas,",
+    "s": 0.22,
+    "e": 0.72
+   },
+   {
+    "word": "sepupu",
+    "s": 1.04,
+    "e": 1.48
+   },
+   {
+    "word": "yang",
+    "s": 1.48,
+    "e": 1.6
+   },
+   {
+    "word": "paling",
+    "s": 1.6,
+    "e": 1.86
+   },
+   {
+    "word": "keras",
+    "s": 1.86,
+    "e": 2.18
+   },
+   {
+    "word": "menangis",
+    "s": 2.18,
+    "e": 2.7
+   },
+   {
+    "word": "sambil",
+    "s": 2.7,
+    "e": 3.1
+   },
+   {
+    "word": "memeluk",
+    "s": 3.1,
+    "e": 3.48
+   },
+   {
+    "word": "bahu",
+    "s": 3.48,
+    "e": 3.78
+   },
+   {
+    "word": "damar",
+    "s": 3.78,
+    "e": 4.1
+   },
+   {
+    "word": "di",
+    "s": 4.1,
+    "e": 4.26
+   },
+   {
+    "word": "pemakaman",
+    "s": 4.26,
+    "e": 4.78
+   },
+   {
+    "word": "ayahnya.",
+    "s": 4.78,
+    "e": 5.32
+   }
+  ]
+ },
+ "narator_desain_s43": {
+  "cakupan": 1.0,
+  "indo": 0.997,
+  "lain": [
+   [
+    "ms",
+    0.002
+   ],
+   [
+    "en",
+    0.0
+   ]
+  ],
+  "dtk": 8.64,
+  "f0": 200,
+  "variasi_nada": 4.2,
+  "dengar": "Itu bagas, sepupu yang paling keras menangis sambil memeluk bahu damar di pemakaman ayahnya.",
+  "kata": [
+   {
+    "word": "Itu",
+    "s": -0.1,
+    "e": 0.42
+   },
+   {
+    "word": "bagas,",
+    "s": 0.42,
+    "e": 1.56
+   },
+   {
+    "word": "sepupu",
+    "s": 2.36,
+    "e": 3.08
+   },
+   {
+    "word": "yang",
+    "s": 3.08,
+    "e": 3.36
+   },
+   {
+    "word": "paling",
+    "s": 3.36,
+    "e": 3.7
+   },
+   {
+    "word": "keras",
+    "s": 3.7,
+    "e": 4.2
+   },
+   {
+    "word": "menangis",
+    "s": 4.2,
+    "e": 4.8
+   },
+   {
+    "word": "sambil",
+    "s": 4.8,
+    "e": 5.32
+   },
+   {
+    "word": "memeluk",
+    "s": 5.32,
+    "e": 5.8
+   },
+   {
+    "word": "bahu",
+    "s": 5.8,
+    "e": 6.22
+   },
+   {
+    "word": "damar",
+    "s": 6.22,
+    "e": 6.72
+   },
+   {
+    "word": "di",
+    "s": 6.72,
+    "e": 6.96
+   },
+   {
+    "word": "pemakaman",
+    "s": 6.96,
+    "e": 7.7
+   },
+   {
+    "word": "ayahnya.",
+    "s": 7.7,
+    "e": 8.4
+   }
+  ]
+ },
+ "narator_desain_s7": {
+  "cakupan": 0.87,
+  "indo": 0.997,
+  "lain": [
+   [
+    "ms",
+    0.002
+   ],
+   [
+    "en",
+    0.0
+   ]
+  ],
+  "dtk": 7.84,
+  "f0": 189,
+  "variasi_nada": 3.3,
+  "dengar": "Itu bagas kotus pupu yang paling keras menangis sambil memeluk bahu damar di pemakaman ayahnya.",
+  "kata": [
+   {
+    "word": "Itu",
+    "s": -0.1,
+    "e": 0.4
+   },
+   {
+    "word": "bagas",
+    "s": 0.4,
+    "e": 1.28
+   },
+   {
+    "word": "kotus",
+    "s": 1.28,
+    "e": 2.02
+   },
+   {
+    "word": "pupu",
+    "s": 2.02,
+    "e": 2.54
+   },
+   {
+    "word": "yang",
+    "s": 2.54,
+    "e": 2.74
+   },
+   {
+    "word": "paling",
+    "s": 2.74,
+    "e": 3.12
+   },
+   {
+    "word": "keras",
+    "s": 3.12,
+    "e": 3.58
+   },
+   {
+    "word": "menangis",
+    "s": 3.58,
+    "e": 4.26
+   },
+   {
+    "word": "sambil",
+    "s": 4.26,
+    "e": 4.74
+   },
+   {
+    "word": "memeluk",
+    "s": 4.74,
+    "e": 5.32
+   },
+   {
+    "word": "bahu",
+    "s": 5.32,
+    "e": 5.72
+   },
+   {
+    "word": "damar",
+    "s": 5.72,
+    "e": 6.14
+   },
+   {
+    "word": "di",
+    "s": 6.14,
+    "e": 6.32
+   },
+   {
+    "word": "pemakaman",
+    "s": 6.32,
+    "e": 7.02
+   },
+   {
+    "word": "ayahnya.",
+    "s": 7.02,
+    "e": 7.66
+   }
+  ]
+ }
+}

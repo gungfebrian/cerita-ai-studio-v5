@@ -1,0 +1,34 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Georgia,66,&H00F8FAFC,&H000000FF,&H000B0B10,&H80000000,-1,0,0,0,100,100,0.5,0,1,5.5,3.5,2,70,70,380,1
+Style: GoldCaps,Georgia,74,&H0058D8FF,&H000000FF,&H000B0B10,&H90000000,-1,0,0,0,100,100,1.5,0,1,6.5,4.0,2,60,60,375,1
+Style: UjangItalic,Georgia,62,&H00F4F6FA,&H000000FF,&H000B0B10,&H80000000,-1,-1,0,0,100,100,0.5,0,1,5.0,3.0,2,70,70,380,1
+Style: AsepCold,Georgia,68,&H00FFF6E0,&H000000FF,&H00080A12,&H90000000,-1,0,0,0,100,100,0.8,0,1,6.0,4.0,2,70,70,380,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.19,0:00:03.29,Default,,0,0,0,,Di desa ini, lu nggak boleh bangunin\NAsep yang lagi tidur siang.
+Dialogue: 0,0:00:03.30,0:00:05.59,Default,,0,0,0,,Hari ini, ada tiga yang nekat nyoba.
+Dialogue: 0,0:00:07.19,0:00:09.87,GoldCaps,,0,0,0,,"WOI, BANGUN!\NGUA DATANG BUAT NGELAWAN LU!"
+Dialogue: 0,0:00:09.86,0:00:12.75,UjangItalic,,0,0,0,,"Bang, tolong.\NJangan bangunin dia."
+Dialogue: 0,0:00:12.72,0:00:14.16,GoldCaps,,0,0,0,,"TAKUT LU, BOCIL?"
+Dialogue: 0,0:00:14.13,0:00:15.95,UjangItalic,,0,0,0,,"Iya, takut buat abang."
+Dialogue: 0,0:00:16.36,0:00:18.35,GoldCaps,,0,0,0,,"LHO, KOK BISA?"
+Dialogue: 0,0:00:18.40,0:00:20.31,AsepCold,,0,0,0,,"Bangunin gua kalau lu udah mulai."
+Dialogue: 0,0:00:25.45,0:00:29.40,Default,,0,0,0,,Dia bahkan belum buka mata.\NTerus, meteor jatuh dari langit.
+Dialogue: 0,0:00:30.09,0:00:31.03,AsepCold,,0,0,0,,"Salah planet."
+Dialogue: 0,0:00:35.92,0:00:38.21,Default,,0,0,0,,Buat meteor tadi,\Ndia cuma buka satu mata.
+Dialogue: 0,0:00:38.22,0:00:40.78,Default,,0,0,0,,Tiba-tiba, sesuatu berdiri\Nnutupin matahari.
+Dialogue: 0,0:00:41.28,0:00:45.73,GoldCaps,,0,0,0,,"AKU ADALAH AKHIR\NDARI DUNIA INI!"
+Dialogue: 0,0:00:45.74,0:00:48.30,Default,,0,0,0,,Dan buat pertama kalinya hari ini,\NAsep berdiri.
+Dialogue: 0,0:00:48.49,0:00:49.89,AsepCold,,0,0,0,,"Lu ngehalangin cahaya gua."
+Dialogue: 0,0:01:00.57,0:01:03.01,GoldCaps,,0,0,0,,"MAAF YA, BANG."
+Dialogue: 0,0:01:03.12,0:01:04.36,UjangItalic,,0,0,0,,"Ssttt! Jangan berisik!"
+Dialogue: 0,0:01:04.45,0:01:05.79,Default,,0,0,0,,Dan itulah kenapa...

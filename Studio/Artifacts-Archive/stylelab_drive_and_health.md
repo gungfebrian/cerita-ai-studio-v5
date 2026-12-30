@@ -14,7 +14,7 @@
 
 ---
 
-## 2. Folder Google Drive Utama (`[REDACTED-EMAIL]`)
+## 2. Folder Google Drive Utama (`gunkfebrian@gmail.com`)
 
 - **Folder Utama:** https://drive.google.com/drive/folders/1GpMV3winusuZMQ6hohBHoWbKgyknmGMi
 - **Subfolder `StyleLab-4-Artstyles`:** https://drive.google.com/drive/folders/16v0MuXidUn-TGRejrK8vBXemwG4nt3_H

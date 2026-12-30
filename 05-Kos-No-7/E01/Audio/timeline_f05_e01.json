@@ -1,0 +1,103 @@
+{
+  "fps": 30,
+  "total_duration": 33.117,
+  "total_frames": 994,
+  "beats": {
+    "b01_start": 0.0,
+    "b01_end": 7.912,
+    "b02_start": 7.912,
+    "b02_end": 13.998,
+    "b03_start": 13.998,
+    "galon_t": 17.447,
+    "b03_end": 20.974,
+    "b04_start": 20.974,
+    "b04_end": 25.417,
+    "b05_start": 25.417,
+    "b05_end": 29.517,
+    "b06_start": 29.517,
+    "b06_end": 33.117
+  },
+  "lines": [
+    {
+      "id": "L01a_Bagas_VO",
+      "speaker": "bagas_vo",
+      "start": 0.28,
+      "end": 4.637,
+      "duration": 4.357,
+      "pan": 0.0,
+      "sub": "Kos Rp 350 ribu sebulan."
+    },
+    {
+      "id": "L01b_Bagas_VO",
+      "speaker": "bagas_vo",
+      "start": 4.877,
+      "end": 7.692,
+      "duration": 2.815,
+      "pan": 0.0,
+      "sub": "Syaratnya cuma satu\nlewat jam 2 pagi."
+    },
+    {
+      "id": "L02a_Bagas_Mutter",
+      "speaker": "bagas_live",
+      "start": 8.112,
+      "end": 10.586,
+      "duration": 2.474,
+      "pan": -0.1,
+      "sub": "\"Paling biar nggak nyolong sosis.\""
+    },
+    {
+      "id": "L02b_Bagas_Broke",
+      "speaker": "bagas_live",
+      "start": 10.826,
+      "end": 13.758,
+      "duration": 2.932,
+      "pan": -0.1,
+      "sub": "\"Saldo gue aja tinggal empat ribu.\""
+    },
+    {
+      "id": "L03a_Bagas_Count",
+      "speaker": "bagas_live",
+      "start": 14.158,
+      "end": 17.327,
+      "duration": 3.169,
+      "pan": -0.08,
+      "sub": "\"Satu, dua, tiga.\nCuma tiga botol kok.\""
+    },
+    {
+      "id": "L03b_Bagas_Uneasy",
+      "speaker": "bagas_live",
+      "start": 18.047,
+      "end": 20.754,
+      "duration": 2.707,
+      "pan": -0.08,
+      "sub": "\"Loh, angin dari mana?\""
+    },
+    {
+      "id": "L04a_BuDar_Calm",
+      "speaker": "budar",
+      "start": 21.354,
+      "end": 23.413,
+      "duration": 2.059,
+      "pan": 0.18,
+      "sub": "\"Kok sudah ditutup, Mas Bagas?\""
+    },
+    {
+      "id": "L04b_BuDar_Four",
+      "speaker": "budar",
+      "start": 23.793,
+      "end": 25.157,
+      "duration": 1.364,
+      "pan": 0.18,
+      "sub": "\"Botolnya kan tadi empat.\""
+    },
+    {
+      "id": "L05_Bagas_Move",
+      "speaker": "bagas_live",
+      "start": 26.867,
+      "end": 29.217,
+      "duration": 2.35,
+      "pan": -0.1,
+      "sub": "\"Oke, tidur. Besok pindah.\""
+    }
+  ]
+}

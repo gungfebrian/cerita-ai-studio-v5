@@ -1,0 +1,139 @@
+{
+ "version": "6.1",
+ "state": "preflight_only",
+ "jobs": [
+  {
+   "id": "SB01_P01",
+   "source": "Serial-Section-B/01-Tanda-Tangan-Hari-Jumat/Part-01",
+   "shots": 8,
+   "original_frames": 2098,
+   "base_sha256": "2593b6d3017c18aa631dc18f429e82265f087df25ae253582ef45865946e42b3",
+   "dialogue": [
+    "L08",
+    "L09",
+    "L12",
+    "L15"
+   ],
+   "narration": [
+    "L01",
+    "L02",
+    "L03",
+    "L04",
+    "L05",
+    "L06",
+    "L07",
+    "L10",
+    "L11",
+    "L13",
+    "L14",
+    "L16"
+   ],
+   "original_clips": 16,
+   "voice_lock": false,
+   "render_started": false
+  },
+  {
+   "id": "SB01_P02",
+   "source": "Serial-Section-B/01-Tanda-Tangan-Hari-Jumat/Part-02",
+   "shots": 8,
+   "original_frames": 2031,
+   "base_sha256": "9bb0bca0b35eb87eda23811177c41a768b1cce5e23a426e2f025777e28911026",
+   "dialogue": [
+    "L02",
+    "L04",
+    "L08",
+    "L10",
+    "L11"
+   ],
+   "narration": [
+    "L01",
+    "L03",
+    "L05",
+    "L06",
+    "L07",
+    "L09",
+    "L12"
+   ],
+   "original_clips": 12,
+   "voice_lock": false,
+   "render_started": false
+  },
+  {
+   "id": "SB01_P03",
+   "source": "Serial-Section-B/01-Tanda-Tangan-Hari-Jumat/Part-03",
+   "shots": 9,
+   "original_frames": 2332,
+   "base_sha256": "128bd2e4d5a6fbd4e279a277abccec2b8798798f5705b7dd090dfc270ea54792",
+   "dialogue": [
+    "L02",
+    "L03",
+    "L05",
+    "L06",
+    "L07"
+   ],
+   "narration": [
+    "L01",
+    "L04",
+    "L08",
+    "L09",
+    "L10",
+    "L11",
+    "L12"
+   ],
+   "original_clips": 12,
+   "voice_lock": false,
+   "render_started": false
+  },
+  {
+   "id": "Asep_E03",
+   "source": "Aura-Video/Episode-03-Mimpi-Demam",
+   "shots": 8,
+   "original_frames": 1248,
+   "base_sha256": "78639ecdaa0d01f19404cd51bb3867357623ab3105bbc790a8ef598555741b64",
+   "dialogue": [
+    "L01",
+    "L02",
+    "L03",
+    "L06",
+    "L07",
+    "L08",
+    "L09"
+   ],
+   "narration": [
+    "L04",
+    "L05",
+    "L10"
+   ],
+   "original_clips": 0,
+   "voice_lock": false,
+   "render_started": false
+  }
+ ],
+ "preview": {
+  "width": 360,
+  "height": 640,
+  "fps": 12,
+  "subtitle": "id",
+  "max_lines": 2,
+  "concurrency": 1
+ },
+ "wardrobe": "B",
+ "p02_assets": {
+  "Master_Damar.blend": "75b033b2a94cd0e6f2d4b224562fd68b79c58602b4610eb95736344a4b08c1a1",
+  "Master_Bagas.blend": "e95eded67ceb47313bdf1ecf776b1b923d2876455411bb4a6e802c48d5a63fbd",
+  "Master_Hendra.blend": "f725f34bce15c78c60c7c41ec2aef6d41463bbe76641450dce62e16561770150",
+  "Master_Notaris.blend": "43d9dc2293dc58b62c396e3fce642615555c602b0b5c9cbf9207e4c55b936f45",
+  "Master_DamarH.blend": "3cb551dadc305d951444c6ccafbf4ff7ae457f11778c7d6064377db726414c38",
+  "Master_BagasH.blend": "52bf3f82dd0b3251c120f9c0825241498815e87f3d08d05f62abc0c7c613f494",
+  "Master_Saksi.blend": "63270b8b34b8d86f83a0d49b48ce9322cf19bee91aa064e15e601f1658e2bafa",
+  "Stage_RuangMakan.blend": "d2ad9ecc2a73cde4fe31f19a3a7ad6f7b1cb3a85e3d67967ba208eefc96b4f65",
+  "Stage_Bengkel.blend": "3fff5865a60e10dab049dafd7523816dcf401206a36359920cabe1e9cf2db4d5",
+  "Stage_Makam.blend": "db9225a4c799a62557b3941d824032037dd6b4bc243003a34d34c69954ad6eba",
+  "Stage_Notaris.blend": "08558fa789221e4c4a45f5164c8537a945271291b07c8750835e6e7f6bafe0d4",
+  "Stage_PosKopi.blend": "eedc269b8dc70f858351e2388fa38494ad95253e92b3852991127cf680951cb8",
+  "Props_P02.blend": "ca724eff947d10a42950292d2feadd2c18678c651acac5268a8f537d220bedab"
+ },
+ "p02_draft": "8560ae7769934261f5d56e4c104de5bd82c0fcc40f0b52326d8f090c451f83a1",
+ "p02_source": "b0afe31417e02dfca3b9339643e82cb672ca906d4d8a8e653f20affc69b2df93",
+ "p02_timing": "original reference only"
+}

@@ -1,0 +1,50 @@
+{
+  "Damar": {
+    "bones": 23,
+    "objects": 99,
+    "gap_m": 0.0,
+    "tip_travel_m": 0.07252795259458278,
+    "sleeve": "long",
+    "override": true
+  },
+  "Bagas": {
+    "bones": 23,
+    "objects": 95,
+    "gap_m": 1.1920928955078125e-07,
+    "tip_travel_m": 0.07252800636573854,
+    "sleeve": "short",
+    "override": true
+  },
+  "Hendra": {
+    "bones": 23,
+    "objects": 106,
+    "gap_m": 0.0,
+    "tip_travel_m": 0.0725279646329047,
+    "sleeve": "long",
+    "override": true
+  },
+  "Notaris": {
+    "bones": 23,
+    "objects": 93,
+    "gap_m": 4.76837158203125e-07,
+    "tip_travel_m": 0.07252777402590638,
+    "sleeve": "long",
+    "override": true
+  },
+  "DamarH": {
+    "bones": 23,
+    "objects": 99,
+    "gap_m": 4.76837158203125e-07,
+    "tip_travel_m": 0.07252777402590638,
+    "sleeve": "long",
+    "override": true
+  },
+  "BagasH": {
+    "bones": 23,
+    "objects": 98,
+    "gap_m": 0.0,
+    "tip_travel_m": 0.07252800636573854,
+    "sleeve": "short",
+    "override": true
+  }
+}

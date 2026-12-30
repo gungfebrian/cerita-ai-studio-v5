@@ -1,40 +1,86 @@
-# Secrets & local configs (NEVER commit!)
+# =====================================================================
+# Cerita-AI Studio — Precision Git Rules (V5 / V6 / V6.2+)
+# Tracks 100% of code, scripts, rules, story contracts, and Vault ledger.
+# Excludes secrets, temp caches, and heavy media (protected by Studio/Vault).
+# =====================================================================
+
+# 1. Secrets & local credentials (NEVER commit!)
 .env
-Studio/RunPod/runpod.env
+*.env
+!.env.example
+!.env.mac.example
+!.env.nvidia.example
+!Studio/RunPod/runpod.env.example
 *.key
 *.pem
 .gdrive_folder_id
 
-# Heavy generated media & downloaded CC0 binary assets (re-downloaded via scripts/download_assets.py)
+# 2. Heavy media & 3D binary assets (archived via Studio/Alat/studio_vault.py)
 *.mp4
 *.mov
 *.mkv
+*.avi
+*.webm
 *.wav
 *.mp3
 *.flac
+*.m4a
+*.aac
+*.ogg
 *.blend
 *.blend1
+*.blend2
 *.hdr
 *.exr
 *.glb
 *.gltf
 *.bin
 *.fbx
+*.obj
+*.mtl
+*.rgb
+*.raw
+*.zip
+*.tar
+*.gz
+*.pdf
+
+# 3. Generated render outputs, frame caches & heavy HTML/image dumps
+**/Output/
+**/keluar/
+**/frames/
+**/stills/
+**/take/
+**/.build/
+**/_shots_cache/
+**/_tmp_*/
+**/PILIH-SUARA.html
+**/Studio-Gemini.html
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Keep curated lightweight documentation thumbnails & media ledger tracked!
+!Studio/Artifacts-Archive/*.png
+!Studio/Artifacts-Archive/*.md
+!Studio/Vault/media_ledger.json
+!Studio/Vault/README-VAULT.md
+
+# Local APFS Copy-on-Write binary vault (0-byte CoW clones synced to Drive)
+Studio/Vault/Immutable-Archive/
+
+# 4. External CC0 asset libraries (re-downloaded via scripts/download_assets.py)
 Studio/Assets-Photoreal/HDRI/
 Studio/Assets-Photoreal/Textures/
 Studio/Assets-Photoreal/Models/
 Studio/Assets-Photoreal/QC/
 Studio/Assets-Photoreal/manifest.json
 Studio/Master-Rigs/*.blend
-Studio/Assets-Animations/*.fbx
-Studio/Assets-Animations/*.glb
+Studio/Assets-Animations/
 Assets-CC0-Models/*.glb
-Episodes/*/Output/
-Episodes/*/Audio/clips/
-Episodes/*/Audio/stems/
-_shots_cache/
 
-# Python / OS / IDE noise
+# 5. Python / OS / runtime logs & compiled Mach-O executables
 .venv*/
 venv/
 __pycache__/
@@ -43,3 +89,10 @@ __pycache__/
 Thumbs.db
 *.log
 *.jsonl
+*.err
+*.lock
+Aura-Video/Assets/Blender*/mux_serif_subtitles
+Aura-Video/Assets/Blender*/mux_serif_subtitles_v[0-9]
+01R-Empat-Menit/Animasi-3D/render_3d
+01R-Empat-Menit/**/build/
+.build/

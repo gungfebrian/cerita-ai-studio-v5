@@ -1,0 +1,212 @@
+{
+  "episode": "SB01_P01_Jangan_Hentikan_Orang_Serakah",
+  "series_dir": "Serial-Section-B/01-Tanda-Tangan-Hari-Jumat",
+  "choreography_bible": "Serial-Section-B/01-Tanda-Tangan-Hari-Jumat/CHOREOGRAPHY-BIBLE-SB01.md",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "target_duration_sec": 74.0,
+  "total_frames": 1776,
+  "workflow_version": "V5_MultiShot_AntiLeak",
+  "stage_set": "SET_A_GarageOffice_And_GlassArchive",
+  "mandatory_mesh_hides": [
+    "Protagonist_A_Backpack",
+    "Protagonist_B_Backpack",
+    "Protagonist_B_Cap"
+  ],
+  "audio_contract": {
+    "target_lufs": -15.0,
+    "max_true_peak_mp4_dbtp": -1.5,
+    "whisper_min_coverage": 0.85,
+    "narration_lipsync_rule": "CRITICAL: Mouth MUST stay closed (0.12) during all Narator lines AND during L15 (Damar internal monologue behind glass!). Only animate 3D mouth on L08, L09 (aris) and L12 (bagas).",
+    "active_mouth_lines": {
+      "L08": "aris",
+      "L09": "aris",
+      "L12": "bagas"
+    }
+  },
+  "shots": [
+    {
+      "id": "Sh01",
+      "script": "Blender/shots/render_sh01.py",
+      "start_frame": 1,
+      "end_frame": 156,
+      "micro_header": "BELUM 40 HARI",
+      "lines": ["L01"],
+      "lighting_mode": "office_amber_rainy_night",
+      "camera": {
+        "preset": "preset_parallax_truck",
+        "pos_start": [-0.85, 0.85, 1.32],
+        "lateral_offset": [0.24, 0.04, 0.0],
+        "target": [0.05, 2.30, 1.02],
+        "lens_mm": 45.0,
+        "dof_fstop": 2.8,
+        "handheld": 0.7
+      },
+      "blocking": {
+        "damar": {"loc": [-0.45, 1.75, 0.0], "rot_z_deg": 25.0, "nla_action": "Sit_Chair_Idle", "overlay_action": "Use_Item", "eyelids": [0.72, 0.72], "mouth": "closed"},
+        "aris":  {"loc": [0.15, 2.95, 0.0],  "rot_z_deg": 195.0, "nla_action": "Sit_Chair_Idle", "eyelids": [0.85, 0.85], "mouth": "closed"}
+      },
+      "props_xyz": {
+        "DeedFolder": [-0.10, 2.25, 0.75],
+        "Printer3Sheets_Chekhov1": [0.62, 2.35, 0.75],
+        "ForegroundCoffeeCup": [-0.52, 1.22, 0.75]
+      }
+    },
+    {
+      "id": "Sh02",
+      "script": "Blender/shots/render_sh02.py",
+      "start_frame": 157,
+      "end_frame": 331,
+      "micro_header": "TINTA ITU KERING",
+      "micro_header_switch_at_frame": {"frame": 293, "text": "<< MUNDUR 48 JAM"},
+      "lines": ["L02", "L03"],
+      "vfx_cue": "Frame 293-331: VHS PAUSE freeze + scanline chromatic rewind transition",
+      "camera": {
+        "preset": "preset_snap_crash_zoom",
+        "pos_start": [0.55, 2.85, 1.38],
+        "pos_end": [0.12, 2.28, 1.30],
+        "target": [-0.42, 1.75, 1.26],
+        "lens_start": 38.0,
+        "lens_end": 72.0,
+        "dutch_deg": -3.0
+      },
+      "blocking": {
+        "damar": {"loc": [-0.45, 1.75, 0.0], "rot_z_deg": 25.0, "nla_action": "Sit_Chair_Idle", "eyelids_transition": [[0.72, 0.72], [0.58, 0.58]], "mouth": "closed"},
+        "aris":  {"loc": [0.15, 2.95, 0.0],  "rot_z_deg": 195.0, "nla_action": "Use_Item", "mouth": "closed"}
+      }
+    },
+    {
+      "id": "Sh03",
+      "script": "Blender/shots/render_sh03.py",
+      "start_frame": 332,
+      "end_frame": 588,
+      "micro_header": "SELISIH SOLAR",
+      "lines": ["L04", "L05"],
+      "lighting_mode": "archive_warm_desk_lamp_plus_cyan_laptop",
+      "camera": {
+        "preset": "preset_ots_reverse",
+        "pos": [-0.52, -2.65, 1.44],
+        "target": [0.02, -1.48, 0.96],
+        "lens_mm": 52.0
+      },
+      "blocking": {
+        "damar": {"loc": [0.0, -2.10, 0.0], "rot_z_deg": 0.0, "nla_action": "Sit_Chair_Idle", "eyelids": [0.80, 0.80], "blink_at_frame": 445, "mouth": "closed"}
+      },
+      "props_xyz": {
+        "LaptopEFaktur_Chekhov2": [0.0, -1.48, 0.75]
+      }
+    },
+    {
+      "id": "Sh04",
+      "script": "Blender/shots/render_sh04.py",
+      "start_frame": 589,
+      "end_frame": 816,
+      "micro_header": "REKENING SIAPA?",
+      "lines": ["L06", "L07"],
+      "lighting_cue": "At frame 735 (door unlock SFX), main office amber light turns ON (55W) and Damar's desk lamp clicks OFF (0W), leaving cyan laptop glow + moonlight rim.",
+      "camera": {
+        "preset": "preset_whip_pan",
+        "pos": [-0.38, -1.95, 1.34],
+        "target_start": [0.0, -1.48, 0.92],
+        "target_end": [0.55, 0.0, 1.35],
+        "whip_start_frame": 730,
+        "lens_mm": 36.0
+      },
+      "blocking": {
+        "damar": {"loc": [0.0, -2.10, 0.0], "rot_z_deg": 0.0, "nla_action": "Sit_Chair_StandUp", "stand_at_frame": 740, "eyelids": [0.90, 0.90], "mouth": "closed"}
+      }
+    },
+    {
+      "id": "Sh05",
+      "script": "Blender/shots/render_sh05.py",
+      "start_frame": 817,
+      "end_frame": 1116,
+      "micro_header": "SUARA DI DEPAN",
+      "lines": ["L08", "L09"],
+      "lighting_mode": "teal_dark_archive_peeking_into_amber_office",
+      "camera": {
+        "preset": "preset_parallax_truck",
+        "pos_start": [-0.30, -0.75, 1.54],
+        "lateral_offset": [-0.16, 0.0, 0.0],
+        "target": [0.15, 2.25, 1.48],
+        "lens_mm": 58.0,
+        "dof_fstop": 3.2
+      },
+      "blocking": {
+        "aris":  {"loc": [-0.25, 2.05, 0.0], "rot_z_deg": 115.0, "nla_action": "Interact", "mouth": "lipsync_L08_L09"},
+        "bagas": {"loc": [1.05, 2.35, 0.0],  "rot_z_deg": 270.0, "nla_action": "Idle_A",   "note": "Partially occluded by partition pillar X=+0.95 until Sh06!", "mouth": "closed"}
+      },
+      "props_xyz": {
+        "ForegroundFileRack": [-0.55, -0.50, 0.0]
+      }
+    },
+    {
+      "id": "Sh06",
+      "script": "Blender/shots/render_sh06.py",
+      "start_frame": 1117,
+      "end_frame": 1380,
+      "micro_header": "ORANG KEDUA",
+      "lines": ["L10", "L11", "L12"],
+      "sub_cut_internal": "Frames 1117-1255: crash-zoom on Bagas stepping into amber light; Frames 1256-1315: tight reaction on Damar's eyes widening behind glass; Frames 1316-1380: Bagas speaking L12.",
+      "camera": {
+        "preset": "preset_snap_crash_zoom",
+        "pos_start": [-0.35, -0.55, 1.56],
+        "pos_end": [-0.10, 0.35, 1.58],
+        "target": [0.45, 2.20, 1.58],
+        "lens_start": 40.0,
+        "lens_end": 78.0,
+        "dutch_deg": -4.5,
+        "impact_frames": [[1152, 0.7]]
+      },
+      "blocking": {
+        "bagas": {"loc_start": [1.05, 2.35, 0.0], "loc_end": [0.45, 2.20, 0.0], "rot_z_deg": 215.0, "nla_walk": "Walking_A", "nla_idle": "Idle_A", "mouth": "lipsync_L12_only"},
+        "damar": {"loc": [0.42, -0.32, 0.0], "rot_z_deg": 10.0, "nla_action": "Idle_A", "eyelids_shock_to_cold": [[1.0, 1.0], [0.62, 0.62]], "mouth": "closed"}
+      }
+    },
+    {
+      "id": "Sh07",
+      "script": "Blender/shots/render_sh07.py",
+      "start_frame": 1381,
+      "end_frame": 1596,
+      "micro_header": "SATU DORONGAN",
+      "lines": ["L13", "L14"],
+      "camera": {
+        "preset": "preset_deadpan_breathing",
+        "pos": [0.35, -0.82, 1.12],
+        "target": [0.72, -0.04, 1.00],
+        "push_in_m": 0.12,
+        "lens_mm": 55.0,
+        "handheld": 0.55
+      },
+      "blocking": {
+        "damar": {"loc": [0.52, -0.44, 0.0], "rot_z_deg": 18.0, "nla_action": "Interact", "release_handle_at_frame": 1510, "eyelids": [0.60, 0.60], "mouth": "closed"}
+      },
+      "props_xyz": {
+        "ArchiveDoorHandle": [0.72, -0.04, 1.00],
+        "BackgroundPrinter3Sheets_VisibleThroughGlass": [0.62, 2.35, 0.75]
+      }
+    },
+    {
+      "id": "Sh08",
+      "script": "Blender/shots/render_sh08.py",
+      "start_frame": 1597,
+      "end_frame": 1776,
+      "micro_header": "ATURAN PERTAMA",
+      "micro_header_switch_at_frame": {"frame": 1716, "text": "BERSAMBUNG"},
+      "lines": ["L15", "L16"],
+      "lighting_mode": "chiaroscuro_cyan_glasses_reflection_plus_amber_bg_bokeh",
+      "camera": {
+        "preset": "preset_deadpan_breathing",
+        "pos": [0.38, -1.05, 1.62],
+        "target": [0.42, -0.32, 1.60],
+        "push_in_m": 0.10,
+        "lens_mm": 65.0,
+        "handheld": 0.50
+      },
+      "blocking": {
+        "damar": {"loc": [0.42, -0.32, 0.0], "rot_z_deg": 175.0, "nla_action": "Use_Item", "prop_in_hand": "SmartphoneNoFlash", "eyelids": [0.56, 0.56], "mouth": "closed_internal_monologue"}
+      }
+    }
+  ]
+}

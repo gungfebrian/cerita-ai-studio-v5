@@ -1,0 +1,56 @@
+{
+  "Damar": {
+    "keyed_frames": [
+      1,
+      4,
+      8,
+      12
+    ],
+    "thumb_change_m": 0.05592889813826034
+  },
+  "Bagas": {
+    "keyed_frames": [
+      1,
+      4,
+      8,
+      12
+    ],
+    "thumb_change_m": 0.055928880445610826
+  },
+  "Hendra": {
+    "keyed_frames": [
+      1,
+      4,
+      8,
+      12
+    ],
+    "thumb_change_m": 0.05592889813826034
+  },
+  "Notaris": {
+    "keyed_frames": [
+      1,
+      4,
+      8,
+      12
+    ],
+    "thumb_change_m": 0.05592889813826034
+  },
+  "DamarH": {
+    "keyed_frames": [
+      1,
+      4,
+      8,
+      12
+    ],
+    "thumb_change_m": 0.05592889813826034
+  },
+  "BagasH": {
+    "keyed_frames": [
+      1,
+      4,
+      8,
+      12
+    ],
+    "thumb_change_m": 0.055928880445610826
+  }
+}

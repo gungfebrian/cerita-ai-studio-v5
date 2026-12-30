@@ -1,0 +1,169 @@
+{
+  "fps": 30,
+  "sample_rate": 48000,
+  "total_duration": 49.189,
+  "total_frames": 1476,
+  "beats": {
+    "b01_start": 0.0,
+    "b01_end": 4.91,
+    "b02_start": 4.91,
+    "b02_end": 14.256,
+    "b03_start": 14.256,
+    "items_t": 15.892,
+    "bangsat_t": 19.444,
+    "anjing_t": 21.353,
+    "b03_end": 23.542,
+    "b04_start": 23.542,
+    "slip_snap": 25.752,
+    "b04_end": 28.588,
+    "b05_start": 28.588,
+    "clink_t": 35.643,
+    "b05_end": 38.725,
+    "b06_start": 38.725,
+    "buzz_t": 43.694,
+    "menace_t": 43.974,
+    "b06_end": 49.189
+  },
+  "lines": [
+    {
+      "id": "L01_Dika_VO_Hook",
+      "speaker": "dika_vo",
+      "start": 0.25,
+      "end": 4.73,
+      "duration": 4.48,
+      "pan": 0.0,
+      "sub_raw": "Temen gue satu ini\npaling muka tembok se-Jakarta.",
+      "sub_bleep": "Temen gue satu ini\npaling muka tembok se-Jakarta."
+    },
+    {
+      "id": "L02a_Rafi_Broke",
+      "speaker": "rafi",
+      "start": 5.01,
+      "end": 9.246,
+      "duration": 4.236,
+      "pan": 0.16,
+      "sub_raw": "\"Bro, cashflow gue lagi ketahan.\nLagi bokek parah.\"",
+      "sub_bleep": "\"Bro, cashflow gue lagi ketahan.\nLagi bokek parah.\""
+    },
+    {
+      "id": "L02b_Rafi_Ask",
+      "speaker": "rafi",
+      "start": 9.426,
+      "end": 11.09,
+      "duration": 1.664,
+      "pan": 0.16,
+      "sub_raw": "\"Lo talangin dulu ya yang ini?\"",
+      "sub_bleep": "\"Lo talangin dulu ya yang ini?\""
+    },
+    {
+      "id": "L02c_Dika_Polite",
+      "speaker": "dika_live",
+      "start": 11.31,
+      "end": 14.096,
+      "duration": 2.786,
+      "pan": -0.16,
+      "sub_raw": "\"Oh, iya santai aja, Raf.\nGampang kok.\"",
+      "sub_bleep": "\"Oh, iya santai aja, Raf.\nGampang kok.\""
+    },
+    {
+      "id": "L03a_Dika_VO_Bokek",
+      "speaker": "dika_vo",
+      "start": 14.336,
+      "end": 15.752,
+      "duration": 1.416,
+      "pan": 0.0,
+      "sub_raw": "Bokek? Bokek bapak lo!",
+      "sub_bleep": "Bokek? Bokek bapak lo!"
+    },
+    {
+      "id": "L03b_Dika_VO_Items",
+      "speaker": "dika_vo",
+      "start": 15.892,
+      "end": 19.284,
+      "duration": 3.392,
+      "pan": 0.0,
+      "sub_raw": "Sepatu baru, matcha segalon,\ntas merah ngejreng!",
+      "sub_bleep": "Sepatu baru, matcha segalon,\ntas merah ngejreng!"
+    },
+    {
+      "id": "L03c_Dika_VO_Bangsat",
+      "speaker": "dika_vo",
+      "start": 19.444,
+      "end": 21.173,
+      "duration": 1.729,
+      "pan": 0.0,
+      "sub_raw": "Isinya apaan, bangsat!",
+      "sub_bleep": "Isinya apaan, b*ngsat!"
+    },
+    {
+      "id": "L03d_Dika_VO_Anjing",
+      "speaker": "dika_vo",
+      "start": 21.353,
+      "end": 23.382,
+      "duration": 2.029,
+      "pan": 0.0,
+      "sub_raw": "Utang lo bulan lalu aja\nbelum lunas, anjing!",
+      "sub_bleep": "Utang lo bulan lalu aja\nbelum lunas, anj*ng!"
+    },
+    {
+      "id": "L04a_Dika_SlipStart",
+      "speaker": "dika_live",
+      "start": 23.622,
+      "end": 25.702,
+      "duration": 2.08,
+      "pan": -0.12,
+      "sub_raw": "\"Eh Raf, lo tuh beneran—\"",
+      "sub_bleep": "\"Eh Raf, lo tuh beneran—\""
+    },
+    {
+      "id": "L04b_Dika_FakeSweet",
+      "speaker": "dika_live",
+      "start": 25.842,
+      "end": 28.368,
+      "duration": 2.526,
+      "pan": -0.12,
+      "sub_raw": "\"—lucu banget sepatunya!\nBeli di mana?\"",
+      "sub_bleep": "\"—lucu banget sepatunya!\nBeli di mana?\""
+    },
+    {
+      "id": "L05a_Rafi_Smug",
+      "speaker": "rafi",
+      "start": 28.708,
+      "end": 35.423,
+      "duration": 6.715,
+      "pan": 0.16,
+      "sub_raw": "\"Wah thanks Bro! Self-reward nih.\nRezeki anak sholeh.\"",
+      "sub_bleep": "\"Wah thanks Bro! Self-reward nih.\nRezeki anak sholeh.\""
+    },
+    {
+      "id": "L05b_Dika_DeadInside",
+      "speaker": "dika_live",
+      "start": 35.923,
+      "end": 38.445,
+      "duration": 2.522,
+      "pan": -0.14,
+      "sub_raw": "\"Hehe. Mantap.\"",
+      "sub_bleep": "\"Hehe. Mantap.\""
+    },
+    {
+      "id": "L06a_Rafi_Croffle",
+      "speaker": "rafi",
+      "start": 38.825,
+      "end": 43.554,
+      "duration": 4.729,
+      "pan": 0.16,
+      "sub_raw": "\"Bungkusin croffle dua buat besok.\nMasukin bill lo sekalian ya!\"",
+      "sub_bleep": "\"Bungkusin croffle dua buat besok.\nMasukin bill lo sekalian ya!\""
+    },
+    {
+      "id": "L06b_Dika_VO_Menace",
+      "speaker": "dika_vo",
+      "start": 43.974,
+      "end": 47.939,
+      "duration": 3.965,
+      "pan": 0.0,
+      "sub_raw": "Tarik napas, Dik.\nBesok gue tagih sama bunganya.",
+      "sub_bleep": "Tarik napas, Dik.\nBesok gue tagih sama bunganya."
+    }
+  ]
+}

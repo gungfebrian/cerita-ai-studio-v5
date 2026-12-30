@@ -1,0 +1,59 @@
+{
+  "episode": "E03",
+  "fps": 30,
+  "total_duration": 25.098,
+  "total_frames": 753,
+  "beats": {
+    "b01_end": 5.043,
+    "b02_end": 9.02,
+    "c1": 9.27,
+    "c2": 9.45,
+    "gf": 9.53,
+    "bus_cut": 10.98,
+    "b04_end": 17.178,
+    "sw_on": 22.598,
+    "end": 25.098
+  },
+  "lines": [
+    {
+      "id": "E03_01_SariVO",
+      "speaker": "sari_vo",
+      "start": 0.25,
+      "end": 4.823,
+      "pan": 0.0,
+      "sub": "Kalau dia nggak bisa ingat aku,\nbiar kita mulai dari nol."
+    },
+    {
+      "id": "E03_02_Sari",
+      "speaker": "sari",
+      "start": 5.203,
+      "end": 8.78,
+      "pan": 0.0,
+      "sub": "\"Kali ini, biar gantian aku\nyang jatuh cinta duluan.\""
+    },
+    {
+      "id": "E03_04a_Bima",
+      "speaker": "bima",
+      "start": 11.43,
+      "end": 13.445,
+      "pan": 0.16,
+      "sub": "\"Permisi, Mbak.\nBoleh pinjem pulpen?\""
+    },
+    {
+      "id": "E03_04b_Sari",
+      "speaker": "sari",
+      "start": 13.745,
+      "end": 16.728,
+      "pan": -0.16,
+      "sub": "\"Boleh.\nKebetulan selalu kubawa.\""
+    },
+    {
+      "id": "E03_06_SariVO",
+      "speaker": "sari_vo",
+      "start": 18.028,
+      "end": 22.348,
+      "pan": 0.0,
+      "sub": "Nggak tahu kenapa, rasanya\naku baru aja ketemu rumah."
+    }
+  ]
+}

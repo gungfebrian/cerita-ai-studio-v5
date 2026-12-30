@@ -1,0 +1,177 @@
+{
+ "title": "ASEP EP 2: JURU PARKIR SEMESTA",
+ "fps": 24,
+ "total_frames": 1304,
+ "total_duration": 54.333333333333336,
+ "beats": {
+  "prit0": 0.02,
+  "pop0": 0.06,
+  "T1": 2.97,
+  "chime": 3.09,
+  "prit1": 4.42,
+  "T1b": 5.04,
+  "T1c": 7.275,
+  "T2": 10.505,
+  "popA": 12.12,
+  "T2c": 14.41,
+  "popB": 14.63,
+  "sil1_s": 16.711,
+  "sil1_e": 18.131,
+  "T3": 18.131,
+  "T3b": 24.311,
+  "T3c": 25.111,
+  "sil2_s": 28.95,
+  "eye": 29.9,
+  "sil2_e": 29.9,
+  "T4b": 32.35,
+  "T4c": 33.63,
+  "T4d": 35.38,
+  "T5": 38.43,
+  "prit2": 38.88,
+  "sil3_s": 42.911,
+  "sil3_e": 43.961,
+  "fall": 43.961,
+  "boom": 44.911,
+  "T5c": 45.961,
+  "T6": 47.631,
+  "T7": 53.011,
+  "end": 54.333
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "speaker": "tp",
+   "style": "parkir",
+   "start": 0.5,
+   "end": 2.42,
+   "sub": "Dipannya parkir, Bang.\nLima ribu.",
+   "tts_text": "Dipannya parkir, Bang. Lima ribu."
+  },
+  {
+   "id": "L02",
+   "speaker": "dedi",
+   "style": "dedi",
+   "start": 5.09,
+   "end": 7.255,
+   "sub": "Lah, tulisannya\nparkir gratis!",
+   "tts_text": "Lah, tulisannya parkir gratis!"
+  },
+  {
+   "id": "L03",
+   "speaker": "tp",
+   "style": "parkir",
+   "start": 7.375,
+   "end": 10.255,
+   "sub": "Itu tokonya.\nMotornya, sepuluh ribu.",
+   "tts_text": "Itu tokonya. Motornya, sepuluh ribu."
+  },
+  {
+   "id": "L04",
+   "speaker": "dedi",
+   "style": "dedi",
+   "start": 10.955,
+   "end": 12.02,
+   "sub": "Cuma numpang lewat!",
+   "tts_text": "Cuma numpang lewat!"
+  },
+  {
+   "id": "L05",
+   "speaker": "tp2",
+   "style": "parkir",
+   "start": 12.44,
+   "end": 14.36,
+   "sub": "Lewat, dua puluh ribu.",
+   "tts_text": "Lewat, dua puluh ribu."
+  },
+  {
+   "id": "L06",
+   "speaker": "tp3",
+   "style": "parkir",
+   "start": 14.93,
+   "end": 16.691,
+   "sub": "Napas, lima puluh ribu.",
+   "tts_text": "Napas, lima puluh ribu."
+  },
+  {
+   "id": "L07",
+   "speaker": "bos",
+   "style": "bos",
+   "start": 19.781,
+   "end": 24.261,
+   "sub": "Woy, Bulan!\n\nParkir dari zaman\ndinosaurus, belum bayar!",
+   "tts_text": "Woy, Bulan! Parkir dari zaman dinosaurus, belum bayar!"
+  },
+  {
+   "id": "L08",
+   "speaker": "bos",
+   "style": "bos",
+   "start": 25.231,
+   "end": 28.7,
+   "sub": "Asep! Tidur delapan jam.\nDelapan miliar!",
+   "tts_text": "Asep! Tidur delapan jam. Delapan miliar!"
+  },
+  {
+   "id": "L09",
+   "speaker": "asep",
+   "style": "asep",
+   "start": 30.45,
+   "end": 32.05,
+   "sub": "Karcisnya mana, Bang?",
+   "tts_text": "Karcisnya mana, Bang?"
+  },
+  {
+   "id": "L10",
+   "speaker": "bos",
+   "style": "bos",
+   "start": 33.85,
+   "end": 35.13,
+   "sub": "Ketinggalan di rumah.",
+   "tts_text": "Ketinggalan di rumah."
+  },
+  {
+   "id": "L11",
+   "speaker": "asep",
+   "style": "asep",
+   "start": 35.68,
+   "end": 38.08,
+   "sub": "Nggak ada karcis,\nberarti gratis.",
+   "tts_text": "Nggak ada karcis, berarti gratis."
+  },
+  {
+   "id": "L12",
+   "speaker": "asep",
+   "style": "asep",
+   "start": 39.63,
+   "end": 42.831,
+   "sub": "Mundur, Bang.\nTerus. Terus.",
+   "tts_text": "Mundur, Bang. Terus. Terus."
+  },
+  {
+   "id": "L13",
+   "speaker": "asep",
+   "style": "asep",
+   "start": 46.211,
+   "end": 47.331,
+   "sub": "Nah, stop.",
+   "tts_text": "Nah, stop."
+  },
+  {
+   "id": "L14",
+   "speaker": "bos",
+   "style": "bos",
+   "start": 48.081,
+   "end": 50.801,
+   "sub": "Kanan dikit bantalnya.\nNah, pas.",
+   "tts_text": "Kanan dikit bantalnya. Nah, pas."
+  },
+  {
+   "id": "L15",
+   "speaker": "bos",
+   "style": "bos",
+   "start": 51.151,
+   "end": 52.911,
+   "sub": "Dua ribu aja, Bang.",
+   "tts_text": "Dua ribu aja, Bang."
+  }
+ ]
+}

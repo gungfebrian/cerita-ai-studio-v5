@@ -15,7 +15,7 @@ Berdasarkan bedah teknis `Studio/Riset/RINSLY-CAMERA-AND-MOTION-BREAKDOWN.md` (h
 
 Contoh pemakaian di dalam skrip shot Blender:
     import sys
-    sys.path.insert(0, "./Studio/Alat")
+    sys.path.insert(0, "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Alat")
     import camera_rig_cinema as camrig
 
     for f in range(start_f, end_f + 1):

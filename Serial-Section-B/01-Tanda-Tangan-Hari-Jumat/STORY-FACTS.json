@@ -1,0 +1,163 @@
+{
+  "series_id": "SB01_Tanda_Tangan_Hari_Jumat",
+  "series_title": "Tanda Tangan Hari Jumat",
+  "section": "Section B (Serialized Thriller/Drama Shared Universe)",
+  "total_parts": 10,
+  "scripted_parts_ready": ["P01", "P02", "P03", "P04"],
+  "target_duration_per_part_sec": 74,
+  "fps": 24,
+  "resolution": "1080x1920",
+  "ending_emotion": "Puas-dingin (Cold Cathartic Justice)",
+  "final_event_part_10": "Setahun setelah CV Wiryo Jaya Trans kembali ke tangan Damar dan koperasi 14 pekerja, Damar mengungkap kepada Pak Hendra bahwa printer kantor pada malam Jumat di Part 1/3 tidak pernah macet — ia sengaja hanya mengisi 3 lembar kertas setelah melihat selisih solar 400 liter terjadi 3 bulan berturut-turut.",
+  "past_anchor_event": {
+    "when": "Kamis malam, 38 hari sebelum Part 1, pukul 23:10-23:20 WIB",
+    "where": "Ruang kantor garasi CV Wiryo Jaya Trans",
+    "what_happened": "Pak Wiryo (ayah Damar) memergoki faktur solar & onderdil fiktif Rp 1.400.000.000, bertengkar dengan adiknya (Om Aris), dan terkena serangan jantung fatal. Om Aris mencuri Buku Kas Hitam fisik dan keluar pukul 23:14 naik SUV hitam, sementara Bagas mematikan DVR CCTV halaman depan."
+  },
+  "real_indonesian_legal_tax_mechanics": [
+    {
+      "mechanic": "e-Faktur DJP Online",
+      "fact": "Meskipun Buku Kas Hitam fisik dicuri Om Aris dari laci, seluruh Faktur Pajak Masukan PPN tercatat di server DJP dan dapat diunduh oleh Damar selaku pemegang sertifikat elektronik pajak CV."
+    },
+    {
+      "mechanic": "KUHD Pasal 18 (Sekutu Komplementer / Pengurus Penuh CV)",
+      "fact": "Pada badan usaha berbentuk CV di Indonesia, pengurus aktif (Sekutu Komplementer) yang mengambil alih kepengurusan penuh bertanggung jawab secara renteng hingga ke harta kekayaan pribadinya atas utang-utang usaha CV."
+    }
+  ],
+  "shared_universe_cameo": {
+    "character_id": "asep",
+    "master_rig": "Studio/Master-Rigs/Master_Asep.blend",
+    "appears_in_part": "P03",
+    "callback_in_part": ["P08", "P09"],
+    "role": "Penjaga warung kopi & pos tambal ban tepat di belakang pagar kawat garasi.",
+    "chekhov_contribution": "Sorot lampu jauh SUV hitam Om Aris pukul 23:14 membuat Asep kaget dan menumpahkan Es Kopi saat rebahan; HP tua timelapse di tiang lentera posnya merekam jelas SUV Om Aris, motor Bagas, timestamp 23:14, dan suara pintu kantor dibanting."
+  },
+  "characters": [
+    {
+      "id": "narator",
+      "name": "Narator Utama",
+      "age": null,
+      "role": "85% pencerita utama bergaya thriller tenang & berwibawa",
+      "voice_base": "en-US-AndrewMultilingualNeural -> VoxCPM2"
+    },
+    {
+      "id": "damar",
+      "name": "Damar",
+      "age": 27,
+      "role": "Protagonis — Staf arsip & pajak CV Wiryo Jaya Trans, anak tunggal almarhum Pak Wiryo",
+      "profession_rule": "Jangan pernah menghentikan orang serakah yang sedang buru-buru tanda tangan.",
+      "visual_3d": "Kemeja kerja abu-abu digulung sesiku, kacamata tipis, ekspresi tenang terukur",
+      "voice_base": "ko-KR-HyunsuMultilingualNeural -> VoxCPM2"
+    },
+    {
+      "id": "aris",
+      "name": "Om Aris (Aris Wijaya)",
+      "age": 49,
+      "role": "Antagonis utama — Adik kandung Pak Wiryo",
+      "visual_3d": "Kemeja batik gelap / jaket kulit rapi, jam tangan emas mencolok",
+      "voice_base": "en-US-BrianMultilingualNeural -> VoxCPM2"
+    },
+    {
+      "id": "bagas",
+      "name": "Bagas",
+      "age": 28,
+      "role": "Pengkhianat bermuka dua — Anak Om Aris / Sepupu Damar / Kepala Operasional",
+      "visual_3d": "Kaos polo biru tua operasional garasi, senyum akrab palsu",
+      "voice_base": "en-AU-WilliamMultilingualNeural -> VoxCPM2"
+    },
+    {
+      "id": "hendra",
+      "name": "Pak Hendra",
+      "age": 52,
+      "role": "Sekutu sejati — Kepala Montir Senior 22 tahun mengabdi pada Pak Wiryo",
+      "visual_3d": "Wearpack mekanik biru pudar, rambut beruban di pelipis",
+      "voice_base": "en-US-AndrewMultilingualNeural (warm low mentor) -> VoxCPM2"
+    }
+  ],
+  "chekhov_props": [
+    {
+      "prop_id": "printer_tiga_lembar",
+      "description": "Printer meja kantor garasi yang baki kertasnya hanya terisi 3 lembar kertas HVS",
+      "introduced_in": "P01",
+      "used_in": ["P03"],
+      "paid_off_in": "P10",
+      "visual_rule": "Wajib disorot jelas di Y < 1200 px (di atas zona aman subtitel)"
+    },
+    {
+      "prop_id": "efaktur_rekening_14m",
+      "description": "Layar/cetakan e-Faktur solar Rp 1,4 Miliar dengan kode cabang rekening identik rekening pribadi Aris Wijaya",
+      "introduced_in": "P01",
+      "used_in": ["P03", "P06"],
+      "paid_off_in": "P09",
+      "visual_rule": "Angka Rp 1,4 Miliar terbaca bersih di Y < 1150 px"
+    },
+    {
+      "prop_id": "dvr_cctv_mati",
+      "description": "Kotak DVR CCTV depan garasi yang lampu indikator rekamnya padam sejak malam 38 hari lalu",
+      "introduced_in": "P02",
+      "used_in": ["P04", "P06"],
+      "paid_off_in": "P09",
+      "visual_rule": "Lampu LED merah off di Y < 1200 px"
+    },
+    {
+      "prop_id": "memori_timelapse_asep_2314",
+      "description": "MicroSD dari HP tua timelapse di tiang lentera pos Bang Asep (+ Sandal Swallow & Es Kopi tumpah)",
+      "introduced_in": "P03",
+      "used_in": ["P08"],
+      "paid_off_in": "P09",
+      "visual_rule": "Sandal Swallow & EsKopi di Y < 1240 px agar tidak tertutup subtitel!"
+    },
+    {
+      "prop_id": "dua_map_notaris",
+      "description": "Map Biru (berpisah damai) dan Map Merah Bata tebal (jebakan penuh KUHD Pasal 18 + bukti pidana)",
+      "introduced_in": "P02",
+      "used_in": ["P07"],
+      "paid_off_in": "P09",
+      "visual_rule": "Kontras warna Biru vs Merah Bata di atas meja kayu"
+    }
+  ],
+  "knowledge_matrix": {
+    "P01": {
+      "audience_knows": [
+        "Jumat malam Damar justru menyerahkan akta CV sambil tersenyum karena itu jebakan (Flash-Forward)",
+        "Rekening vendor Rp 1,4 M terhubung ke Om Aris",
+        "Orang kedua yang bersekongkol dengan Om Aris di ruang depan adalah Bagas!"
+      ],
+      "damar_knows": [
+        "Faktur solar Rp 1,4 M fiktif & ulah Om Aris",
+        "Bagas berkhianat dan bersekongkol dengan Om Aris untuk mengancam rumah ibunya"
+      ],
+      "aris_knows": ["Mengira Damar polos, panik, dan tidak punya Buku Kas Hitam"],
+      "bagas_knows": ["Mengira Damar masih mempercayainya 100% sebagai sepupu pembela"]
+    },
+    "P02": {
+      "audience_knows": [
+        "Damar sengaja membohongi Bagas bahwa tidak ada bukti & CCTV mati",
+        "Damar menyiapkan 2 Map berbeda",
+        "Pak Hendra melihat ada saksi di belakang pagar malam pukul 23:14"
+      ],
+      "damar_knows": ["Bagas langsung melapor ke Om Aris lewat chat di bawah meja", "Ada saksi di pos belakang malam 23:14"],
+      "aris_knows": ["Yakin 100% aman untuk mendesak tanda tangan Jumat malam karena Bagas melapor bukti kosong"],
+      "bagas_knows": ["Tertipu akting Damar; yakin bukti kosong"]
+    },
+    "P03": {
+      "audience_knows": [
+        "Bang Asep punya rekaman timelapse 23:14 (SUV Om Aris + motor Bagas)",
+        "Om Aris menandatangani akta pengurus penuh CV tanpa membaca halaman ke-4",
+        "Sabtu pagi tagihan Rp 1,4 M berbalik menagih harta pribadi Om Aris"
+      ],
+      "damar_knows": ["Rekaman 23:14 sudah aman di brankas notaris", "Perangkap Pasal 18 KUHD sudah aktif"],
+      "aris_knows": ["Kaget ditagih Rp 1,4 M secara pribadi pada Sabtu pagi, belum tahu soal rekaman Asep"],
+      "bagas_knows": ["Mulai panik penjualan gelap truknya terancam, belum tahu Damar tahu pengkhianatannya"]
+    },
+    "P04": {
+      "audience_knows": [
+        "Om Aris memfitnah Damar & Pak Hendra lewat video air mata di makam kakaknya",
+        "Damar sengaja menahan Pak Hendra agar tidak membuka kartu sebelum rapat pembeli besar hari Rabu"
+      ],
+      "damar_knows": ["Om Aris mengincar uang muka pembeli besar (Pak Darmawan) hari Rabu"],
+      "aris_knows": ["Mengira tekanan sosial keluarga & fitnah medsos akan memaksa Damar mencabut koreksi pajak"],
+      "hendra_knows": ["Tahu rekaman pos Asep sudah ada, belajar menahan emosi mengikuti strategi Damar"]
+    }
+  }
+}

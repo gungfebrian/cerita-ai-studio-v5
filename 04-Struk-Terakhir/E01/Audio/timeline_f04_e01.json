@@ -1,0 +1,123 @@
+{
+  "fps": 30,
+  "total_duration": 43.156,
+  "total_frames": 1295,
+  "beats": {
+    "b01_start": 0.0,
+    "b01_end": 5.731,
+    "b02_start": 5.731,
+    "b02_end": 12.241,
+    "b03_start": 12.241,
+    "b03_end": 17.811,
+    "b04_start": 17.811,
+    "vip_t": 20.851,
+    "b04_end": 29.031,
+    "b05_start": 29.031,
+    "clink_t": 29.981,
+    "b05_end": 31.581,
+    "b06_start": 31.581,
+    "sub_t": 31.781,
+    "b06_end": 43.156
+  },
+  "lines": [
+    {
+      "id": "L01a_Wulan_VO",
+      "speaker": "wulan_vo",
+      "start": 0.32,
+      "end": 2.326,
+      "duration": 2.006,
+      "pan": 0.0,
+      "sub": "Faktur: Rp 18.500.000."
+    },
+    {
+      "id": "L01b_Wulan_VO",
+      "speaker": "wulan_vo",
+      "start": 2.576,
+      "end": 5.511,
+      "duration": 2.935,
+      "pan": 0.0,
+      "sub": "Di struk asli,\ncuma Rp 2.500.000."
+    },
+    {
+      "id": "L02a_Raka_Setup",
+      "speaker": "raka",
+      "start": 5.871,
+      "end": 9.486,
+      "duration": 3.615,
+      "pan": 0.16,
+      "sub": "\"Itu uang klien mendesak.\nOm saya udah setuju kok.\""
+    },
+    {
+      "id": "L02b_Raka_Push",
+      "speaker": "raka",
+      "start": 9.686,
+      "end": 12.041,
+      "duration": 2.355,
+      "pan": 0.16,
+      "sub": "\"Ibu tinggal tanda tangan.\nJangan bikin ribet.\""
+    },
+    {
+      "id": "L03a_Raka_Threat",
+      "speaker": "raka",
+      "start": 12.381,
+      "end": 14.276,
+      "duration": 1.895,
+      "pan": 0.16,
+      "sub": "\"Struk itu bukan urusan Ibu.\""
+    },
+    {
+      "id": "L03b_Raka_Report",
+      "speaker": "raka",
+      "start": 14.456,
+      "end": 17.571,
+      "duration": 3.115,
+      "pan": 0.16,
+      "sub": "\"Kalau telat cair, Ibu saya laporin\nmenghambat kerja!\""
+    },
+    {
+      "id": "L04a_Wulan_Flip",
+      "speaker": "wulan_live",
+      "start": 18.011,
+      "end": 20.571,
+      "duration": 2.56,
+      "pan": -0.16,
+      "sub": "\"Ini bukan struk klien, Raka.\""
+    },
+    {
+      "id": "L04b_Wulan_VIP",
+      "speaker": "wulan_live",
+      "start": 20.851,
+      "end": 25.331,
+      "duration": 4.48,
+      "pan": -0.16,
+      "sub": "\"Jam 21.47, kartu kantor dipakai\ndi ruang karaoke VIP.\""
+    },
+    {
+      "id": "L04c_Wulan_Transfer",
+      "speaker": "wulan_live",
+      "start": 25.611,
+      "end": 28.811,
+      "duration": 3.2,
+      "pan": -0.16,
+      "sub": "\"Sisanya ditransfer balik\nke rekening pribadi.\""
+    },
+    {
+      "id": "L06a_Wulan_Twist",
+      "speaker": "wulan_live",
+      "start": 31.731,
+      "end": 36.346,
+      "duration": 4.615,
+      "pan": -0.14,
+      "sub": "\"Lucunya, nama otorisasi di sini\nbukan nama kamu.\""
+    },
+    {
+      "id": "L06b_Wulan_Ultimatum",
+      "speaker": "wulan_live",
+      "start": 36.686,
+      "end": 41.806,
+      "duration": 5.12,
+      "pan": -0.14,
+      "sub": "\"Kirim ke grup keluarga Om kamu,\natau kamu cerita sendiri?\""
+    }
+  ]
+}

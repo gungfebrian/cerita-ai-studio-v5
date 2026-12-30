@@ -1,0 +1,111 @@
+{
+  "episode": "E01",
+  "fps": 30,
+  "total_duration": 54.613,
+  "total_frames": 1638,
+  "beats": {
+    "b01_end": 12.94,
+    "b02_end": 22.922,
+    "c1": 23.172,
+    "c2": 23.352,
+    "gf": 23.432,
+    "bench": 24.782,
+    "b03_end": 29.167,
+    "b04_end": 38.2,
+    "ptap": 38.44,
+    "b05_end": 47.508,
+    "pdrop": 47.628,
+    "rehook": 51.963,
+    "end": 54.613
+  },
+  "lines": [
+    {
+      "id": "E01_01a_SariVO",
+      "speaker": "sari_vo",
+      "start": 0.25,
+      "end": 6.088,
+      "pan": 0.0,
+      "sub": "Di sini, isi ulang satu galon air\nbayarnya bukan uang, tapi ingatan."
+    },
+    {
+      "id": "E01_01b_SariVO",
+      "speaker": "sari_vo",
+      "start": 6.328,
+      "end": 12.72,
+      "pan": 0.0,
+      "sub": "Tiap minggu, pacarku rela melupakan aku\nbiar kami tetap punya air."
+    },
+    {
+      "id": "E01_02a_SariVO",
+      "speaker": "sari_vo",
+      "start": 13.06,
+      "end": 20.508,
+      "pan": 0.0,
+      "sub": "Habis lupa, modusnya selalu sama:\npinjem pulpen buat struk galon."
+    },
+    {
+      "id": "E01_02b_Bima",
+      "speaker": "bima",
+      "start": 20.728,
+      "end": 22.702,
+      "pan": 0.14,
+      "sub": "\"Rekornya nggak pernah lewat\nempat menit, kan?\""
+    },
+    {
+      "id": "E01_03_SariVO",
+      "speaker": "sari_vo",
+      "start": 24.902,
+      "end": 28.847,
+      "pan": 0.0,
+      "sub": "Biasanya belum empat menit,\ndia udah nyamperin pinjem pulpen."
+    },
+    {
+      "id": "E01_04a_Bima",
+      "speaker": "bima",
+      "start": 29.617,
+      "end": 34.87,
+      "pan": 0.16,
+      "sub": "\"Permisi, Mbak Sari? Di HP saya ada\nrekaman suara buat Mbak.\""
+    },
+    {
+      "id": "E01_04b_Sari",
+      "speaker": "sari",
+      "start": 35.11,
+      "end": 37.98,
+      "pan": -0.16,
+      "sub": "\"Rekaman suara?\""
+    },
+    {
+      "id": "E01_05a_Memo1",
+      "speaker": "bima_memo",
+      "start": 38.62,
+      "end": 41.18,
+      "pan": 0.2,
+      "sub": "🎙 \"Sari, ini aku sebelum lupa tadi.\""
+    },
+    {
+      "id": "E01_05b_Memo2",
+      "speaker": "bima_memo",
+      "start": 41.58,
+      "end": 44.823,
+      "pan": 0.2,
+      "sub": "🎙 \"Jangan tunggu aku lagi.\nMaaf. Kita putus.\""
+    },
+    {
+      "id": "E01_05c_Bima",
+      "speaker": "bima",
+      "start": 45.273,
+      "end": 47.288,
+      "pan": 0.16,
+      "sub": "\"Maaf, memangnya kita dulu pacaran?\""
+    },
+    {
+      "id": "E01_06_Sari",
+      "speaker": "sari",
+      "start": 47.928,
+      "end": 51.743,
+      "pan": -0.06,
+      "sub": "\"Kenapa? Padahal baru tadi pagi\ndia janji.\""
+    }
+  ]
+}

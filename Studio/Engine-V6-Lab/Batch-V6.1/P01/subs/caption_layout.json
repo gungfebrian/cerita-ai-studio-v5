@@ -1,0 +1,626 @@
+[
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_00.png",
+  "start": 0.16,
+  "end": 2.68,
+  "y": 420,
+  "bounds": [
+   86,
+   431,
+   244,
+   467
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_01.png",
+  "start": 2.68,
+  "end": 4.9,
+  "y": 420,
+  "bounds": [
+   92,
+   431,
+   239,
+   467
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_02.png",
+  "start": 4.9,
+  "end": 6.3,
+  "y": 420,
+  "bounds": [
+   90,
+   440,
+   241,
+   458
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_03.png",
+  "start": 6.3,
+  "end": 8.04,
+  "y": 420,
+  "bounds": [
+   97,
+   431,
+   234,
+   467
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_04.png",
+  "start": 8.04,
+  "end": 10.29,
+  "y": 420,
+  "bounds": [
+   81,
+   431,
+   250,
+   467
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_05.png",
+  "start": 10.29,
+  "end": 12.55,
+  "y": 420,
+  "bounds": [
+   79,
+   431,
+   250,
+   467
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_06.png",
+  "start": 12.55,
+  "end": 14.44,
+  "y": 420,
+  "bounds": [
+   121,
+   440,
+   211,
+   458
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_07.png",
+  "start": 14.44,
+  "end": 16.13,
+  "y": 420,
+  "bounds": [
+   87,
+   431,
+   244,
+   464
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_08.png",
+  "start": 16.13,
+  "end": 17.62,
+  "y": 420,
+  "bounds": [
+   68,
+   440,
+   263,
+   458
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_09.png",
+  "start": 17.62,
+  "end": 19.96,
+  "y": 420,
+  "bounds": [
+   100,
+   431,
+   231,
+   467
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_10.png",
+  "start": 19.96,
+  "end": 21.1,
+  "y": 420,
+  "bounds": [
+   78,
+   440,
+   253,
+   457
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_11.png",
+  "start": 21.1,
+  "end": 23.41,
+  "y": 420,
+  "bounds": [
+   87,
+   431,
+   245,
+   467
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_12.png",
+  "start": 23.41,
+  "end": 24.76,
+  "y": 420,
+  "bounds": [
+   57,
+   440,
+   275,
+   458
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_13.png",
+  "start": 24.76,
+  "end": 26.37,
+  "y": 420,
+  "bounds": [
+   98,
+   431,
+   234,
+   467
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_14.png",
+  "start": 26.37,
+  "end": 28.02,
+  "y": 420,
+  "bounds": [
+   76,
+   440,
+   255,
+   458
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_15.png",
+  "start": 28.02,
+  "end": 30.1,
+  "y": 420,
+  "bounds": [
+   93,
+   431,
+   239,
+   464
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_16.png",
+  "start": 30.1,
+  "end": 32.14,
+  "y": 420,
+  "bounds": [
+   69,
+   440,
+   263,
+   458
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_17.png",
+  "start": 32.14,
+  "end": 33.39,
+  "y": 420,
+  "bounds": [
+   93,
+   440,
+   237,
+   458
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_18.png",
+  "start": 33.39,
+  "end": 35.29,
+  "y": 420,
+  "bounds": [
+   87,
+   431,
+   243,
+   467
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_19.png",
+  "start": 35.29,
+  "end": 36.85,
+  "y": 420,
+  "bounds": [
+   88,
+   440,
+   243,
+   458
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_20.png",
+  "start": 36.85,
+  "end": 38.65,
+  "y": 420,
+  "bounds": [
+   69,
+   440,
+   262,
+   455
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_21.png",
+  "start": 38.65,
+  "end": 41.07,
+  "y": 420,
+  "bounds": [
+   68,
+   431,
+   264,
+   467
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_22.png",
+  "start": 41.07,
+  "end": 43.18,
+  "y": 420,
+  "bounds": [
+   99,
+   431,
+   233,
+   467
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_23.png",
+  "start": 43.18,
+  "end": 44.01,
+  "y": 420,
+  "bounds": [
+   119,
+   440,
+   211,
+   458
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_24.png",
+  "start": 44.01,
+  "end": 45.68,
+  "y": 420,
+  "bounds": [
+   98,
+   431,
+   232,
+   467
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_25.png",
+  "start": 45.68,
+  "end": 47.6,
+  "y": 420,
+  "bounds": [
+   81,
+   431,
+   251,
+   467
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_26.png",
+  "start": 47.6,
+  "end": 48.98,
+  "y": 420,
+  "bounds": [
+   87,
+   440,
+   246,
+   458
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_27.png",
+  "start": 48.98,
+  "end": 50.19,
+  "y": 420,
+  "bounds": [
+   111,
+   431,
+   220,
+   467
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_28.png",
+  "start": 50.19,
+  "end": 52.4,
+  "y": 420,
+  "bounds": [
+   82,
+   431,
+   249,
+   467
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_29.png",
+  "start": 52.4,
+  "end": 54.8,
+  "y": 420,
+  "bounds": [
+   65,
+   431,
+   266,
+   467
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_30.png",
+  "start": 54.8,
+  "end": 56.42,
+  "y": 420,
+  "bounds": [
+   64,
+   440,
+   267,
+   458
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_31.png",
+  "start": 56.42,
+  "end": 57.41,
+  "y": 420,
+  "bounds": [
+   129,
+   440,
+   202,
+   458
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_32.png",
+  "start": 57.41,
+  "end": 59.26,
+  "y": 420,
+  "bounds": [
+   69,
+   440,
+   262,
+   458
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_33.png",
+  "start": 59.26,
+  "end": 61.25,
+  "y": 420,
+  "bounds": [
+   89,
+   431,
+   242,
+   467
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_34.png",
+  "start": 61.25,
+  "end": 62.98,
+  "y": 420,
+  "bounds": [
+   74,
+   440,
+   256,
+   458
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_35.png",
+  "start": 62.98,
+  "end": 64.21,
+  "y": 420,
+  "bounds": [
+   90,
+   440,
+   241,
+   458
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_36.png",
+  "start": 64.21,
+  "end": 65.61,
+  "y": 420,
+  "bounds": [
+   86,
+   440,
+   246,
+   458
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_37.png",
+  "start": 65.61,
+  "end": 67.37,
+  "y": 420,
+  "bounds": [
+   100,
+   431,
+   231,
+   467
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_38.png",
+  "start": 67.37,
+  "end": 69.38,
+  "y": 420,
+  "bounds": [
+   89,
+   431,
+   242,
+   467
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_39.png",
+  "start": 69.38,
+  "end": 70.48,
+  "y": 420,
+  "bounds": [
+   109,
+   440,
+   221,
+   458
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_40.png",
+  "start": 70.48,
+  "end": 72.49,
+  "y": 420,
+  "bounds": [
+   72,
+   440,
+   259,
+   455
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_41.png",
+  "start": 72.49,
+  "end": 75.54,
+  "y": 420,
+  "bounds": [
+   83,
+   431,
+   249,
+   467
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_42.png",
+  "start": 75.54,
+  "end": 78.17,
+  "y": 420,
+  "bounds": [
+   93,
+   431,
+   239,
+   467
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_43.png",
+  "start": 78.17,
+  "end": 79.53,
+  "y": 420,
+  "bounds": [
+   60,
+   440,
+   271,
+   458
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_44.png",
+  "start": 79.53,
+  "end": 80.88,
+  "y": 420,
+  "bounds": [
+   67,
+   440,
+   264,
+   458
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_45.png",
+  "start": 80.88,
+  "end": 82.58,
+  "y": 420,
+  "bounds": [
+   78,
+   440,
+   252,
+   458
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_46.png",
+  "start": 82.58,
+  "end": 84.5,
+  "y": 420,
+  "bounds": [
+   75,
+   431,
+   256,
+   467
+  ],
+  "font": "Arial Bold.ttf"
+ },
+ {
+  "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.1/P01/subs/subtitle_47.png",
+  "start": 84.5,
+  "end": 86.85,
+  "y": 420,
+  "bounds": [
+   58,
+   431,
+   274,
+   467
+  ],
+  "font": "Arial Bold.ttf"
+ }
+]

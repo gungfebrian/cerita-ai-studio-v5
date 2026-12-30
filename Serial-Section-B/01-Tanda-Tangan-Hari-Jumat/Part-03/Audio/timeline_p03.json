@@ -1,0 +1,1743 @@
+{
+ "title": "SB01_P03_Saksi_Jam_Sebelas_Malam",
+ "fps": 24,
+ "total_frames": 2332,
+ "total_duration": 97.16666666666667,
+ "beats": {
+  "lupa": 5.58,
+  "bangun": 9.22,
+  "jam": 13.908,
+  "muka": 16.748,
+  "pas": 17.168,
+  "tumpah": 19.884,
+  "cabut": 20.544,
+  "gue": 23.76,
+  "bilangin": 27.28,
+  "melayang": 30.6,
+  "layar": 31.87,
+  "pelat": 34.01,
+  "motor": 35.36,
+  "banting": 39.02,
+  "daripada": 41.78,
+  "cetak": 45.8,
+  "kosong": 46.92,
+  "habis": 47.36,
+  "sisanya": 49.973,
+  "mau": 53.073,
+  "pena": 56.627,
+  "kesempatan": 59.974,
+  "tepat": 62.634,
+  "kunci": 64.654,
+  "ttd": 66.494,
+  "tapi": 70.304,
+  "lapor": 72.774,
+  "rekening": 78.399,
+  "beku": 81.324,
+  "tagihan": 81.994,
+  "sah": 85.874,
+  "aris": 88.594,
+  "vak1": 89.463,
+  "vak1e": 89.993,
+  "sadar": 90.013,
+  "bukannya": 91.733,
+  "tamat": 90.043
+ },
+ "headers": [
+  {
+   "text": "POS BELAKANG 05.15",
+   "start": 0.0,
+   "end": 9.208
+  },
+  {
+   "text": "JAM 23:14",
+   "start": 9.208,
+   "end": 20.458
+  },
+  {
+   "text": "REKAMAN POS KOPI",
+   "start": 20.458,
+   "end": 39.792
+  },
+  {
+   "text": "JUMAT 20.30",
+   "start": 39.792,
+   "end": 45.792
+  },
+  {
+   "text": "TIGA LEMBAR",
+   "start": 45.792,
+   "end": 54.458
+  },
+  {
+   "text": "DI ATAS MATERAI",
+   "start": 54.458,
+   "end": 66.833
+  },
+  {
+   "text": "SABTU PAGI",
+   "start": 66.833,
+   "end": 72.708
+  },
+  {
+   "text": "REKENING BEKU",
+   "start": 72.708,
+   "end": 89.917
+  },
+  {
+   "text": "BERSAMBUNG",
+   "start": 89.917,
+   "end": 97.167
+  }
+ ],
+ "shots": [
+  {
+   "id": "Sh01",
+   "start_frame": 1,
+   "end_frame": 221,
+   "lines": [
+    "L01"
+   ],
+   "micro_header": "POS BELAKANG 05.15",
+   "kontrak": [
+    1,
+    168
+   ]
+  },
+  {
+   "id": "Sh02",
+   "start_frame": 222,
+   "end_frame": 491,
+   "lines": [
+    "L02"
+   ],
+   "micro_header": "JAM 23:14",
+   "kontrak": [
+    169,
+    384
+   ]
+  },
+  {
+   "id": "Sh03",
+   "start_frame": 492,
+   "end_frame": 955,
+   "lines": [
+    "L03",
+    "L04"
+   ],
+   "micro_header": "REKAMAN POS KOPI",
+   "kontrak": [
+    385,
+    576
+   ]
+  },
+  {
+   "id": "Sh04",
+   "start_frame": 956,
+   "end_frame": 1099,
+   "lines": [
+    "L05"
+   ],
+   "micro_header": "JUMAT 20.30",
+   "kontrak": [
+    577,
+    816
+   ]
+  },
+  {
+   "id": "Sh05",
+   "start_frame": 1100,
+   "end_frame": 1307,
+   "lines": [
+    "L06"
+   ],
+   "micro_header": "TIGA LEMBAR",
+   "kontrak": [
+    817,
+    1056
+   ]
+  },
+  {
+   "id": "Sh06",
+   "start_frame": 1308,
+   "end_frame": 1604,
+   "lines": [
+    "L07",
+    "L08"
+   ],
+   "micro_header": "DI ATAS MATERAI",
+   "kontrak": [
+    1057,
+    1248
+   ]
+  },
+  {
+   "id": "Sh07",
+   "start_frame": 1605,
+   "end_frame": 1745,
+   "lines": [
+    "L09"
+   ],
+   "micro_header": "SABTU PAGI",
+   "kontrak": [
+    1249,
+    1464
+   ]
+  },
+  {
+   "id": "Sh08",
+   "start_frame": 1746,
+   "end_frame": 2158,
+   "lines": [
+    "L10",
+    "L11"
+   ],
+   "micro_header": "REKENING BEKU",
+   "kontrak": [
+    1465,
+    1680
+   ]
+  },
+  {
+   "id": "Sh09",
+   "start_frame": 2159,
+   "end_frame": 2332,
+   "lines": [
+    "L12"
+   ],
+   "micro_header": "BERSAMBUNG",
+   "kontrak": [
+    1681,
+    1824
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "speaker": "narator",
+   "start": 0.16,
+   "end": 9.51,
+   "tts_text": "Om Aris yakin malam kematian kakaknya tidak meninggalkan jejak karena si si tivi depan garasi sudah dimatikan. Dia lupa di balik pagar belakang ada pos kopi kecil yang buka dua puluh empat jam.",
+   "sub_id": "Om Aris yakin [malam kematian kakaknya] tanpa jejak. / Dia lupa ada pos kopi 24 jam di [balik pagar].",
+   "sub_en": "Uncle Aris was sure the night his brother died left no trace. He forgot the 24-hour coffee post out back.",
+   "words": [
+    {
+     "word": "Om",
+     "start": 0.16,
+     "end": 0.34
+    },
+    {
+     "word": "Aris",
+     "start": 0.34,
+     "end": 0.64
+    },
+    {
+     "word": "yakin,",
+     "start": 0.64,
+     "end": 0.96
+    },
+    {
+     "word": "malam",
+     "start": 1.24,
+     "end": 1.44
+    },
+    {
+     "word": "kematian",
+     "start": 1.44,
+     "end": 1.84
+    },
+    {
+     "word": "kakaknya",
+     "start": 1.84,
+     "end": 2.26
+    },
+    {
+     "word": "tidak",
+     "start": 2.26,
+     "end": 2.48
+    },
+    {
+     "word": "meninggalkan",
+     "start": 2.48,
+     "end": 3.0
+    },
+    {
+     "word": "jejak",
+     "start": 3.0,
+     "end": 3.32
+    },
+    {
+     "word": "karena",
+     "start": 3.32,
+     "end": 3.52
+    },
+    {
+     "word": "CCTV",
+     "start": 3.52,
+     "end": 3.94
+    },
+    {
+     "word": "depan",
+     "start": 3.94,
+     "end": 4.38
+    },
+    {
+     "word": "garasi",
+     "start": 4.38,
+     "end": 4.68
+    },
+    {
+     "word": "sudah",
+     "start": 4.68,
+     "end": 4.92
+    },
+    {
+     "word": "dimatikan.",
+     "start": 4.92,
+     "end": 5.42
+    },
+    {
+     "word": "Dia",
+     "start": 5.66,
+     "end": 5.8
+    },
+    {
+     "word": "lupa",
+     "start": 5.8,
+     "end": 6.06
+    },
+    {
+     "word": "dibalik",
+     "start": 6.06,
+     "end": 6.38
+    },
+    {
+     "word": "pagar",
+     "start": 6.38,
+     "end": 6.58
+    },
+    {
+     "word": "belakang",
+     "start": 6.58,
+     "end": 7.0
+    },
+    {
+     "word": "ada",
+     "start": 7.0,
+     "end": 7.18
+    },
+    {
+     "word": "pos",
+     "start": 7.18,
+     "end": 7.4
+    },
+    {
+     "word": "kopi",
+     "start": 7.4,
+     "end": 7.66
+    },
+    {
+     "word": "kecil",
+     "start": 7.66,
+     "end": 7.96
+    },
+    {
+     "word": "yang",
+     "start": 7.96,
+     "end": 8.12
+    },
+    {
+     "word": "buka",
+     "start": 8.12,
+     "end": 8.42
+    },
+    {
+     "word": "24",
+     "start": 8.42,
+     "end": 8.82
+    },
+    {
+     "word": "jam.",
+     "start": 8.82,
+     "end": 9.3
+    }
+   ]
+  },
+  {
+   "id": "L02",
+   "speaker": "asep",
+   "start": 9.64,
+   "end": 20.524,
+   "tts_text": "Oh, mobil hitam gede malam sebulan lalu itu? Inget lah Bang. Jam sebelas lewat empat belas lampu jauhnya nembak muka gue pas lagi bobo cantik, sampe es kopi gue tumpah.",
+   "sub_id": "\"Jam [23:14] lampu jauhnya nembak muka gue / pas lagi [bobo cantik], sampe es kopi tumpah.\"",
+   "sub_en": "\"At 11:14 PM its high beams blasted my face mid-beauty-sleep and spilled my iced coffee.\"",
+   "words": [
+    {
+     "word": "Oh,",
+     "start": 9.64,
+     "end": 9.84
+    },
+    {
+     "word": "mobil",
+     "start": 10.084,
+     "end": 10.464
+    },
+    {
+     "word": "hitam",
+     "start": 10.464,
+     "end": 10.864
+    },
+    {
+     "word": "gede",
+     "start": 10.864,
+     "end": 11.124
+    },
+    {
+     "word": "malam",
+     "start": 11.124,
+     "end": 11.464
+    },
+    {
+     "word": "sebulan",
+     "start": 11.464,
+     "end": 11.884
+    },
+    {
+     "word": "lalu",
+     "start": 11.884,
+     "end": 12.184
+    },
+    {
+     "word": "itu?",
+     "start": 12.184,
+     "end": 12.444
+    },
+    {
+     "word": "Ingatlah",
+     "start": 12.724,
+     "end": 13.287
+    },
+    {
+     "word": "bang,",
+     "start": 13.287,
+     "end": 13.567
+    },
+    {
+     "word": "jam",
+     "start": 13.988,
+     "end": 14.208
+    },
+    {
+     "word": "11",
+     "start": 14.208,
+     "end": 14.528
+    },
+    {
+     "word": "lewat",
+     "start": 14.528,
+     "end": 14.988
+    },
+    {
+     "word": "14",
+     "start": 14.988,
+     "end": 15.368
+    },
+    {
+     "word": "lampu",
+     "start": 15.368,
+     "end": 15.948
+    },
+    {
+     "word": "jauhnya",
+     "start": 15.948,
+     "end": 16.348
+    },
+    {
+     "word": "nembak",
+     "start": 16.348,
+     "end": 16.748
+    },
+    {
+     "word": "muka",
+     "start": 16.748,
+     "end": 17.008
+    },
+    {
+     "word": "gue",
+     "start": 17.008,
+     "end": 17.228
+    },
+    {
+     "word": "pas",
+     "start": 17.228,
+     "end": 17.508
+    },
+    {
+     "word": "lagi",
+     "start": 17.508,
+     "end": 17.768
+    },
+    {
+     "word": "bobo",
+     "start": 17.768,
+     "end": 18.068
+    },
+    {
+     "word": "cantik,",
+     "start": 18.068,
+     "end": 18.568
+    },
+    {
+     "word": "sampai",
+     "start": 18.673,
+     "end": 19.124
+    },
+    {
+     "word": "es",
+     "start": 19.124,
+     "end": 19.404
+    },
+    {
+     "word": "kopi",
+     "start": 19.404,
+     "end": 19.704
+    },
+    {
+     "word": "gue",
+     "start": 19.704,
+     "end": 19.884
+    },
+    {
+     "word": "tumpah.",
+     "start": 19.884,
+     "end": 20.344
+    }
+   ]
+  },
+  {
+   "id": "L03",
+   "speaker": "asep",
+   "start": 20.594,
+   "end": 31.82,
+   "tts_text": "Nih cabut aja memorinya di HP tiang situ, Bang. Gue pasang buat jagain galon sama tabung gas kalau ketiduran. Bilangin yang punya mobil, sekali lagi nyorot dipan gue, melayang nih Swallow.",
+   "sub_id": "\"Cabut aja [memorinya], gue pasang buat jagain tabung gas. / Sekali lagi nyorot dipan gue, melayang nih [Swallow].\"",
+   "sub_en": "\"Pull the memory card—I rigged that phone to watch my gas tanks. Flash my bed again and my flip-flop flies.\"",
+   "words": [
+    {
+     "word": "Nih,",
+     "start": 20.594,
+     "end": 20.954
+    },
+    {
+     "word": "cabut",
+     "start": 21.077,
+     "end": 21.52
+    },
+    {
+     "word": "aja",
+     "start": 21.52,
+     "end": 21.7
+    },
+    {
+     "word": "memorinya",
+     "start": 21.7,
+     "end": 22.18
+    },
+    {
+     "word": "di",
+     "start": 22.18,
+     "end": 22.36
+    },
+    {
+     "word": "HP",
+     "start": 22.36,
+     "end": 22.56
+    },
+    {
+     "word": "tiang",
+     "start": 22.56,
+     "end": 22.82
+    },
+    {
+     "word": "situ",
+     "start": 22.82,
+     "end": 23.06
+    },
+    {
+     "word": "bang,",
+     "start": 23.06,
+     "end": 23.4
+    },
+    {
+     "word": "gue",
+     "start": 23.82,
+     "end": 23.98
+    },
+    {
+     "word": "pasang",
+     "start": 23.98,
+     "end": 24.42
+    },
+    {
+     "word": "buat",
+     "start": 24.42,
+     "end": 24.6
+    },
+    {
+     "word": "jagaing",
+     "start": 24.6,
+     "end": 25.0
+    },
+    {
+     "word": "galon",
+     "start": 25.0,
+     "end": 25.28
+    },
+    {
+     "word": "sama",
+     "start": 25.28,
+     "end": 25.5
+    },
+    {
+     "word": "tabung",
+     "start": 25.5,
+     "end": 25.88
+    },
+    {
+     "word": "gas",
+     "start": 25.88,
+     "end": 26.08
+    },
+    {
+     "word": "kalo",
+     "start": 26.08,
+     "end": 26.3
+    },
+    {
+     "word": "ketiduran,",
+     "start": 26.3,
+     "end": 26.88
+    },
+    {
+     "word": "bilangin",
+     "start": 27.34,
+     "end": 27.64
+    },
+    {
+     "word": "yang",
+     "start": 27.64,
+     "end": 27.78
+    },
+    {
+     "word": "punya",
+     "start": 27.78,
+     "end": 28.02
+    },
+    {
+     "word": "mobil,",
+     "start": 28.02,
+     "end": 28.4
+    },
+    {
+     "word": "sekali",
+     "start": 28.64,
+     "end": 28.98
+    },
+    {
+     "word": "lagi",
+     "start": 28.98,
+     "end": 29.28
+    },
+    {
+     "word": "nyorot",
+     "start": 29.28,
+     "end": 29.68
+    },
+    {
+     "word": "di",
+     "start": 29.68,
+     "end": 29.78
+    },
+    {
+     "word": "pan",
+     "start": 29.78,
+     "end": 29.96
+    },
+    {
+     "word": "gue,",
+     "start": 29.96,
+     "end": 30.26
+    },
+    {
+     "word": "melayang",
+     "start": 30.6,
+     "end": 31.08
+    },
+    {
+     "word": "nih",
+     "start": 31.08,
+     "end": 31.22
+    },
+    {
+     "word": "swalo.",
+     "start": 31.22,
+     "end": 31.56
+    }
+   ]
+  },
+  {
+   "id": "L04",
+   "speaker": "narator",
+   "start": 31.92,
+   "end": 39.6,
+   "tts_text": "Di dalam kartu memori kecil itu terekam jelas pelat mobil Om Aris, motor Bagas yang menyusul dua menit kemudian, serta suara pintu kantor dibanting.",
+   "sub_id": "Terekam jelas: [pelat mobil Om Aris], / motor Bagas, dan suara pintu kantor dibanting.",
+   "sub_en": "Crystal clear: Uncle Aris's license plate, Bagas's bike, and the office door slamming.",
+   "words": [
+    {
+     "word": "Di",
+     "start": 31.92,
+     "end": 32.08
+    },
+    {
+     "word": "dalam",
+     "start": 32.08,
+     "end": 32.3
+    },
+    {
+     "word": "kartu",
+     "start": 32.3,
+     "end": 32.64
+    },
+    {
+     "word": "memori",
+     "start": 32.64,
+     "end": 32.96
+    },
+    {
+     "word": "kecil",
+     "start": 32.96,
+     "end": 33.26
+    },
+    {
+     "word": "itu",
+     "start": 33.26,
+     "end": 33.44
+    },
+    {
+     "word": "terekam",
+     "start": 33.44,
+     "end": 33.82
+    },
+    {
+     "word": "jelas",
+     "start": 33.82,
+     "end": 34.06
+    },
+    {
+     "word": "pelat",
+     "start": 34.06,
+     "end": 34.32
+    },
+    {
+     "word": "mobil",
+     "start": 34.32,
+     "end": 34.56
+    },
+    {
+     "word": "Om",
+     "start": 34.56,
+     "end": 34.74
+    },
+    {
+     "word": "Aris,",
+     "start": 34.74,
+     "end": 35.14
+    },
+    {
+     "word": "motor",
+     "start": 35.36,
+     "end": 35.64
+    },
+    {
+     "word": "bagas",
+     "start": 35.64,
+     "end": 36.0
+    },
+    {
+     "word": "yang",
+     "start": 36.0,
+     "end": 36.12
+    },
+    {
+     "word": "menyusul",
+     "start": 36.12,
+     "end": 36.54
+    },
+    {
+     "word": "dua",
+     "start": 36.54,
+     "end": 36.68
+    },
+    {
+     "word": "menit",
+     "start": 36.68,
+     "end": 36.94
+    },
+    {
+     "word": "kemudian,",
+     "start": 36.94,
+     "end": 37.42
+    },
+    {
+     "word": "serta",
+     "start": 37.64,
+     "end": 38.0
+    },
+    {
+     "word": "suara",
+     "start": 38.0,
+     "end": 38.36
+    },
+    {
+     "word": "pintu",
+     "start": 38.36,
+     "end": 38.72
+    },
+    {
+     "word": "kantor",
+     "start": 38.72,
+     "end": 39.02
+    },
+    {
+     "word": "dibanting.",
+     "start": 39.02,
+     "end": 39.38
+    }
+   ]
+  },
+  {
+   "id": "L05",
+   "speaker": "aris",
+   "start": 39.9,
+   "end": 45.82,
+   "tts_text": "Keputusan kamu sudah paling bener, Mar. Daripada rumah ibumu disita bank, biar Om yang ambil alih penuh kepengurusan CV ini.",
+   "sub_id": "\"Daripada [rumah ibumu] disita bank, / biar Om ambil alih penuh [kepengurusan CV] ini.\"",
+   "sub_en": "\"Rather than letting the bank seize your mom's house, let me take full control of the CV.\"",
+   "words": [
+    {
+     "word": "Keputusan",
+     "start": 39.9,
+     "end": 40.34
+    },
+    {
+     "word": "kamu",
+     "start": 40.34,
+     "end": 40.6
+    },
+    {
+     "word": "sudah",
+     "start": 40.6,
+     "end": 40.8
+    },
+    {
+     "word": "paling",
+     "start": 40.8,
+     "end": 41.02
+    },
+    {
+     "word": "benar",
+     "start": 41.02,
+     "end": 41.28
+    },
+    {
+     "word": "Mar,",
+     "start": 41.28,
+     "end": 41.46
+    },
+    {
+     "word": "daripada",
+     "start": 41.86,
+     "end": 42.2
+    },
+    {
+     "word": "rumah",
+     "start": 42.2,
+     "end": 42.4
+    },
+    {
+     "word": "ibumu",
+     "start": 42.4,
+     "end": 42.76
+    },
+    {
+     "word": "di",
+     "start": 42.76,
+     "end": 42.86
+    },
+    {
+     "word": "Sitabang,",
+     "start": 42.86,
+     "end": 43.22
+    },
+    {
+     "word": "biar",
+     "start": 43.52,
+     "end": 43.78
+    },
+    {
+     "word": "om",
+     "start": 43.78,
+     "end": 43.9
+    },
+    {
+     "word": "yang",
+     "start": 43.9,
+     "end": 44.02
+    },
+    {
+     "word": "ambil",
+     "start": 44.02,
+     "end": 44.3
+    },
+    {
+     "word": "alih",
+     "start": 44.3,
+     "end": 44.5
+    },
+    {
+     "word": "penuh",
+     "start": 44.5,
+     "end": 44.7
+    },
+    {
+     "word": "ke",
+     "start": 44.7,
+     "end": 44.8
+    },
+    {
+     "word": "pengurusan",
+     "start": 44.8,
+     "end": 45.18
+    },
+    {
+     "word": "CV",
+     "start": 45.18,
+     "end": 45.4
+    },
+    {
+     "word": "ini.",
+     "start": 45.4,
+     "end": 45.6
+    }
+   ]
+  },
+  {
+   "id": "L06",
+   "speaker": "damar",
+   "start": 47.42,
+   "end": 54.553,
+   "tts_text": "Kertas printernya habis di halaman tiga, Om. Sisanya aturan tanggung jawab utang CV ada di map notaris. Om mau baca halaman keempatnya dulu?",
+   "sub_id": "\"Kertasnya habis di [halaman tiga], Om. / Om mau baca aturan utang di [halaman keempat] dulu?\"",
+   "sub_en": "\"The paper ran out on page three, Uncle. Want to read the debt rules on page four first?\"",
+   "words": [
+    {
+     "word": "Kertas",
+     "start": 47.42,
+     "end": 47.76
+    },
+    {
+     "word": "printernya",
+     "start": 47.76,
+     "end": 48.22
+    },
+    {
+     "word": "habis",
+     "start": 48.22,
+     "end": 48.52
+    },
+    {
+     "word": "di",
+     "start": 48.52,
+     "end": 48.62
+    },
+    {
+     "word": "halaman",
+     "start": 48.62,
+     "end": 48.94
+    },
+    {
+     "word": "tiga.",
+     "start": 48.94,
+     "end": 49.22
+    },
+    {
+     "word": "Om,",
+     "start": 49.452,
+     "end": 49.753
+    },
+    {
+     "word": "sisanya",
+     "start": 50.033,
+     "end": 50.413
+    },
+    {
+     "word": "aturan",
+     "start": 50.413,
+     "end": 50.733
+    },
+    {
+     "word": "tanggung",
+     "start": 50.733,
+     "end": 51.013
+    },
+    {
+     "word": "jawab",
+     "start": 51.013,
+     "end": 51.253
+    },
+    {
+     "word": "utang",
+     "start": 51.253,
+     "end": 51.473
+    },
+    {
+     "word": "CV",
+     "start": 51.473,
+     "end": 51.713
+    },
+    {
+     "word": "ada",
+     "start": 51.713,
+     "end": 52.013
+    },
+    {
+     "word": "di",
+     "start": 52.013,
+     "end": 52.173
+    },
+    {
+     "word": "map",
+     "start": 52.173,
+     "end": 52.273
+    },
+    {
+     "word": "notaris.",
+     "start": 52.273,
+     "end": 52.693
+    },
+    {
+     "word": "Om",
+     "start": 52.953,
+     "end": 53.173
+    },
+    {
+     "word": "mau",
+     "start": 53.173,
+     "end": 53.293
+    },
+    {
+     "word": "baca",
+     "start": 53.293,
+     "end": 53.493
+    },
+    {
+     "word": "halaman",
+     "start": 53.493,
+     "end": 53.773
+    },
+    {
+     "word": "keempatnya",
+     "start": 53.773,
+     "end": 54.153
+    },
+    {
+     "word": "dulu.",
+     "start": 54.153,
+     "end": 54.333
+    }
+   ]
+  },
+  {
+   "id": "L07",
+   "speaker": "aris",
+   "start": 54.583,
+   "end": 59.934,
+   "tts_text": "Ah, formalitas notaris biasa. Sini pena-nya, Om tanda tangan sekarang biar besok beres.",
+   "sub_id": "\"Ah, formalitas biasa. Sini penanya, / Om [tanda tangan sekarang] biar beres.\"",
+   "sub_en": "\"Just standard formalities. Hand me the pen, I'll sign right now.\"",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 54.583,
+     "end": 54.843
+    },
+    {
+     "word": "formalitas",
+     "start": 55.123,
+     "end": 55.583
+    },
+    {
+     "word": "notaris",
+     "start": 55.583,
+     "end": 56.003
+    },
+    {
+     "word": "biasa.",
+     "start": 56.003,
+     "end": 56.443
+    },
+    {
+     "word": "Sini",
+     "start": 56.677,
+     "end": 57.066
+    },
+    {
+     "word": "penanya.",
+     "start": 57.066,
+     "end": 57.466
+    },
+    {
+     "word": "Om",
+     "start": 57.709,
+     "end": 57.949
+    },
+    {
+     "word": "tanda",
+     "start": 57.949,
+     "end": 58.209
+    },
+    {
+     "word": "tangan",
+     "start": 58.209,
+     "end": 58.469
+    },
+    {
+     "word": "sekarang",
+     "start": 58.469,
+     "end": 58.749
+    },
+    {
+     "word": "biar",
+     "start": 58.749,
+     "end": 59.049
+    },
+    {
+     "word": "besok",
+     "start": 59.049,
+     "end": 59.329
+    },
+    {
+     "word": "beres.",
+     "start": 59.329,
+     "end": 59.709
+    }
+   ]
+  },
+  {
+   "id": "L08",
+   "speaker": "narator",
+   "start": 60.034,
+   "end": 66.594,
+   "tts_text": "Damar sudah memberi kesempatan terakhir untuk membaca. Dan tepat pukul sembilan malam, Om Aris mengunci nasibnya sendiri di atas materai.",
+   "sub_id": "Pukul sembilan malam, Om Aris mengunci / [nasibnya sendiri] di atas materai.",
+   "sub_en": "At 9 PM sharp, Uncle Aris sealed his own fate across the stamp duty.",
+   "words": [
+    {
+     "word": "Damar",
+     "start": 60.034,
+     "end": 60.334
+    },
+    {
+     "word": "sudah",
+     "start": 60.334,
+     "end": 60.514
+    },
+    {
+     "word": "memberi",
+     "start": 60.514,
+     "end": 60.834
+    },
+    {
+     "word": "kesempatan",
+     "start": 60.834,
+     "end": 61.274
+    },
+    {
+     "word": "terakhir",
+     "start": 61.274,
+     "end": 61.634
+    },
+    {
+     "word": "untuk",
+     "start": 61.634,
+     "end": 61.794
+    },
+    {
+     "word": "membaca.",
+     "start": 61.794,
+     "end": 62.254
+    },
+    {
+     "word": "Dan",
+     "start": 62.434,
+     "end": 62.714
+    },
+    {
+     "word": "tepat",
+     "start": 62.714,
+     "end": 62.974
+    },
+    {
+     "word": "pukul",
+     "start": 62.974,
+     "end": 63.214
+    },
+    {
+     "word": "sembilan",
+     "start": 63.214,
+     "end": 63.514
+    },
+    {
+     "word": "malam,",
+     "start": 63.514,
+     "end": 63.894
+    },
+    {
+     "word": "Om",
+     "start": 64.234,
+     "end": 64.374
+    },
+    {
+     "word": "Aris",
+     "start": 64.374,
+     "end": 64.654
+    },
+    {
+     "word": "mengunci",
+     "start": 64.654,
+     "end": 64.974
+    },
+    {
+     "word": "nasibnya",
+     "start": 64.974,
+     "end": 65.374
+    },
+    {
+     "word": "sendiri",
+     "start": 65.374,
+     "end": 65.633
+    },
+    {
+     "word": "di",
+     "start": 65.633,
+     "end": 65.814
+    },
+    {
+     "word": "atas",
+     "start": 65.814,
+     "end": 66.074
+    },
+    {
+     "word": "materai.",
+     "start": 66.074,
+     "end": 66.474
+    }
+   ]
+  },
+  {
+   "id": "L09",
+   "speaker": "narator",
+   "start": 66.944,
+   "end": 72.704,
+   "tts_text": "Sabtu pagi, Om Aris datang ke garasi untuk menikmati kursi barunya. Tapi tamu pertama yang datang bukan pembeli armada.",
+   "sub_id": "Sabtu pagi Om Aris menikmati [kursi barunya]. / Tapi tamu pertamanya bukan pembeli armada.",
+   "sub_en": "Saturday morning Aris came to enjoy his new chair. His first guests weren't truck buyers.",
+   "words": [
+    {
+     "word": "Sabtu",
+     "start": 66.944,
+     "end": 67.224
+    },
+    {
+     "word": "pagi,",
+     "start": 67.224,
+     "end": 67.564
+    },
+    {
+     "word": "Om",
+     "start": 67.844,
+     "end": 67.944
+    },
+    {
+     "word": "Aris",
+     "start": 67.944,
+     "end": 68.204
+    },
+    {
+     "word": "datang",
+     "start": 68.204,
+     "end": 68.484
+    },
+    {
+     "word": "ke",
+     "start": 68.484,
+     "end": 68.564
+    },
+    {
+     "word": "garasi",
+     "start": 68.564,
+     "end": 68.944
+    },
+    {
+     "word": "untuk",
+     "start": 68.944,
+     "end": 69.184
+    },
+    {
+     "word": "menikmati",
+     "start": 69.184,
+     "end": 69.624
+    },
+    {
+     "word": "kursi",
+     "start": 69.624,
+     "end": 69.904
+    },
+    {
+     "word": "barunya.",
+     "start": 69.904,
+     "end": 70.224
+    },
+    {
+     "word": "Tapi",
+     "start": 70.404,
+     "end": 70.724
+    },
+    {
+     "word": "tamu",
+     "start": 70.724,
+     "end": 71.004
+    },
+    {
+     "word": "pertama",
+     "start": 71.004,
+     "end": 71.204
+    },
+    {
+     "word": "yang",
+     "start": 71.204,
+     "end": 71.384
+    },
+    {
+     "word": "datang",
+     "start": 71.384,
+     "end": 71.664
+    },
+    {
+     "word": "bukan",
+     "start": 71.664,
+     "end": 71.904
+    },
+    {
+     "word": "pembeli",
+     "start": 71.904,
+     "end": 72.244
+    },
+    {
+     "word": "armada.",
+     "start": 72.244,
+     "end": 72.524
+    }
+   ]
+  },
+  {
+   "id": "L10",
+   "speaker": "narator",
+   "start": 72.834,
+   "end": 81.984,
+   "tts_text": "Jumat sore sebelum tanda tangan, Damar sudah menyerahkan bukti penggelapan faktur itu ke bank dan kantor pajak. Rekening gelap tempat Om Aris menyimpan uang curiannya langsung dibekukan.",
+   "sub_id": "Damar sudah melapor bukti [penggelapan faktur] itu. / Rekening gelap uang curian Om Aris langsung [dibekukan].",
+   "sub_en": "Damar had reported the invoice fraud. The shell account holding Aris's stolen cash was frozen.",
+   "words": [
+    {
+     "word": "Jumat",
+     "start": 72.834,
+     "end": 73.174
+    },
+    {
+     "word": "sore",
+     "start": 73.174,
+     "end": 73.434
+    },
+    {
+     "word": "sebelum",
+     "start": 73.434,
+     "end": 73.834
+    },
+    {
+     "word": "tanda",
+     "start": 73.834,
+     "end": 74.034
+    },
+    {
+     "word": "tangan,",
+     "start": 74.034,
+     "end": 74.434
+    },
+    {
+     "word": "Damar",
+     "start": 74.754,
+     "end": 75.014
+    },
+    {
+     "word": "sudah",
+     "start": 75.014,
+     "end": 75.234
+    },
+    {
+     "word": "menyerahkan",
+     "start": 75.234,
+     "end": 75.754
+    },
+    {
+     "word": "bukti",
+     "start": 75.754,
+     "end": 76.094
+    },
+    {
+     "word": "penggelapan",
+     "start": 76.094,
+     "end": 76.514
+    },
+    {
+     "word": "faktur",
+     "start": 76.514,
+     "end": 76.914
+    },
+    {
+     "word": "itu",
+     "start": 76.914,
+     "end": 77.074
+    },
+    {
+     "word": "ke",
+     "start": 77.074,
+     "end": 77.214
+    },
+    {
+     "word": "bank",
+     "start": 77.214,
+     "end": 77.394
+    },
+    {
+     "word": "dan",
+     "start": 77.394,
+     "end": 77.574
+    },
+    {
+     "word": "kantor",
+     "start": 77.574,
+     "end": 77.894
+    },
+    {
+     "word": "pajak.",
+     "start": 77.894,
+     "end": 78.294
+    },
+    {
+     "word": "Rekening",
+     "start": 78.459,
+     "end": 78.944
+    },
+    {
+     "word": "gelap",
+     "start": 78.944,
+     "end": 79.204
+    },
+    {
+     "word": "tempat",
+     "start": 79.204,
+     "end": 79.444
+    },
+    {
+     "word": "Om",
+     "start": 79.444,
+     "end": 79.584
+    },
+    {
+     "word": "Aris",
+     "start": 79.584,
+     "end": 79.864
+    },
+    {
+     "word": "menyimpan",
+     "start": 79.864,
+     "end": 80.304
+    },
+    {
+     "word": "uang",
+     "start": 80.304,
+     "end": 80.524
+    },
+    {
+     "word": "curiannya",
+     "start": 80.524,
+     "end": 80.984
+    },
+    {
+     "word": "langsung",
+     "start": 80.984,
+     "end": 81.324
+    },
+    {
+     "word": "dibekukan.",
+     "start": 81.324,
+     "end": 81.864
+    }
+   ]
+  },
+  {
+   "id": "L11",
+   "speaker": "narator",
+   "start": 82.054,
+   "end": 89.523,
+   "tts_text": "Sementara tagihan kredit solar satu koma empat miliar tetap jatuh tempo, dan kini sah menyita harta pribadi pengurus penuh CV yang baru: Aris Wijaya.",
+   "sub_id": "Sementara kredit [Rp 1,4 miliar] tetap jatuh tempo, / dan kini sah menyita rumah pribadi [Aris Wijaya].",
+   "sub_en": "Meanwhile, the 1.4-billion credit came due—now legally targeting Aris Wijaya's own home.",
+   "words": [
+    {
+     "word": "Sementara",
+     "start": 82.054,
+     "end": 82.474
+    },
+    {
+     "word": "tagihan",
+     "start": 82.474,
+     "end": 82.814
+    },
+    {
+     "word": "kredit",
+     "start": 82.814,
+     "end": 83.034
+    },
+    {
+     "word": "solar",
+     "start": 83.034,
+     "end": 83.354
+    },
+    {
+     "word": "1",
+     "start": 83.354,
+     "end": 83.614
+    },
+    {
+     "word": ",4",
+     "start": 83.614,
+     "end": 84.074
+    },
+    {
+     "word": "miliar",
+     "start": 84.074,
+     "end": 84.414
+    },
+    {
+     "word": "tetap",
+     "start": 84.414,
+     "end": 84.734
+    },
+    {
+     "word": "jatuh",
+     "start": 84.734,
+     "end": 84.994
+    },
+    {
+     "word": "tempo,",
+     "start": 84.994,
+     "end": 85.234
+    },
+    {
+     "word": "dan",
+     "start": 85.414,
+     "end": 85.674
+    },
+    {
+     "word": "kini",
+     "start": 85.674,
+     "end": 85.974
+    },
+    {
+     "word": "sah",
+     "start": 85.974,
+     "end": 86.154
+    },
+    {
+     "word": "menyita",
+     "start": 86.154,
+     "end": 86.474
+    },
+    {
+     "word": "harta",
+     "start": 86.474,
+     "end": 86.714
+    },
+    {
+     "word": "pribadi",
+     "start": 86.714,
+     "end": 87.054
+    },
+    {
+     "word": "pengurus",
+     "start": 87.054,
+     "end": 87.434
+    },
+    {
+     "word": "penuh",
+     "start": 87.434,
+     "end": 87.734
+    },
+    {
+     "word": "CV",
+     "start": 87.734,
+     "end": 87.894
+    },
+    {
+     "word": "yang",
+     "start": 87.894,
+     "end": 88.094
+    },
+    {
+     "word": "baru,",
+     "start": 88.094,
+     "end": 88.374
+    },
+    {
+     "word": "Aris",
+     "start": 88.714,
+     "end": 88.934
+    },
+    {
+     "word": "Wijaya.",
+     "start": 88.934,
+     "end": 89.314
+    }
+   ]
+  },
+  {
+   "id": "L12",
+   "speaker": "narator",
+   "start": 89.993,
+   "end": 96.528,
+   "tts_text": "Om Aris sadar dia masuk perangkap. Tapi bukannya menyerah, Senin pagi dia melakukan satu hal keji di depan makam kakaknya sendiri.",
+   "sub_id": "BERSAMBUNG — Fitnah keji apa yang dibuat / Om Aris di depan [makam ayah Damar]?",
+   "sub_en": "TO BE CONTINUED — What vile stunt did Aris pull at Damar's father's grave?",
+   "words": [
+    {
+     "word": "Om",
+     "start": 89.993,
+     "end": 90.133
+    },
+    {
+     "word": "Aris",
+     "start": 90.133,
+     "end": 90.433
+    },
+    {
+     "word": "sadar",
+     "start": 90.433,
+     "end": 90.733
+    },
+    {
+     "word": "dia",
+     "start": 90.733,
+     "end": 90.933
+    },
+    {
+     "word": "masuk",
+     "start": 90.933,
+     "end": 91.213
+    },
+    {
+     "word": "perangkap.",
+     "start": 91.213,
+     "end": 91.653
+    },
+    {
+     "word": "Tapi",
+     "start": 91.793,
+     "end": 92.108
+    },
+    {
+     "word": "bukannya",
+     "start": 92.108,
+     "end": 92.468
+    },
+    {
+     "word": "menyerah,",
+     "start": 92.468,
+     "end": 92.908
+    },
+    {
+     "word": "Senin",
+     "start": 93.188,
+     "end": 93.388
+    },
+    {
+     "word": "pagi",
+     "start": 93.388,
+     "end": 93.748
+    },
+    {
+     "word": "dia",
+     "start": 93.748,
+     "end": 93.908
+    },
+    {
+     "word": "melakukan",
+     "start": 93.908,
+     "end": 94.328
+    },
+    {
+     "word": "satu",
+     "start": 94.328,
+     "end": 94.588
+    },
+    {
+     "word": "hal",
+     "start": 94.588,
+     "end": 94.768
+    },
+    {
+     "word": "keji",
+     "start": 94.768,
+     "end": 95.048
+    },
+    {
+     "word": "di",
+     "start": 95.048,
+     "end": 95.148
+    },
+    {
+     "word": "depan",
+     "start": 95.148,
+     "end": 95.428
+    },
+    {
+     "word": "makam",
+     "start": 95.428,
+     "end": 95.708
+    },
+    {
+     "word": "kakaknya",
+     "start": 95.708,
+     "end": 96.068
+    },
+    {
+     "word": "sendiri.",
+     "start": 96.068,
+     "end": 96.348
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "title": "ASEP EP 2: JURU PARKIR SEMESTA", "version": "ep2-1.0-LOCKED", "fps": 24, "resolution": [1080,1920], "bpm": 132,
+ "target_duration_s": [45,55],
+ "audio": {"lufs": -15.0, "true_peak_max_dbtp_in_final_mp4": -1.5},
+ "safe_zone_px_from_top": {"foreshadow_y_max": 1280, "subtitle": [1325,1595], "ui_right_x_min": 907},
+ "voices": {
+  "tp":   {"edge": "id-ID-ArdiNeural", "rate": "+10%", "pitch": "-6Hz", "dsp": "street", "pan": 0.05,
+           "anchor": "Terus, terus, balas kanan. Awas belakang ada mobil. Nah, sudah, stop di situ, Bang."},
+  "tp2":  {"edge": "en-US-AndrewMultilingualNeural", "rate": "+12%", "pitch": "+8Hz", "dsp": "street", "pan": -0.10,
+           "anchor": "Maju dikit lagi, Mas. Kiri kosong, kanan kosong. Jangan lupa bayar dulu sebelum jalan."},
+  "tp3":  {"edge": "id-ID-ArdiNeural", "rate": "+14%", "pitch": "+22Hz", "dsp": "street", "pan": 0.10,
+           "anchor": "Helmnya dititip juga boleh. Pokoknya semua yang lewat sini wajib bayar, Bang."},
+  "bos":  {"edge": "en-AU-WilliamMultilingualNeural", "rate": "-8%", "pitch": "-18Hz", "dsp": "giant", "pan": 0.0,
+           "anchor": "Semua jalan di kota ini lahan parkir saya. Yang berhenti bayar, yang lewat juga bayar."},
+  "dedi": {"reuse": "studio_dedi.wav", "dsp": "clean", "pan": -0.08},
+  "asep": {"reuse": "studio_asep.wav", "dsp": "asep", "pan": 0.0}
+ },
+ "lines": [
+  {"id":"L01","speaker":"tp","style":"parkir","tts":"Dipannya parkir, Bang. Lima ribu.","sub":"Dipannya parkir, Bang.\nLima ribu.","act":"pria tukang parkir serak galak cepat menagih uang, tegas menyebalkan, akhir nada turun"},
+  {"id":"L02","speaker":"dedi","style":"dedi","tts":"Lah, tulisannya parkir gratis!","sub":"Lah, tulisannya\nparkir gratis!","act":"pria muda Jakarta kaget protes tidak terima, cepat ekspresif seperti ngobrol langsung"},
+  {"id":"L03","speaker":"tp","style":"parkir","tts":"Itu tokonya. Motornya, sepuluh ribu.","sub":"Itu tokonya.\nMotornya, sepuluh ribu.","act":"pria tukang parkir serak galak datar tanpa rasa bersalah, menagih uang dengan tegas"},
+  {"id":"L04","speaker":"dedi","style":"dedi","tts":"Cuma numpang lewat!","sub":"Cuma numpang lewat!","act":"pria muda Jakarta panik berteriak sambil kabur naik motor, cepat dan ekspresif"},
+  {"id":"L05","speaker":"tp2","style":"parkir","tts":"Lewat, dua puluh ribu.","sub":"Lewat, dua puluh ribu.","act":"pria preman jalanan galak santai menagih uang, suara lantang akhir nada turun"},
+  {"id":"L06","speaker":"tp3","style":"parkir","tts":"Napas, lima puluh ribu.","sub":"Napas, lima puluh ribu.","act":"pria cempreng galak judes menagih uang, tegas menyebalkan akhir nada turun"},
+  {"id":"L07","speaker":"bos","style":"bos","tts":"Woy, Bulan! Parkir dari zaman dinosaurus, belum bayar!","sub":"Woy, Bulan!\n\nParkir dari zaman\ndinosaurus, belum bayar!","act":"pria raksasa sangat galak membentak marah dengan suara berat menggelegar, artikulasi jelas"},
+  {"id":"L08","speaker":"bos","style":"bos","tts":"Asep! Tidur delapan jam. Delapan miliar!","sub":"Asep! Tidur delapan jam.\nDelapan miliar!","act":"pria raksasa sangat galak membentak menagih utang dengan suara berat menggelegar"},
+  {"id":"L09","speaker":"asep","style":"asep","tts":"Karcisnya mana, Bang?","sub":"Karcisnya mana, Bang?","act":"pria muda suara lembut ngantuk santai bertanya datar menyindir, dekat mikrofon"},
+  {"id":"L10","speaker":"bos","style":"bos","tts":"Ketinggalan di rumah.","sub":"Ketinggalan di rumah.","act":"pria bertubuh besar mendadak gugup malu dan mencari alasan, suara mengecil pelan"},
+  {"id":"L11","speaker":"asep","style":"asep","tts":"Nggak ada karcis, berarti gratis.","sub":"Nggak ada karcis,\nberarti gratis.","act":"pria muda suara lembut santai penuh kemenangan, datar menyindir, akhir nada turun mantap"},
+  {"id":"L12","speaker":"asep","style":"asep","tts":"Mundur, Bang. Terus. Terus.","sub":"Mundur, Bang.\nTerus. Terus.","act":"pria muda santai memberi aba-aba parkir mundur, tenang dan sedikit genit"},
+  {"id":"L13","speaker":"asep","style":"asep","tts":"Nah, stop.","sub":"Nah, stop.","act":"pria muda ngantuk datar tanpa rasa bersalah, ucapan sangat pendek nada turun"},
+  {"id":"L14","speaker":"bos","style":"bos","dsp":"small","tts":"Kanan dikit bantalnya. Nah, pas.","sub":"Kanan dikit bantalnya.\nNah, pas.","act":"pria bersuara berat mendadak lembut sopan dan takut, berbisik pelan penuh hormat"},
+  {"id":"L15","speaker":"bos","style":"bos","dsp":"small","tts":"Dua ribu aja, Bang.","sub":"Dua ribu aja, Bang.","act":"pria bersuara berat memelas malu-malu meminta uang dengan sopan dan pelan"}
+ ],
+ "silence_drops": ["sil1: Dedi menahan napas", "sil2: jeda sebelum mata Asep terbuka", "sil3: Bos oleng di tepi kota"],
+ "foreshadow": {"prop":"papan TANPA KARCIS = GRATIS","first_frame":0,"rule":"seluruh papan Y < 1280 px"},
+ "sleep_framings": ["hook: medium 3/4 kanan, sejajar mata", "tagihan bos: wide belakang dipan, low angle ke langit", "sil2: macro kelopak mata", "ending: high angle dari atas bantal"]
+}

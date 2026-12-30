@@ -1,0 +1,341 @@
+{
+ "id": "SB01_P02",
+ "title": "Sarapan dari Pengkhianat",
+ "part": "Serial-Section-B/01-Tanda-Tangan-Hari-Jumat/Part-02",
+ "tag": "p02",
+ "audio": "Audio/SB01_P02_master.wav",
+ "assets": "Assets/SB01_P02",
+ "prop_file": "Props_P02.blend",
+ "solids": {
+  "stage": {
+   "RuangMakan": [[[-0.62, -0.68, 0.70], [0.62, 0.68, 0.742], "meja"]],
+   "Notaris": [[[-0.90, -0.46, 0.69], [0.90, 0.46, 0.742], "meja"]],
+   "Bengkel": [[[-1.15, 0.74, 0.77], [1.15, 1.36, 0.82], "meja"]]
+  },
+  "props": {
+   "HPBagas": [[-0.055, -0.0065, -0.106], [0.055, 0.0065, 0.106]],
+   "MapBiru": [[-0.165, -0.225, 0.0], [0.165, 0.225, 0.0235]],
+   "MapMerah": [[-0.165, -0.225, 0.0], [0.165, 0.225, 0.0655]],
+   "Pasal": [[-0.18, -0.24, 0.0], [0.18, 0.24, 0.030]]
+  },
+  "evidence": ["HPBagas", "MapBiru", "MapMerah", "Pasal"]
+ },
+ "caption_y": {"L01#3": 304, "L01#4": 304, "L04#4": 1264, "L05": 304, "L06": 304, "L07": 1308, "L08": 1000, "L10#3": 1308, "L10#4": 1308, "L11#1": 304},
+ "cast": {"damar": "Damar", "bagas": "Bagas", "hendra": "Hendra"},
+ "props": {
+  "Bubur": {"path": [["start", [-0.10, -0.42, 0.742], [0, 0, 0]]]},
+  "Sendok": {"stir": {"in": "Bubur", "socket": "Bowl.stir", "tip": "Spoon.tip", "handle": [0.42, -0.30, 0.86], "radius": 0.030, "rate": 0.16}},
+  "HPBagas": {"path": [["start", [0.42, 0.80, 0.60], [-6, 0, 96]]]},
+  "MapBiru": {"path": [["start", [-0.22, -0.10, 0.742], [0, 0, 3]]]},
+  "MapMerah": {"path": [["start", [0.22, -0.10, 0.742], [0, 0, -3]]]},
+  "Pasal": {"path": [["start", [0.18, -0.10, 0.742], [0, 0, 0]]]}
+ },
+ "poses": {
+  "DamarMakan": {
+   "seat": [0, -1.00, 180], "clip": "Sit_Chair_Idle", "phase": 0.2, "period": 3.8,
+   "lean": [["start", [10, 0, 0]]],
+   "gaze": [["start-30", "Bubur"]],
+   "mood": [["start-20", {"lid": 0.50, "raise": 0.18, "down": 0.10, "frown": 0.35}]],
+   "hands": {
+    "r": [["start-30", {"to": "Sendok:Spoon.grip", "sit": "grip", "axis": [0, -1, 0], "d": [-0.5, 0.8, -0.3], "grip": 0.92}]],
+    "l": [["start-30", {"to": [-0.34, -0.55, 0.742], "sit": "rest", "d": [0.35, 1, 0], "up": [0, 0, 1], "grip": 0.22}]]}
+  },
+  "DamarTepuk": {
+   "seat": [0, -0.98, 180], "clip": "Sit_Chair_Idle", "phase": 0.2, "period": 3.8,
+   "lean": [["start", [9, -8, 0]]],
+   "gaze": [["start-30", [0.06, 0.05, 0.80]]],
+   "mood": [["start-20", {"lid": 0.45, "raise": 0.30, "down": 0.05, "frown": 0.55}]],
+   "hands": {
+    "r": [["start-30", {"to": [0.27, -0.55, 0.742], "sit": "rest", "d": [-0.4, 1, 0], "up": [0, 0, 1], "grip": 0.22}]],
+    "l": [["start-30", {"to": [-0.24, -0.53, 0.742], "sit": "rest", "d": [0.4, 1, 0], "up": [0, 0, 1], "grip": 0.22}]]}
+  },
+  "BagasTepuk": {
+   "stand": [-1.04, -0.42, 78], "clip": "Idle_A", "phase": 0.0, "period": 1.7,
+   "lean": [["start", [6, 0, -10]]],
+   "gaze": [["start-30", [-0.02, -1.35, 1.46]]]
+  },
+  "BagasHP": {
+   "seat": [0, 1.04, 0], "clip": "Sit_Chair_Idle", "phase": 0.1, "period": 3.5,
+   "lean": [["start", [7, 3, 0]]],
+   "gaze": [["start-30", "Damar"]],
+   "mood": [["start-20", {"lid": 0.74, "raise": 0.22, "smirk": 0.30}]],
+   "hands": {
+    "l": [["start-30", {"to": "HPBagas:HP.gripL", "sit": "palm", "d": [0, -0.86, -0.50], "up": [-1, 0, 0], "grip": 0.30, "assist": 1.0}]],
+    "r": [["start-30", {"to": [-0.25, 0.58, 0.742], "sit": "rest", "d": [0.3, -1, 0], "up": [0, 0, 1], "grip": 0.22}]]}
+  },
+  "Notaris": {
+   "seat": [0.40, 0.92, 0], "clip": "Sit_Chair_Idle", "phase": 0.4, "period": 3.6,
+   "lean": [["start", [6, 0, 0]]],
+   "gaze": [["start-30", "Damar"]],
+   "mood": [["start-20", {"lid": 0.72, "down": 0.15}]],
+   "hands": {
+    "r": [["start-30", {"to": [0.13, 0.40, 0.742], "sit": "rest", "d": [0.2, -1, 0], "up": [0, 0, 1], "grip": 0.25}]],
+    "l": [["start-30", {"to": [0.62, 0.40, 0.742], "sit": "rest", "d": [-0.2, -1, 0], "up": [0, 0, 1], "grip": 0.25}]]}
+  },
+  "DamarNotaris": {
+   "seat": [0, -0.80, 180], "clip": "Sit_Chair_Idle", "phase": 0.0, "period": 3.8,
+   "lean": [["start", [6, 0, 0]]],
+   "gaze": [["start-30", [0.15, 0.90, 1.60]]],
+   "mood": [["start-20", {"lid": 0.74, "down": 0.30}]],
+   "hands": {
+    "r": [["start-30", {"to": [0.30, -0.472, 0.742], "sit": "rest", "d": [-0.1, 1, 0], "up": [0, 0, 1], "grip": 0.22}]],
+    "l": [["start-30", {"to": [-0.30, -0.472, 0.742], "sit": "rest", "d": [0.2, 1, 0], "up": [0, 0, 1], "grip": 0.22}]]}
+  },
+  "DamarBerdiri": {
+   "clip": "Idle_A", "phase": 0.3, "period": 1.9,
+   "lean": [["start", [3, 0, 0]]],
+   "gaze": [["start-30", "Hendra"]],
+   "mood": [["start-20", {"lid": 0.80, "down": 0.22}]],
+   "hands": {"l": [["start-30", {"to": "Damar", "hang": [0.40, -0.06, 0.60]}]], "r": [["start-30", {"to": "Damar", "hang": [-0.40, -0.06, 0.60]}]]}
+  },
+  "HendraBicara": {
+   "stand": [-0.34, 0.35, 40], "clip": "Idle_A", "phase": 0.0, "period": 1.6,
+   "lean": [["start", [6, 0, 0]]],
+   "gaze": [["start-30", "Damar"]],
+   "mood": [["start-20", {"lid": 0.66, "down": 0.45, "frown": 0.25}]],
+   "hands": {
+    "r": [["start-30", {"to": "KunciInggris:Spanner.grip", "sit": "grip", "axis": [0, -1, 0], "d": [0.64, -0.77, 0.1], "grip": 1.0}]],
+    "l": [["start-30", {"to": "Hendra", "hang": [0.40, -0.10, 0.62]}]]}
+  }
+ },
+ "shots": {
+  "Sh01": {"cuts": [
+   {"at": "start", "stage": "Makam",
+    "camera": {"preset": "deadpan_breathing", "from": "start", "to": "kolong", "pos": [0.62, -2.66, 1.82], "target": [-0.16, -0.40, 1.30], "push_in_m": 0.14, "lens": 26, "handheld": 0.55},
+    "actors": {
+     "DamarH": {"base": "DamarTepuk"},
+     "BagasH": {"base": "BagasTepuk",
+      "mood": [["start-20", {"lid": 0.42, "raise": 0.70, "frown": 0.95}]],
+      "hands": {
+       "r": [["start-30", {"to": "DamarH:pat_socket.l", "along": 0.12, "sit": "palm", "d": [1, -0.25, -0.10], "up": "normal", "off": 0.06, "grip": 0.10, "contact": false}],
+             [6, {"to": "DamarH:pat_socket.l", "along": 0.12, "sit": "palm", "d": [1, -0.25, -0.10], "up": "normal", "grip": 0.42}, 7],
+             ["cocok-12", {"to": "DamarH:pat_socket.l", "along": 0.12, "sit": "palm", "d": [1, -0.25, -0.10], "up": "normal", "off": 0.07, "grip": 0.20, "contact": false}, 6],
+             ["cocok-6", {"to": "DamarH:pat_socket.l", "along": 0.12, "sit": "palm", "d": [1, -0.25, -0.10], "up": "normal", "grip": 0.42}, 5]],
+       "l": [["start-30", {"to": "BagasH", "hang": [0.22, -0.40, 0.92], "up": [0.3, 0.3, 0.9], "d": [0.7, -0.4, 0.5], "grip": 0.45}]]}}}},
+   {"at": "cocok", "stage": "RuangMakan",
+    "camera": {"preset": "deadpan_breathing", "from": 1, "to": "kolong", "pos": [0.62, -2.66, 1.82], "target": [-0.16, -0.40, 1.30], "push_in_m": 0.14, "lens": 26, "handheld": 0.55},
+    "props": {"Bubur": {}, "Sendok": {"rest": {"in": "Bubur", "at": [0.052, -0.03, 0.086], "y": [0.62, -0.40, 0.42]}}},
+    "actors": {
+     "Damar": {"base": "DamarTepuk"},
+     "Bagas": {"base": "BagasTepuk",
+      "lean": [["start", [8, 0, -10]], ["start+1", [7, 3, -8], 11], ["start+16", [6, 0, -10], 12]],
+      "mood": [["start-20", {"lid": 0.74, "raise": 0.35, "smirk": 0.55}]],
+      "hands": {
+       "r": [["start-30", {"to": "Damar:pat_socket.l", "along": 0.12, "sit": "palm", "d": [1, -0.25, -0.10], "up": "normal", "grip": 0.42}],
+             ["start+14", {"to": "Damar:pat_socket.l", "along": 0.12, "sit": "palm", "d": [1, -0.25, -0.10], "up": "normal", "off": 0.07, "grip": 0.20, "contact": false}, 5],
+             ["start+19", {"to": "Damar:pat_socket.l", "along": 0.12, "sit": "palm", "d": [1, -0.25, -0.10], "up": "normal", "grip": 0.42}, 4]],
+       "l": [["start-30", {"to": [-0.46, -0.22, 0.742], "sit": "rest", "d": [1, -0.15, 0], "up": [0, 0, 1], "grip": 0.18}]]}}}},
+   {"at": "kolong", "stage": "RuangMakan",
+    "camera": {"preset": "track", "from": "kolong+4", "to": "kolong+34", "pos_start": [1.465, 0.00, 1.24], "pos_end": [1.205, 0.96, 0.635], "target_start": [0.0, 0.25, 0.90], "target_end": [0.42, 0.80, 0.605], "lens_start": 30, "lens_end": 56, "ease": "cubic_in_out", "handheld": 0.5, "dof_fstop": 2.8},
+    "props": {"Bubur": {}, "Sendok": {"rest": {"in": "Bubur", "at": [0.052, -0.03, 0.086], "y": [0.62, -0.40, 0.42]}}, "HPBagas": {"screen": [["start", 0]]}},
+    "lights": {"CahayaHP": {"energy": [["start", 0], ["start+18", 0.7, 6]]}},
+    "actors": {
+     "Damar": {"base": "DamarTepuk", "gaze": [["start-30", "Bubur"]]},
+     "Bagas": {"base": "BagasHP", "gaze": [["start-30", "Damar"], ["start+20", "HPBagas", {"head": 0.35}]], "mood": [["start-20", {"lid": 0.72, "smirk": 0.35}]]}}}
+  ]},
+  "Sh02": {"cuts": [
+   {"at": "start", "stage": "RuangMakan",
+    "camera": {"preset": "ots_reverse", "pos": [-0.98, -1.95, 1.78], "target": [0.02, 0.80, 1.34], "lens": 29},
+    "props": {"Bubur": {}, "Sendok": {}, "HPBagas": {"screen": [["start", 0]]}},
+    "actors": {
+     "Damar": {"base": "DamarMakan", "lean": [["start", [10, -8, 0]]]},
+     "Bagas": {"base": "BagasHP",
+      "lean": [["start", [9, -6, 0]], ["L02.start+36", [12, -8, 3], 14]],
+      "mood": [["start-20", {"lid": 0.76, "raise": 0.42, "smirk": 0.40}], ["L02.start+30", {"lid": 0.72, "raise": 0.60, "smirk": 0.15}, 10]],
+      "gaze": [["start-30", "Damar"], ["L02.start+44", "HPBagas", {"head": 0.22}], ["L02.start+58", "Damar"]]}}},
+   {"at": "bukukas", "stage": "RuangMakan",
+    "camera": {"preset": "deadpan_breathing", "pos": [-0.80, -0.30, 1.58], "target": [0.03, 0.92, 1.36], "push_in_m": 0.14, "lens": 23, "handheld": 0.7},
+    "props": {"Bubur": {}, "Sendok": {}, "HPBagas": {"screen": [["start", 0]]}},
+    "actors": {
+     "Damar": {"base": "DamarMakan"},
+     "Bagas": {"base": "BagasHP",
+      "lean": [["start", [10, 2, 0]], ["sini", [15, 2, -4], 14]],
+      "mood": [["start-20", {"lid": 0.78, "raise": 0.50, "smirk": 0.20}], ["sini", {"lid": 0.74, "raise": 0.30, "smirk": 0.65}, 10]],
+      "gaze": [["start-30", "Damar"], ["start+22", "HPBagas", {"head": 0.18}], ["start+32", "Damar"]],
+      "hands": {
+       "l": [["start-30", {"to": "HPBagas:HP.gripL", "sit": "palm", "d": [0, -0.86, -0.50], "up": [-1, 0, 0], "grip": 0.30}]],
+       "r": [["start-30", {"to": [-0.25, 0.58, 0.742], "sit": "rest", "d": [0.3, -1, 0], "up": [0, 0, 1], "grip": 0.22}],
+             ["sini-2", {"to": "Bagas", "hang": [-0.20, -0.56, 0.98], "d": [0.25, -1, 0.20], "up": [-0.45, 0, -0.9], "grip": 0.12}, 14]]}}}},
+   {"at": "profil", "stage": "RuangMakan",
+    "camera": {"preset": "parallax_truck", "pos_start": [2.36, 0.02, 1.04], "lateral_offset": [-0.12, 0.08, 0.04], "target": [0.0, 0.04, 1.06], "lens": 22, "handheld": 0.6},
+    "props": {"Bubur": {}, "Sendok": {}, "HPBagas": {"screen": [["start", 0]]}},
+    "actors": {
+     "Damar": {"base": "DamarMakan", "gaze": [["start-30", "Bubur"], ["peluru+14", "Bagas", {"head": 0.10}], ["peluru+30", "Bubur"]]},
+     "Bagas": {"base": "BagasHP",
+      "mood": [["start-20", {"lid": 0.74, "raise": 0.25, "smirk": 0.60}], ["peluru-8", {"lid": 0.58, "down": 0.55, "smirk": 0.10}, 9]],
+      "gaze": [["start-30", "Damar"], ["peluru-10", "HPBagas"]],
+      "hands": {
+       "l": [["start-30", {"to": "HPBagas:HP.gripL", "sit": "palm", "d": [0, -0.86, -0.50], "up": [-1, 0, 0], "grip": 0.30}],
+             ["peluru+6", {"to": "HPBagas:HP.gripL", "sit": "palm", "d": [0, -0.86, -0.50], "up": [-1, 0, 0], "grip": 0.30, "type": ["peluru+8", "end"], "key": "HP.key"}, 4]],
+       "r": [["start-30", {"to": [-0.25, 0.58, 0.742], "sit": "rest", "d": [0.3, -1, 0], "up": [0, 0, 1], "grip": 0.22}]]}}}}
+  ]},
+  "Sh03": {"cuts": [
+   {"at": "start", "stage": "RuangMakan",
+    "camera": {"preset": "ots_reverse", "pos": [1.0, 2.0, 1.78], "target": [-0.02, -0.80, 1.34], "lens": 29},
+    "props": {"Bubur": {}, "Sendok": {}, "HPBagas": {"screen": [["start", 0]]}},
+    "actors": {
+     "Damar": {"base": "DamarMakan",
+      "lean": [["start", [8, 0, 0]], ["start+20", [9, -3, 0], 20]],
+      "mood": [["start-20", {"lid": 0.62, "raise": 0.35, "frown": 0.40}]],
+      "gaze": [["start-30", "Bubur", {"head": 0.6}], ["start+14", "Bagas", {"head": 0.8}], ["start+44", "Bubur", {"head": 0.4}]]},
+     "Bagas": {"base": "BagasHP", "lean": [["start", [5, -7, 0]]]}}},
+   {"at": "semalam", "stage": "RuangMakan",
+    "camera": {"preset": "deadpan_breathing", "pos": [0.46, 0.84, 1.60], "target": [-0.02, -0.98, 1.42], "push_in_m": 0.20, "lens": 27, "handheld": 0.6},
+    "props": {"Bubur": {}, "Sendok": {}, "HPBagas": {"screen": [["start", 0]]}},
+    "actors": {
+     "Damar": {"base": "DamarMakan",
+      "lean": [["start", [8, -2, 0]], ["ketik-34", [10, -2, 0], 20]],
+      "mood": [["start-20", {"lid": 0.52, "raise": 0.38, "frown": 0.40}], ["semalam+6", {"lid": 0.66, "raise": 0.45, "frown": 0.45}, 8], ["semalam+66", {"lid": 0.66, "raise": 0.60, "frown": 0.60}, 12], ["ketik-14", {"lid": 0.48, "down": 0.42, "frown": 0.05}, 8]],
+      "gaze": [["start-30", "Bubur"], ["semalam+6", "Bagas", {"head": 0.70}], ["semalam+44", "Bubur", {"head": 0.45}], ["semalam+64", "Bagas", {"head": 0.8}], ["ketik-20", "Bubur"]]},
+     "Bagas": {"base": "BagasHP", "pov": true}}},
+   {"at": "ketik", "stage": "RuangMakan",
+    "camera": {"preset": "deadpan_breathing", "pos": [1.205, 0.96, 0.635], "target": [0.42, 0.80, 0.605], "push_in_m": 0.12, "lens": 60, "handheld": 0.5},
+    "props": {"Bubur": {}, "Sendok": {}, "HPBagas": {"screen": [["start", 0], ["k1+3", 1], ["k2+3", 2], ["k3+4", 3], ["kirim", 4]]}},
+    "actors": {
+     "Damar": {"base": "DamarMakan"},
+     "Bagas": {"base": "BagasHP",
+      "gaze": [["start-30", "Damar"], ["start+16", "HPBagas"]],
+      "hands": {
+       "l": [["start-30", {"to": "HPBagas:HP.gripL", "sit": "palm", "d": [0, -0.86, -0.50], "up": [-1, 0, 0], "grip": 0.30, "type": ["jempol", "k3+6"], "key": "HP.key"}],
+             ["k3+7", {"to": "HPBagas:HP.gripL", "sit": "palm", "d": [0, -0.86, -0.50], "up": [-1, 0, 0], "grip": 0.30, "type": ["kirim-2", "kirim+3"], "key": "HP.send"}, 2]],
+       "r": [["start-30", {"to": [-0.25, 0.58, 0.742], "sit": "rest", "d": [0.3, -1, 0], "up": [0, 0, 1], "grip": 0.22}]]}}}}
+  ]},
+  "Sh04": {"cuts": [
+   {"at": "start", "stage": "Notaris",
+    "camera": {"preset": "parallax_truck", "pos_start": [-0.95, 1.75, 1.86], "lateral_offset": [0.26, -0.05, -0.04], "target": [0.02, -0.50, 1.22], "lens": 28, "handheld": 0.6},
+    "props": {"MapBiru": {}, "MapMerah": {"path": [["start", [0.22, -0.20, 0.742], [0, 0, -3]], ["draf", [0.22, -0.10, 0.742], [0, 0, -3], 26]]}},
+    "actors": {
+     "Damar": {"base": "DamarNotaris",
+      "gaze": [["start-30", "Notaris"], ["draf-8", "MapMerah"], ["draf+34", "Notaris"]],
+      "lean": [["start", [6, 0, 0]], ["draf", [11, -2, 0], 22]],
+      "hands": {
+       "r": [["start-30", {"to": "MapMerah:MapMerah.touch", "sit": "rest", "d": [-0.1, 1, 0], "up": [0, 0, 1], "grip": 0.12}]],
+       "l": [["start-30", {"to": [-0.30, -0.472, 0.742], "sit": "rest", "d": [0.2, 1, 0], "up": [0, 0, 1], "grip": 0.22}]]}},
+     "Notaris": {"base": "Notaris", "gaze": [["start-30", "Damar"], ["draf+4", "MapMerah"]]}}},
+   {"at": "jebakan-10", "stage": "Notaris",
+    "camera": {"preset": "deadpan_breathing", "pos": [0.0, -0.86, 1.72], "target": [0, 0.04, 0.76], "push_in_m": 0.20, "lens": 31, "handheld": 0.5},
+    "props": {"MapBiru": {}, "MapMerah": {}},
+    "actors": {
+     "Notaris": {"base": "Notaris", "gaze": [["start-30", "MapMerah"]]}}},
+   {"at": "buka", "stage": "Notaris",
+    "camera": {"preset": "deadpan_breathing", "pos": [0.12, -0.66, 1.40], "target": [0.18, -0.03, 0.75], "push_in_m": 0.20, "lens": 34, "handheld": 0.5},
+    "props": {"MapBiru": {}, "Pasal": {}},
+    "actors": {
+     "Notaris": {"base": "Notaris", "gaze": [["start-30", "Pasal"]]}}},
+   {"at": "rumah", "stage": "Notaris",
+    "camera": {"preset": "parallax_truck", "pos_start": [0.10, -0.80, 1.00], "lateral_offset": [0.10, 0.05, 0.02], "target": [0.56, 0.02, 0.80], "lens": 38, "handheld": 0.6},
+    "props": {"MapBiru": {}, "Pasal": {}},
+    "actors": {"Notaris": {"base": "Notaris", "gaze": [["start-30", [0.62, 0.0, 0.78]]]}}}
+  ]},
+  "Sh05": {"cuts": [
+   {"at": "start", "stage": "Notaris",
+    "camera": {"preset": "deadpan_breathing", "pos": [0.52, 0.62, 1.60], "target": [-0.02, -0.80, 1.52], "push_in_m": 0.16, "lens": 32, "handheld": 0.6},
+    "props": {"MapBiru": {"path": [["start", [-0.22, -0.10, 0.742], [0, 0, 183]]]}, "MapMerah": {"path": [["start", [0.22, -0.10, 0.742], [0, 0, 177]]]}},
+    "actors": {"Damar": {"base": "DamarNotaris", "mood": [["start-20", {"lid": 0.70, "down": 0.42}]], "blink": [["start+20"]]}}},
+   {"at": "biru", "stage": "Notaris",
+    "camera": {"preset": "parallax_truck", "pos_start": [-0.30, 0.98, 1.66], "lateral_offset": [0.10, -0.06, -0.02], "target": [-0.04, -0.48, 1.14], "lens": 28, "handheld": 0.6},
+    "props": {"MapBiru": {"path": [["start", [-0.22, -0.10, 0.742], [0, 0, 183]]]}, "MapMerah": {"path": [["start", [0.22, -0.10, 0.742], [0, 0, 177]]]}},
+    "actors": {"Damar": {"base": "DamarNotaris",
+      "lean": [["start", [6, 0, 0]], ["start+2", [11, 0, 4], 10]],
+      "gaze": [["start-30", "MapBiru"], ["start+16", [0.15, 0.90, 1.60]]],
+      "mood": [["start-20", {"lid": 0.72, "down": 0.25, "raise": 0.10}]],
+      "hands": {
+       "l": [["start-30", {"to": [-0.30, -0.472, 0.742], "sit": "rest", "d": [0.1, 1, 0], "up": [0, 0, 1], "grip": 0.22}], ["start-4", {"to": "MapBiru", "local": [0, 0.165, 0.024], "sit": "rest", "d": [0.05, 1, 0], "up": [0, 0, 1], "grip": 0.08}, 11]],
+       "r": [["start-30", {"to": [0.32, -0.472, 0.742], "sit": "rest", "d": [-0.1, 1, 0], "up": [0, 0, 1], "grip": 0.22}]]}}}},
+   {"at": "tapi", "stage": "Notaris",
+    "camera": {"preset": "snap_crash_zoom", "from": "merah+2", "to": "merah+26", "pos_start": [0.34, 1.12, 1.52], "pos_end": [0.18, 0.78, 1.36], "target": [0.05, -0.44, 1.18], "lens_start": 28, "lens_end": 32, "dutch_deg": -2, "impact_frames": [["merah+18", 0.3]]},
+    "props": {"MapBiru": {"path": [["start", [-0.22, -0.10, 0.742], [0, 0, 183]]]},
+     "MapMerah": {"path": [["start", [0.22, -0.10, 0.742], [0, 0, 177]], ["merah+8", [0.13, 0.05, 0.742], [0, 0, 177], 14]]}},
+    "actors": {"Damar": {"base": "DamarNotaris",
+      "lean": [["start", [10, 0, 3]], ["merah+6", [19, 0, -3], 16]],
+      "gaze": [["start-30", [0.15, 0.90, 1.60]], ["merah-10", "MapMerah", {"head": 0.55}], ["merah+12", [0.18, 0.95, 1.50], {"blink": false}]],
+      "mood": [["start-20", {"lid": 0.72, "down": 0.35}], ["merah", {"lid": 0.58, "down": 0.75, "smirk": 0.12}, 14]],
+      "hands": {
+       "l": [["start-30", {"to": "MapBiru", "local": [0, 0.165, 0.024], "sit": "rest", "d": [0.05, 1, 0], "up": [0, 0, 1], "grip": 0.08}], ["merah-16", {"to": [-0.30, -0.472, 0.742], "sit": "rest", "d": [0.1, 1, 0], "up": [0, 0, 1], "grip": 0.22}, 12]],
+       "r": [["start-30", {"to": [0.32, -0.472, 0.742], "sit": "rest", "d": [-0.1, 1, 0], "up": [0, 0, 1], "grip": 0.22}], ["merah-6", {"to": "MapMerah", "local": [0, 0.170, 0.066], "sit": "rest", "d": [-0.05, 1, 0], "up": [0, 0, 1], "grip": 0.10, "off": 0.08, "contact": false}, 7], ["merah+1", {"to": "MapMerah", "local": [0, 0.170, 0.066], "sit": "rest", "d": [-0.05, 1, 0], "up": [0, 0, 1], "grip": 0.10}, 5]]}}}}
+  ]},
+  "Sh06": {"cuts": [
+   {"at": "start", "stage": "Bengkel",
+    "camera": {"preset": "epic_low_angle", "pos_start": [1.72, -0.62, 0.98], "pos_end": [1.50, -0.50, 1.02], "target_start": [-0.22, 0.36, 1.22], "target_end": [-0.22, 0.36, 1.27], "lens": 25, "dutch_deg": -3},
+    "props": {"KunciInggris": {"path": [
+      ["start", [0.12, 0.80, 1.03], {"y": [0.35, 0.45, -0.80]}],
+      [1, [0.15, 0.87, 0.95], {"y": [0.30, 0.40, -0.86]}, 7],
+      [11, [0.12, 0.80, 1.03], {"y": [0.35, 0.45, -0.80]}, 10], [22, [0.15, 0.87, 0.95], {"y": [0.30, 0.40, -0.86]}, 8],
+      [33, [0.12, 0.80, 1.03], {"y": [0.45, 0.45, -0.70]}, 11], [45, [0.15, 0.87, 0.95], {"y": [0.30, 0.40, -0.86]}, 8],
+      [56, [0.12, 0.80, 1.03], {"y": [0.35, 0.45, -0.80]}, 12], [71, [0.15, 0.87, 0.95], {"y": [0.30, 0.40, -0.86]}, 8]]}},
+    "actors": {
+     "Hendra": {"stand": [-0.36, 0.42, 150], "clip": "Idle_A", "phase": 0.0, "period": 1.6,
+      "lean": [["start", [5, 0, 0]], ["pecat-46", [3, 0, 0], 12]],
+      "gaze": [["start-30", "KunciInggris"], ["pecat-46", [1.7, 0.75, 1.6]], ["pecat-22", [1.6, -0.3, 1.5]]],
+      "mood": [["start-20", {"lid": 0.60, "down": 0.45, "frown": 0.40}], ["pecat-48", {"lid": 0.84, "down": 0.55, "frown": 0.15}, 6]],
+      "hands": {
+       "r": [["start-30", {"to": "KunciInggris:Spanner.grip", "sit": "grip", "axis": [0, 1, 0], "d": [0.5, 0.85, 0.2], "grip": 1.0}]],
+       "l": [["start-30", {"to": [-0.33, 0.86, 0.82], "sit": "rest", "d": [0.3, 1, 0], "up": [0, 0, 1], "grip": 0.25}]]}},
+     "Damar": {"base": "DamarBerdiri", "stand": [-1.02, -0.62, 140]}}},
+   {"at": "pecat", "stage": "Bengkel",
+    "camera": {"preset": "ots_reverse", "pos": [1.50, -0.60, 1.66], "target": [-0.42, 0.20, 1.42], "lens": 28},
+    "props": {"KunciInggris": {"path": [["start", [-0.50, -0.04, 1.00], {"y": [-0.25, -0.30, 0.92]}], ["L10.start+14", [-0.46, -0.10, 1.10], {"y": [0.10, -0.45, 0.88]}, 9], ["L10.start+34", [-0.50, -0.04, 1.00], {"y": [-0.25, -0.30, 0.92]}, 12]]}},
+    "actors": {
+     "Hendra": {"base": "HendraBicara",
+      "lean": [["start", [6, 0, 0]], ["L10.start+12", [10, 2, -3], 10], ["L10.start+36", [6, 0, 0], 12]],
+      "mood": [["start-20", {"lid": 0.80, "down": 0.75, "frown": 0.40}]]},
+     "Damar": {"base": "DamarBerdiri", "stand": [0.20, -1.00, 172]}}},
+   {"at": "padahal", "stage": "Bengkel",
+    "camera": {"preset": "deadpan_breathing", "pos": [1.28, -0.44, 1.58], "target": [-0.40, 0.26, 1.50], "push_in_m": 0.24, "lens": 31, "handheld": 0.7},
+    "props": {"KunciInggris": {"path": [["start", [-0.50, -0.04, 1.00], {"y": [-0.25, -0.30, 0.92]}], ["L10.end-32", [-0.44, -0.10, 1.12], {"y": [-0.05, -0.30, 0.95]}, 12]]}},
+    "actors": {
+     "Hendra": {"base": "HendraBicara",
+      "lean": [["start", [6, 0, 0]], ["vak1-6", [11, 0, 0], 12]],
+      "gaze": [["start-30", "Damar"], ["padahal+22", [0.5, -1.1, 1.05]], ["padahal+52", "Damar"], ["vak1-5", [0.1, -1.2, 1.0]]],
+      "mood": [["start-20", {"lid": 0.66, "down": 0.35, "raise": 0.15, "frown": 0.45}], ["vak1-6", {"lid": 0.42, "raise": 0.45, "frown": 0.70}, 9]]},
+     "Damar": {"base": "DamarBerdiri", "stand": [0.20, -1.00, 172]}}}
+  ]},
+  "Sh07": {"cuts": [
+   {"at": "start", "stage": "Bengkel",
+    "camera": {"preset": "snap_crash_zoom", "from": "zum", "to": "zum+20", "pos_start": [1.40, -0.55, 1.62], "pos_end": [1.02, -0.32, 1.58], "target": [-0.42, 0.24, 1.50], "lens_start": 28, "lens_end": 35, "dutch_deg": -3.5, "impact_frames": [["zum+4", 0.35]]},
+    "props": {"KunciInggris": {"path": [["start", [-0.52, 0.00, 0.94], {"y": [-0.25, -0.30, 0.92]}]]}},
+    "actors": {
+     "Hendra": {"base": "HendraBicara",
+      "lean": [["start", [9, 0, 0]], ["zum-6", [14, 2, 4], 12]],
+      "gaze": [["start-30", "Damar"], ["start+3", [1.9, 0.6, 1.5], {"head": 0.30}], ["start+17", [0.2, -2.2, 1.5], {"head": 0.45}], ["zum-9", "Damar"]],
+      "mood": [["start-20", {"lid": 0.90, "raise": 0.30, "down": 0.20}], ["zum-4", {"lid": 0.98, "raise": 0.55, "down": 0.30}, 6]],
+      "hands": {
+       "r": [["start-30", {"to": "KunciInggris:Spanner.grip", "sit": "grip", "axis": [0, -1, 0], "d": [0.64, -0.77, 0.1], "grip": 1.0}]],
+       "l": [["start-30", {"to": "Hendra", "hang": [0.36, -0.20, 0.72]}], ["zum-10", {"to": "Hendra", "hang": [0.20, -0.52, 1.06], "d": [-0.35, -0.5, 0.8], "up": [0.75, -0.5, 0.2], "grip": 0.18}, 12]]}},
+     "Damar": {"base": "DamarBerdiri", "stand": [0.20, -1.00, 172], "mood": [["start-20", {"lid": 0.80, "down": 0.30}], ["zum+14", {"lid": 0.90, "raise": 0.35}, 6]]}}},
+   {"at": "saksi", "stage": "Bengkel",
+    "camera": {"preset": "parallax_truck", "pos_start": [-1.55, -1.70, 1.56], "lateral_offset": [0.22, 0.06, 0.02], "target": [0.02, -0.10, 1.50], "lens": 27, "handheld": 0.7},
+    "props": {"KunciInggris": {"path": [["start", [-0.44, -0.04, 0.94], {"y": [-0.25, -0.30, 0.92]}]]}},
+    "lights": {"SorotMobil": {"energy": [["sorot-14", 0], ["sorot-13", 1500, 12], ["sorot+8", 0, 12]], "aim": [["sorot-14", [1.4, 0.35, 1.55]], ["sorot-13", [-2.0, 0.35, 1.55], 33]]}},
+    "actors": {
+     "Hendra": {"base": "HendraBicara", "stand": [-0.34, 0.35, 24],
+      "lean": [["start", [9, 0, 0]], ["sorot-2", [6, 0, 5], 8]],
+      "gaze": [["start-30", "Damar"], ["saksi+20", [1.6, -2.4, 1.5], {"head": 0.55}], ["saksi+36", "Damar"], ["sorot-3", [1.5, -2.3, 1.6], {"head": 0.75}]],
+      "mood": [["start-20", {"lid": 0.92, "raise": 0.35, "down": 0.30}], ["sorot-1", {"lid": 0.52, "down": 0.70}, 5]],
+      "hands": {
+       "r": [["start-30", {"to": "KunciInggris:Spanner.grip", "sit": "grip", "axis": [0, -1, 0], "d": [0.41, -0.91, 0.1], "grip": 1.0}]],
+       "l": [["start-30", {"to": "Hendra", "hang": [0.36, -0.20, 0.72]}], ["saksi+18", {"to": "Hendra", "hang": [0.48, -0.42, 1.05], "d": [0.7, -0.6, 0.25], "up": [0.2, 0.2, 0.95], "grip": 0.35}, 12], ["sorot+10", {"to": "Hendra", "hang": [0.36, -0.20, 0.72]}, 14]]}},
+     "Damar": {"base": "DamarBerdiri", "stand": [0.34, -0.85, 172],
+      "gaze": [["start-30", "Hendra"], ["sorot+4", [1.7, -2.3, 1.6], {"head": 0.65}]],
+      "mood": [["start-20", {"lid": 0.84, "down": 0.25}], ["sorot+4", {"lid": 0.62, "down": 0.50}, 6]]}}}
+  ]},
+  "Sh08": {"cuts": [
+   {"at": "start", "stage": "Bengkel",
+    "camera": {"preset": "deadpan_breathing", "pos": [0.50, 0.74, 1.60], "target": [0.32, -0.80, 1.50], "push_in_m": 0.16, "lens": 33, "handheld": 0.6},
+    "actors": {
+     "Damar": {"base": "DamarBerdiri", "stand": [0.32, -0.80, 170],
+      "blink": [["start+6"]],
+      "gaze": [["start-30", "Hendra"], ["start+12", [1.5, 0.2, 1.62], {"head": 0.18}], ["start+27", "Hendra", {"head": 0.9}]],
+      "mood": [["start-20", {"lid": 0.82, "raise": 0.25}], ["start+13", {"lid": 0.56, "down": 0.80}, 16]]},
+     "Hendra": {"stand": [-0.36, 0.40, 25], "clip": "Idle_A", "phase": 0.3, "period": 1.7, "lean": [["start", [4, 0, 0]]], "gaze": [["start-30", "Damar"]], "mood": [["start-20", {"lid": 0.78, "down": 0.3}]],
+      "hands": {"l": [["start-30", {"to": "Hendra", "hang": [0.40, -0.06, 0.60]}]], "r": [["start-30", {"to": "Hendra", "hang": [-0.40, -0.06, 0.60]}]]}}}},
+   {"at": "pos", "stage": "PosKopi", "extras": {"CHAR_Saksi": "Master_Saksi.blend"},
+    "camera": {"preset": "parallax_truck", "pos_start": [-1.02, -3.30, 1.42], "lateral_offset": [0.26, 0.35, -0.10], "target": [-0.58, 0.10, 1.0], "lens": 30, "handheld": 0.6},
+    "actors": {
+     "Damar": {"base": "DamarBerdiri", "stand": [-1.55, -1.95, 150], "walk": {"start": [-2.05, -2.55], "from": "start", "to": "start+44", "steps": 4},
+      "gaze": [["start-30", [0.1, 0.0, 0.9]], ["orang+4", [-0.55, 0.0, 0.62]]],
+      "mood": [["start-20", {"lid": 0.76, "down": 0.25}], ["orang+6", {"lid": 0.95, "raise": 0.75}, 8]],
+      "lean": [["start", [3, 0, 0]], ["orang", [11, 0, 0], 16]]}}}
+  ]}
+ }
+}

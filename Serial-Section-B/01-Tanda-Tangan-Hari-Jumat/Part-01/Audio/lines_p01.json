@@ -1,0 +1,162 @@
+[
+ {
+  "id": "L01",
+  "shot": "Sh01",
+  "speaker": "narator",
+  "instruct": "Suara narator pria tenang, dingin, misterius, tempo rapat tanpa terburu-buru",
+  "tts_text": "Belum genap empat puluh hari ayahnya dimakamkan, Damar menyerahkan seluruh garasi ekspedisi keluarganya ke pamannya sendiri.",
+  "sub_id": "Belum genap [40 hari] ayahnya dimakamkan, / Damar menyerahkan garasi keluarganya.",
+  "sub_en": "Less than forty days after his father's burial, Damar handed over the family fleet.",
+  "pause_after_sec": 0.25
+ },
+ {
+  "id": "L02",
+  "shot": "Sh02",
+  "speaker": "narator",
+  "instruct": "Suara narator pria berat dan tajam, menekan kata terakhir dengan tenang",
+  "tts_text": "Pamannya mengira dia menang gratis. Padahal begitu tanda tangan itu kering, justru rumah pribadi pamannya yang ikut terjerat utang satu koma empat miliar.",
+  "sub_id": "Pamannya mengira dia [menang gratis]. Padahal begitu kering, / [rumah pamannya] ikut terjerat utang [Rp 1,4 miliar].",
+  "sub_en": "His uncle thought he won for free. Once dry, a 1.4-billion debt locked onto his uncle's own home.",
+  "pause_after_sec": 0.35
+ },
+ {
+  "id": "L03",
+  "shot": "Sh02",
+  "speaker": "narator",
+  "instruct": "Suara narator pria tenang mengajak mundur waktu",
+  "tts_text": "Tapi kita mundur dulu, ke Rabu malam saat semuanya terbongkar.",
+  "sub_id": "Tapi kita [mundur dulu], / ke Rabu malam saat semuanya terbongkar.",
+  "sub_en": "But let's rewind to Wednesday night, when it all came out.",
+  "pause_after_sec": 0.3
+ },
+ {
+  "id": "L04",
+  "shot": "Sh03",
+  "speaker": "narator",
+  "instruct": "Suara narator pria serius, ritme investigasi pelan namun padat",
+  "tts_text": "Malam itu garasi harusnya sudah kosong. Damar lembur sendirian merapikan arsip pajak mendiang ayahnya.",
+  "sub_id": "Malam itu garasi harusnya kosong. / Damar lembur merapikan [arsip pajak] ayahnya.",
+  "sub_en": "The garage should have been empty. Damar stayed late sorting his late father's tax files.",
+  "pause_after_sec": 0.2
+ },
+ {
+  "id": "L05",
+  "shot": "Sh03",
+  "speaker": "narator",
+  "instruct": "Suara narator pria fokus, menyorot petunjuk penting",
+  "tts_text": "Buku kas hitam di laci ayahnya memang hilang sejak malam ayahnya wafat. Tapi si pencuri lupa satu hal. Faktur pajak tercatat di server online.",
+  "sub_id": "[Buku kas hitam] ayahnya memang hilang. / Tapi faktur pajak tercatat di [server online].",
+  "sub_en": "His father's black ledger was gone. But tax invoices live on the online server.",
+  "pause_after_sec": 0.25
+ },
+ {
+  "id": "L06",
+  "shot": "Sh04",
+  "speaker": "narator",
+  "instruct": "Suara narator pria tegang terukur, sedikit berbisik di akhir",
+  "tts_text": "Pinjaman solar satu koma empat miliar atas nama garasi itu dicairkan ke rekening penampung. Dan rekening itu ternyata terdaftar atas nama Om Aris sendiri.",
+  "sub_id": "Kredit solar [Rp 1,4 miliar] garasi itu dicairkan / ke rekening penampung milik [Om Aris] sendiri.",
+  "sub_en": "The garage's 1.4-billion fuel credit was funneled into a shell account registered to Uncle Aris himself.",
+  "pause_after_sec": 0.3
+ },
+ {
+  "id": "L07",
+  "shot": "Sh04",
+  "speaker": "narator",
+  "instruct": "Suara narator pria rendah menahan napas",
+  "tts_text": "Tepat saat itu, pintu kantor depan terbuka. Damar langsung mematikan lampu ruang arsip.",
+  "sub_id": "Pintu kantor depan [terbuka]. / Damar mematikan lampu ruang arsip.",
+  "sub_en": "Just then, the front office door opened. Damar killed his desk lamp.",
+  "pause_after_sec": 0.25
+ },
+ {
+  "id": "L08",
+  "shot": "Sh05",
+  "speaker": "aris",
+  "instruct": "Suara pria paruh baya santai, licik, meremehkan sambil terkekeh pelan",
+  "tts_text": "Tenang saja. Damar itu cuma tukang ketik pajak. Mana ngerti dia urusan akta pengalihan.",
+  "sub_id": "\"Tenang saja. Damar itu cuma [tukang ketik]. / Mana ngerti dia urusan akta.\"",
+  "sub_en": "\"Relax. Damar is just a tax clerk. What does he know about transfer deeds?\"",
+  "pause_after_sec": 0.2
+ },
+ {
+  "id": "L09",
+  "shot": "Sh05",
+  "speaker": "aris",
+  "instruct": "Suara pria paruh baya dingin dan menekan",
+  "tts_text": "Besok pagi kita gertak pakai surat sita rumah ibunya. Jumat malam pasti langsung tanda tangan.",
+  "sub_id": "\"Besok kita gertak pakai [rumah ibunya]. / Jumat malam pasti tanda tangan.\"",
+  "sub_en": "\"Tomorrow we threaten his mother's house. By Friday night, he'll sign.\"",
+  "pause_after_sec": 0.35
+ },
+ {
+  "id": "L10",
+  "shot": "Sh06",
+  "speaker": "narator",
+  "instruct": "Suara narator pria menghantam pelan, penuh empati dingin",
+  "tts_text": "Laki-laki kedua itu melangkah ke bawah lampu. Damar kenal betul wajahnya.",
+  "sub_id": "Laki-laki kedua itu melangkah ke lampu. / Damar [kenal betul] wajahnya.",
+  "sub_en": "The second man stepped under the light. Damar knew his face well.",
+  "pause_after_sec": 0.25
+ },
+ {
+  "id": "L11",
+  "shot": "Sh06",
+  "speaker": "narator",
+  "instruct": "Suara narator pria getir namun terkendali",
+  "tts_text": "Itu Bagas, sepupu yang paling keras menangis sambil memeluk bahu Damar di pemakaman ayahnya.",
+  "sub_id": "Itu [Bagas]. Sepupu yang memeluk bahunya / paling erat di [pemakaman ayahnya].",
+  "sub_en": "It was Bagas—the cousin who hugged him hardest at his father's funeral.",
+  "pause_after_sec": 0.25
+ },
+ {
+  "id": "L12",
+  "shot": "Sh06",
+  "speaker": "bagas",
+  "instruct": "Suara pria muda akrab namun licin dan pelan",
+  "tts_text": "Si si tivi depan sudah beres sejak bulan lalu, Yah. Besok pagi biar Bagas yang bujuk Damar pelan-pelan.",
+  "sub_id": "\"[CCTV depan] sudah beres sejak bulan lalu, Yah. / Besok biar Bagas yang bujuk Damar.\"",
+  "sub_en": "\"The front CCTV's been wiped since last month, Dad. I'll soften Damar up tomorrow.\"",
+  "pause_after_sec": 0.35
+ },
+ {
+  "id": "L13",
+  "shot": "Sh07",
+  "speaker": "narator",
+  "instruct": "Suara narator pria tegang menahan ledakan",
+  "tts_text": "Tangan Damar sudah di gagang pintu. Satu dorongan saja, sandiwara mereka selesai malam itu.",
+  "sub_id": "Tangannya sudah di [gagang pintu]. / Satu dorongan, sandiwara mereka selesai.",
+  "sub_en": "His hand was on the handle. One push, and their act would end right there.",
+  "pause_after_sec": 0.35
+ },
+ {
+  "id": "L14",
+  "shot": "Sh07",
+  "speaker": "narator",
+  "instruct": "Suara narator pria dingin, tajam, penuh wibawa",
+  "tts_text": "Tapi Damar mengurus pajak dan akta badan usaha sejak kuliah. Dan sejak dulu, dia cuma pegang satu prinsip.",
+  "sub_id": "Tapi Damar mengurus [pajak dan akta] sejak kuliah. / Sejak dulu dia cuma pegang [satu prinsip].",
+  "sub_en": "But Damar had handled tax and corporate deeds since college. He lived by one principle.",
+  "pause_after_sec": 0.25
+ },
+ {
+  "id": "L15",
+  "shot": "Sh08",
+  "speaker": "damar",
+  "instruct": "Suara pria muda sangat tenang, rendah, dingin, penuh kepastian",
+  "tts_text": "Jangan pernah menghentikan orang serakah yang sedang buru-buru tanda tangan.",
+  "sub_id": "\"Jangan pernah menghentikan [orang serakah] / yang sedang buru-buru [tanda tangan].\"",
+  "sub_en": "\"Never interrupt a greedy man who is in a hurry to sign.\"",
+  "pause_after_sec": 0.4
+ },
+ {
+  "id": "L16",
+  "shot": "Sh08",
+  "speaker": "narator",
+  "instruct": "Suara narator pria menggantung penuh teka-teki",
+  "tts_text": "Besok pagi Bagas datang membawa sarapan. Dan Damar sudah menyiapkan umpan pertamanya.",
+  "sub_id": "BERSAMBUNG — Besok pagi Bagas datang. / Apa [umpan pertama] yang disiapkan Damar?",
+  "sub_en": "TO BE CONTINUED — Tomorrow Bagas arrives. What bait did Damar set?",
+  "pause_after_sec": 0.5
+ }
+]

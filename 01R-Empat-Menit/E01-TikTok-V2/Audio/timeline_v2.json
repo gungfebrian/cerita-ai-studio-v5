@@ -1,0 +1,336 @@
+{
+  "fps": 30,
+  "total_frames": 1272,
+  "duration_s": 42.4,
+  "markers": {
+    "hook_start": 0.0,
+    "hook_twist": 3.892,
+    "tease_start": 6.889,
+    "tease_bima": 10.466,
+    "stakes_start": 12.136,
+    "banter_start": 15.187,
+    "banter_bima": 17.348,
+    "wipe_start": 18.797,
+    "click1": 19.317,
+    "click2": 19.497,
+    "water_start": 19.647,
+    "wipe_end": 21.147,
+    "montage_start": 21.147,
+    "montage_end": 25.451,
+    "twist_slam": 25.571,
+    "mbak_start": 26.201,
+    "hope_start": 29.223,
+    "cold_phone_start": 31.396,
+    "memo_start": 33.561,
+    "breakup_start": 35.481,
+    "breakup_end": 36.904,
+    "punchline_start": 37.573,
+    "punchline_end": 39.262,
+    "pen_drop": 39.442,
+    "outro_start": 40.412
+  },
+  "lines": [
+    {
+      "id": "L01",
+      "beat": "hook_rule",
+      "speaker": "sari",
+      "mode": "live",
+      "start": 0.08,
+      "end": 3.762,
+      "text": "Bayangin! Di pulau ini, beli air tuh bayarnya pake ingatan."
+    },
+    {
+      "id": "L02",
+      "beat": "hook_twist",
+      "speaker": "sari",
+      "mode": "live",
+      "start": 3.892,
+      "end": 6.669,
+      "text": "Jadi tiap minggu, pacarku rela ngelupain aku!"
+    },
+    {
+      "id": "L03",
+      "beat": "tease_sari",
+      "speaker": "sari",
+      "mode": "live",
+      "start": 6.889,
+      "end": 10.366,
+      "text": "Ayo tebak, habis lupa, berapa lama kamu naksir aku lagi?"
+    },
+    {
+      "id": "L04",
+      "beat": "tease_bima",
+      "speaker": "bima",
+      "mode": "live",
+      "start": 10.466,
+      "end": 11.816,
+      "text": "Empat menit lah! Rekor tuh!"
+    },
+    {
+      "id": "L05",
+      "beat": "stakes_bus",
+      "speaker": "bima",
+      "mode": "live",
+      "start": 12.136,
+      "end": 15.027,
+      "text": "Tapi Ri, kalau hari ini aku nggak nyamperin, naik bus duluan ya."
+    },
+    {
+      "id": "L06",
+      "beat": "banter_sari",
+      "speaker": "sari",
+      "mode": "live",
+      "start": 15.187,
+      "end": 17.209,
+      "text": "Lah, terus kamu makan sama siapa?"
+    },
+    {
+      "id": "L07",
+      "beat": "banter_bima",
+      "speaker": "bima",
+      "mode": "live",
+      "start": 17.348,
+      "end": 18.637,
+      "text": "Biasanya juga sama kamu."
+    },
+    {
+      "id": "L08",
+      "beat": "montage_vo",
+      "speaker": "sari",
+      "mode": "vo",
+      "start": 21.147,
+      "end": 25.451,
+      "text": "Tiap minggu aku hitung. Belum empat menit, dia udah sok-sokan minjem pulpen!"
+    },
+    {
+      "id": "L09",
+      "beat": "twist_mbak",
+      "speaker": "bima",
+      "mode": "live",
+      "start": 26.201,
+      "end": 29.063,
+      "text": "Permisi... Mbak Sari, ya?"
+    },
+    {
+      "id": "L10",
+      "beat": "hope_pen",
+      "speaker": "sari",
+      "mode": "live",
+      "start": 29.223,
+      "end": 31.176,
+      "text": "Pulpen? Nih, udah kusiapin!"
+    },
+    {
+      "id": "L11",
+      "beat": "cold_phone",
+      "speaker": "bima",
+      "mode": "live",
+      "start": 31.396,
+      "end": 33.181,
+      "text": "Maaf Mbak, saya disuruh muterin ini."
+    },
+    {
+      "id": "L12",
+      "beat": "memo_1",
+      "speaker": "bima",
+      "mode": "phone",
+      "start": 33.561,
+      "end": 35.201,
+      "text": "Ri, ini aku yang tadi pagi."
+    },
+    {
+      "id": "L13",
+      "beat": "memo_breakup",
+      "speaker": "bima",
+      "mode": "phone",
+      "start": 35.481,
+      "end": 36.904,
+      "text": "Kita putus, ya."
+    },
+    {
+      "id": "L14",
+      "beat": "punchline_bima",
+      "speaker": "bima",
+      "mode": "live",
+      "start": 37.573,
+      "end": 39.262,
+      "text": "Maaf... emang kita pacaran?"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.08,
+      "end": 1.243,
+      "text": "Bayangin! Di pulau",
+      "highlight": "BAYANGIN"
+    },
+    {
+      "start": 1.243,
+      "end": 2.341,
+      "text": "ini, beli air tuh",
+      "highlight": "AIR"
+    },
+    {
+      "start": 2.341,
+      "end": 3.762,
+      "text": "bayarnya pake ingatan.",
+      "highlight": "INGATAN"
+    },
+    {
+      "start": 3.892,
+      "end": 4.965,
+      "text": "Jadi tiap minggu,",
+      "highlight": ""
+    },
+    {
+      "start": 4.965,
+      "end": 6.669,
+      "text": "pacarku rela ngelupain aku!",
+      "highlight": "PACARKU"
+    },
+    {
+      "start": 6.889,
+      "end": 7.92,
+      "text": "Ayo tebak, habis",
+      "highlight": "TEBAK"
+    },
+    {
+      "start": 7.92,
+      "end": 9.014,
+      "text": "lupa, berapa lama",
+      "highlight": ""
+    },
+    {
+      "start": 9.014,
+      "end": 10.366,
+      "text": "kamu naksir aku lagi?",
+      "highlight": "NAKSIR"
+    },
+    {
+      "start": 10.466,
+      "end": 11.297,
+      "text": "Empat menit lah!",
+      "highlight": "EMPAT"
+    },
+    {
+      "start": 11.297,
+      "end": 11.816,
+      "text": "Rekor tuh!",
+      "highlight": "REKOR"
+    },
+    {
+      "start": 12.136,
+      "end": 13.036,
+      "text": "Tapi Ri, kalau hari",
+      "highlight": ""
+    },
+    {
+      "start": 13.036,
+      "end": 13.653,
+      "text": "ini aku nggak",
+      "highlight": ""
+    },
+    {
+      "start": 13.653,
+      "end": 14.553,
+      "text": "nyamperin, naik bus",
+      "highlight": "BUS"
+    },
+    {
+      "start": 14.553,
+      "end": 15.027,
+      "text": "duluan ya.",
+      "highlight": "DULUAN"
+    },
+    {
+      "start": 15.187,
+      "end": 16.514,
+      "text": "Lah, terus kamu makan",
+      "highlight": "MAKAN"
+    },
+    {
+      "start": 16.514,
+      "end": 17.209,
+      "text": "sama siapa?",
+      "highlight": "SIAPA"
+    },
+    {
+      "start": 17.348,
+      "end": 18.637,
+      "text": "Biasanya juga sama kamu.",
+      "highlight": "SAMA"
+    },
+    {
+      "start": 21.147,
+      "end": 22.031,
+      "text": "Tiap minggu aku",
+      "highlight": ""
+    },
+    {
+      "start": 22.031,
+      "end": 23.152,
+      "text": "hitung. Belum empat",
+      "highlight": "EMPAT"
+    },
+    {
+      "start": 23.152,
+      "end": 24.036,
+      "text": "menit, dia udah",
+      "highlight": "MENIT"
+    },
+    {
+      "start": 24.036,
+      "end": 25.451,
+      "text": "sok-sokan minjem pulpen!",
+      "highlight": "PULPEN"
+    },
+    {
+      "start": 26.201,
+      "end": 29.063,
+      "text": "Permisi... Mbak Sari, ya?",
+      "highlight": "MBAK"
+    },
+    {
+      "start": 29.223,
+      "end": 31.176,
+      "text": "Pulpen? Nih, udah kusiapin!",
+      "highlight": "PULPEN"
+    },
+    {
+      "start": 31.396,
+      "end": 32.161,
+      "text": "Maaf Mbak, saya",
+      "highlight": ""
+    },
+    {
+      "start": 32.161,
+      "end": 33.181,
+      "text": "disuruh muterin ini.",
+      "highlight": "MUTERIN"
+    },
+    {
+      "start": 33.561,
+      "end": 34.57,
+      "text": "Ri, ini aku yang",
+      "highlight": "RI"
+    },
+    {
+      "start": 34.57,
+      "end": 35.201,
+      "text": "tadi pagi.",
+      "highlight": "PAGI"
+    },
+    {
+      "start": 35.481,
+      "end": 36.904,
+      "text": "Kita putus, ya.",
+      "highlight": "PUTUS"
+    },
+    {
+      "start": 37.573,
+      "end": 39.262,
+      "text": "Maaf... emang kita pacaran?",
+      "highlight": "PACARAN"
+    }
+  ]
+}

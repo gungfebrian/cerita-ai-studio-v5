@@ -1,4 +1,4 @@
-# Paket Uji Pasar 4 Film Berbeda (5 Video Siap Kirim ke `[REDACTED-PHONE]`)
+# Paket Uji Pasar 4 Film Berbeda (5 Video Siap Kirim ke `082147067136`)
 
 Semua 5 file MP4 (`9:16 · 720×1280 · 30 fps · h264_videotoolbox · AAC 48 kHz · -15.0 LUFS · bebas metadata`) sudah dikumpulkan rapi di **1 folder siap drag-and-drop**:
 - **Folder Paket:** [Kirim-Ke-HP-Uji-Pasar](file:///Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Kirim-Ke-HP-Uji-Pasar)

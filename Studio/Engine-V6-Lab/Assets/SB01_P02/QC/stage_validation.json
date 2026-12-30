@@ -1,0 +1,95 @@
+{
+  "RuangMakan": {
+    "world": "World_RuangMakan",
+    "hdri": "kloppenheim_06_puresky_2k.hdr",
+    "objects": 150,
+    "lamps": [
+      "MatahariPagi",
+      "LangitJendela",
+      "PantulC1",
+      "PantulC1b"
+    ],
+    "rain": [],
+    "images": [
+      "foto.png"
+    ]
+  },
+  "Bengkel": {
+    "world": "World_Bengkel",
+    "hdri": "rogland_moonlit_night_2k.hdr",
+    "objects": 304,
+    "lamps": [
+      "Neon",
+      "JalanOranye",
+      "IsiD",
+      "SorotMobil",
+      "JalanD"
+    ],
+    "rain": [
+      "Gerimis"
+    ],
+    "images": [
+      "bengkel.png"
+    ]
+  },
+  "Makam": {
+    "world": "World_Makam",
+    "hdri": "kloppenheim_06_puresky_2k.hdr",
+    "objects": 215,
+    "lamps": [
+      "MendungAtas",
+      "MendungDepan"
+    ],
+    "rain": [
+      "Gerimis",
+      "Gerimis.001"
+    ],
+    "images": [
+      "nisan.png"
+    ]
+  },
+  "Notaris": {
+    "world": "World_Notaris",
+    "hdri": "canary_wharf_2k.hdr",
+    "objects": 624,
+    "lamps": [
+      "CahayaBankir",
+      "JendelaSiang",
+      "IsiC2",
+      "RimC2"
+    ],
+    "rain": [],
+    "images": []
+  },
+  "PosKopi": {
+    "world": "World_PosKopi",
+    "hdri": "kiara_1_dawn_2k.hdr",
+    "objects": 228,
+    "lamps": [
+      "CahayaLentera",
+      "IsiLentera",
+      "LangitSubuh",
+      "RimSubuh",
+      "CahayaBlk"
+    ],
+    "rain": [],
+    "images": [
+      "pos.png",
+      "rekaman.png",
+      "tambal.png"
+    ]
+  },
+  "Saksi": {
+    "facial_meshes": 0,
+    "objects": [
+      "Sleeper_ArmLeft",
+      "Sleeper_ArmRight",
+      "Sleeper_Body",
+      "Sleeper_LegLeft",
+      "Sleeper_LegRight",
+      "ROOT_Saksi",
+      "SarungTidur",
+      "LipatSarung"
+    ]
+  }
+}

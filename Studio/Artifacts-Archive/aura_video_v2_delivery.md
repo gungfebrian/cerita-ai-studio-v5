@@ -2,7 +2,7 @@
 
 ![Final Subtitled 12-Panel QC Sheet — Asep: Jam Tidur Suci V2](/Users/gung/.gemini/antigravity/brain/44324ede-ab0e-4b18-8a14-ec50abb4e5d5/final_mp4_subtitled_12up.png)
 
-## 1. Tautan Google Drive (`[REDACTED-EMAIL]`)
+## 1. Tautan Google Drive (`gunkfebrian@gmail.com`)
 
 **Folder Studio:** [`Cerita-AI-Video-Studio / Aura-Video-Asep`](https://drive.google.com/drive/folders/1-fOiKepmcCjiCRI7cEGnTWtkZuvwZE44)
 

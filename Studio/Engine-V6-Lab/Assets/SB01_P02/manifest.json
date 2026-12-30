@@ -1,0 +1,863 @@
+{
+  "id": "SB01_P02",
+  "state": "tested_in_isolation",
+  "blender": "5.3.1",
+  "unit": "m",
+  "forward": "-Y",
+  "up": "+Z",
+  "fps": 24,
+  "actors": {
+    "Damar": {
+      "file": "Library/Master_Damar.blend",
+      "sha256": "4632a3d8a868dd7ab856a3983df175031cddf07d5977447e8a74f026bd90d578",
+      "collection": "CHAR_Damar",
+      "armature": "RIG_Damar",
+      "root": "ROOT_Damar",
+      "sleeve": "long",
+      "sockets": [
+        "grip_socket.l",
+        "grip_socket.r",
+        "tap_socket.l",
+        "tap_socket.r",
+        "thumb_socket.l",
+        "thumb_socket.r",
+        "pat_socket.l",
+        "pat_socket.r"
+      ],
+      "verified": [
+        "link_override",
+        "blink",
+        "brow",
+        "wide_narrow_closed",
+        "wrist",
+        "grip",
+        "append",
+        "fcurve_keys_1_4_8_12"
+      ],
+      "wardrobe": "standard"
+    },
+    "Bagas": {
+      "file": "Library/Master_Bagas.blend",
+      "sha256": "6b89247bb42055e7593d41396baab97af4b021ae90b36beb10b1934dc1b000a1",
+      "collection": "CHAR_Bagas",
+      "armature": "RIG_Bagas",
+      "root": "ROOT_Bagas",
+      "sleeve": "short",
+      "sockets": [
+        "grip_socket.l",
+        "grip_socket.r",
+        "tap_socket.l",
+        "tap_socket.r",
+        "thumb_socket.l",
+        "thumb_socket.r",
+        "pat_socket.l",
+        "pat_socket.r"
+      ],
+      "verified": [
+        "link_override",
+        "blink",
+        "brow",
+        "wide_narrow_closed",
+        "wrist",
+        "grip",
+        "append",
+        "fcurve_keys_1_4_8_12"
+      ],
+      "wardrobe": "standard"
+    },
+    "Hendra": {
+      "file": "Library/Master_Hendra.blend",
+      "sha256": "e98757b5138941d22629e46c86b996a6e05c005bcce8c4d1716aa66972d87954",
+      "collection": "CHAR_Hendra",
+      "armature": "RIG_Hendra",
+      "root": "ROOT_Hendra",
+      "sleeve": "long",
+      "sockets": [
+        "grip_socket.l",
+        "grip_socket.r",
+        "tap_socket.l",
+        "tap_socket.r",
+        "thumb_socket.l",
+        "thumb_socket.r",
+        "pat_socket.l",
+        "pat_socket.r"
+      ],
+      "verified": [
+        "link_override",
+        "blink",
+        "brow",
+        "wide_narrow_closed",
+        "wrist",
+        "grip",
+        "append",
+        "fcurve_keys_1_4_8_12"
+      ],
+      "wardrobe": "standard"
+    },
+    "Notaris": {
+      "file": "Library/Master_Notaris.blend",
+      "sha256": "5a49cfca495821f1c9302b9d149183e4944df0c7f2d9904c755d793d8513f01a",
+      "collection": "CHAR_Notaris",
+      "armature": "RIG_Notaris",
+      "root": "ROOT_Notaris",
+      "sleeve": "long",
+      "sockets": [
+        "grip_socket.l",
+        "grip_socket.r",
+        "tap_socket.l",
+        "tap_socket.r",
+        "thumb_socket.l",
+        "thumb_socket.r",
+        "pat_socket.l",
+        "pat_socket.r"
+      ],
+      "verified": [
+        "link_override",
+        "blink",
+        "brow",
+        "wide_narrow_closed",
+        "wrist",
+        "grip",
+        "append",
+        "fcurve_keys_1_4_8_12"
+      ],
+      "wardrobe": "standard"
+    },
+    "DamarH": {
+      "file": "Library/Master_DamarH.blend",
+      "sha256": "c1e6ecf18372e2a3ae8e8e2ab724d06363bd519a9b36ddffd8d54aa26ea96283",
+      "collection": "CHAR_DamarH",
+      "armature": "RIG_DamarH",
+      "root": "ROOT_DamarH",
+      "sleeve": "long",
+      "sockets": [
+        "grip_socket.l",
+        "grip_socket.r",
+        "tap_socket.l",
+        "tap_socket.r",
+        "thumb_socket.l",
+        "thumb_socket.r",
+        "pat_socket.l",
+        "pat_socket.r"
+      ],
+      "verified": [
+        "link_override",
+        "blink",
+        "brow",
+        "wide_narrow_closed",
+        "wrist",
+        "grip",
+        "append",
+        "fcurve_keys_1_4_8_12"
+      ],
+      "wardrobe": "standard"
+    },
+    "BagasH": {
+      "file": "Library/Master_BagasH.blend",
+      "sha256": "608b0e4a388a2d72a8677718548de7bccce7325ea9d197c5f394952d0285e848",
+      "collection": "CHAR_BagasH",
+      "armature": "RIG_BagasH",
+      "root": "ROOT_BagasH",
+      "sleeve": "short",
+      "sockets": [
+        "grip_socket.l",
+        "grip_socket.r",
+        "tap_socket.l",
+        "tap_socket.r",
+        "thumb_socket.l",
+        "thumb_socket.r",
+        "pat_socket.l",
+        "pat_socket.r"
+      ],
+      "verified": [
+        "link_override",
+        "blink",
+        "brow",
+        "wide_narrow_closed",
+        "wrist",
+        "grip",
+        "append",
+        "fcurve_keys_1_4_8_12"
+      ],
+      "wardrobe": "standard"
+    }
+  },
+  "props": {
+    "Sendok": {
+      "file": "Library/Props_P02.blend",
+      "collection": "PROP_Sendok",
+      "sha256": "ca724eff947d10a42950292d2feadd2c18678c651acac5268a8f537d220bedab",
+      "root": "ROOT_Sendok",
+      "sockets": {
+        "Spoon.grip": [
+          0.0,
+          0.052000001072883606,
+          0.0
+        ],
+        "Spoon.tip": [
+          0.0,
+          -0.1120000034570694,
+          -0.006000000052154064
+        ]
+      },
+      "verified": [
+        "link_override",
+        "sockets"
+      ]
+    },
+    "Pasal": {
+      "file": "Library/Props_P02.blend",
+      "collection": "PROP_Pasal",
+      "sha256": "ca724eff947d10a42950292d2feadd2c18678c651acac5268a8f537d220bedab",
+      "root": "ROOT_Pasal",
+      "sockets": {
+        "Pasal.touch": [
+          0.09799999743700027,
+          -0.09000000357627869,
+          0.032999999821186066
+        ]
+      },
+      "verified": [
+        "link_override",
+        "sockets"
+      ]
+    },
+    "MapMerah": {
+      "file": "Library/Props_P02.blend",
+      "collection": "PROP_MapMerah",
+      "sha256": "ca724eff947d10a42950292d2feadd2c18678c651acac5268a8f537d220bedab",
+      "root": "ROOT_MapMerah",
+      "sockets": {
+        "MapMerah.push": [
+          0.0,
+          -0.21799999475479126,
+          0.03099999949336052
+        ],
+        "MapMerah.touch": [
+          0.0,
+          -0.09000000357627869,
+          0.06599999964237213
+        ]
+      },
+      "verified": [
+        "link_override",
+        "sockets"
+      ]
+    },
+    "MapBiru": {
+      "file": "Library/Props_P02.blend",
+      "collection": "PROP_MapBiru",
+      "sha256": "ca724eff947d10a42950292d2feadd2c18678c651acac5268a8f537d220bedab",
+      "root": "ROOT_MapBiru",
+      "sockets": {
+        "MapBiru.push": [
+          0.0,
+          -0.21799999475479126,
+          0.009999999776482582
+        ],
+        "MapBiru.touch": [
+          0.0,
+          -0.09000000357627869,
+          0.024000000208616257
+        ]
+      },
+      "verified": [
+        "link_override",
+        "sockets"
+      ]
+    },
+    "KunciInggris": {
+      "file": "Library/Props_P02.blend",
+      "collection": "PROP_KunciInggris",
+      "sha256": "ca724eff947d10a42950292d2feadd2c18678c651acac5268a8f537d220bedab",
+      "root": "ROOT_KunciInggris",
+      "sockets": {
+        "Spanner.grip": [
+          0.0,
+          -0.032999999821186066,
+          0.0
+        ],
+        "Spanner.jaw": [
+          0.0,
+          0.14399999380111694,
+          0.0
+        ]
+      },
+      "verified": [
+        "link_override",
+        "sockets"
+      ]
+    },
+    "HPBagas": {
+      "file": "Library/Props_P02.blend",
+      "collection": "PROP_HPBagas",
+      "sha256": "ca724eff947d10a42950292d2feadd2c18678c651acac5268a8f537d220bedab",
+      "root": "ROOT_HPBagas",
+      "sockets": {
+        "HP.gripL": [
+          -0.026000000536441803,
+          0.01600000075995922,
+          -0.023000000044703484
+        ],
+        "HP.key": [
+          0.014999999664723873,
+          -0.00800000037997961,
+          -0.06700000166893005
+        ],
+        "HP.send": [
+          0.03799999877810478,
+          -0.00800000037997961,
+          -0.04100000113248825
+        ]
+      },
+      "verified": [
+        "link_override",
+        "sockets",
+        "screen_0_to_4"
+      ]
+    },
+    "Bubur": {
+      "file": "Library/Props_P02.blend",
+      "collection": "PROP_Bubur",
+      "sha256": "ca724eff947d10a42950292d2feadd2c18678c651acac5268a8f537d220bedab",
+      "root": "ROOT_Bubur",
+      "sockets": {
+        "Bowl.gripL": [
+          -0.10999999940395355,
+          0.0,
+          0.050999999046325684
+        ],
+        "Bowl.gripR": [
+          0.10999999940395355,
+          0.0,
+          0.050999999046325684
+        ],
+        "Bowl.stir": [
+          0.0,
+          0.0,
+          0.07900000363588333
+        ]
+      },
+      "verified": [
+        "link_override",
+        "sockets"
+      ]
+    }
+  },
+  "shots": {
+    "Sh01": {
+      "actors": [
+        "Bagas",
+        "BagasH",
+        "Damar",
+        "DamarH"
+      ],
+      "props": [
+        "Bubur",
+        "HPBagas",
+        "Sendok"
+      ],
+      "stages": [
+        "Makam",
+        "RuangMakan"
+      ],
+      "extras": []
+    },
+    "Sh02": {
+      "actors": [
+        "Bagas",
+        "Damar"
+      ],
+      "props": [
+        "Bubur",
+        "HPBagas",
+        "Sendok"
+      ],
+      "stages": [
+        "RuangMakan"
+      ],
+      "extras": []
+    },
+    "Sh03": {
+      "actors": [
+        "Bagas",
+        "Damar"
+      ],
+      "props": [
+        "Bubur",
+        "HPBagas",
+        "Sendok"
+      ],
+      "stages": [
+        "RuangMakan"
+      ],
+      "extras": []
+    },
+    "Sh04": {
+      "actors": [
+        "Damar",
+        "Notaris"
+      ],
+      "props": [
+        "MapBiru",
+        "MapMerah",
+        "Pasal"
+      ],
+      "stages": [
+        "Notaris"
+      ],
+      "extras": []
+    },
+    "Sh05": {
+      "actors": [
+        "Damar"
+      ],
+      "props": [
+        "MapBiru",
+        "MapMerah"
+      ],
+      "stages": [
+        "Notaris"
+      ],
+      "extras": []
+    },
+    "Sh06": {
+      "actors": [
+        "Damar",
+        "Hendra"
+      ],
+      "props": [
+        "KunciInggris"
+      ],
+      "stages": [
+        "Bengkel"
+      ],
+      "extras": []
+    },
+    "Sh07": {
+      "actors": [
+        "Damar",
+        "Hendra"
+      ],
+      "props": [
+        "KunciInggris"
+      ],
+      "stages": [
+        "Bengkel"
+      ],
+      "extras": []
+    },
+    "Sh08": {
+      "actors": [
+        "Damar",
+        "Hendra"
+      ],
+      "props": [],
+      "stages": [
+        "Bengkel",
+        "PosKopi"
+      ],
+      "extras": [
+        "Saksi"
+      ]
+    }
+  },
+  "revision": "r2+B",
+  "controls": {
+    "gripL": [
+      0,
+      1
+    ],
+    "gripR": [
+      0,
+      1
+    ],
+    "browDownL": [
+      0,
+      1
+    ],
+    "browDownR": [
+      0,
+      1
+    ],
+    "browRaise": [
+      0,
+      1
+    ],
+    "blinkL": [
+      0,
+      1
+    ],
+    "blinkR": [
+      0,
+      1
+    ],
+    "mouthOpen": [
+      0,
+      1
+    ],
+    "narrow": [
+      0,
+      1
+    ],
+    "smirk": [
+      0,
+      1
+    ],
+    "frown": [
+      0,
+      1
+    ],
+    "eyeLookX": [
+      -1,
+      1
+    ],
+    "eyeLookY": [
+      -1,
+      1
+    ]
+  },
+  "qc": [
+    "QC/rig_validation.json",
+    "QC/props_validation.json",
+    "QC/append_validation.json",
+    "QC/stage_validation.json",
+    "QC/rig_validation_B.json",
+    "QC/append_validation_B.json",
+    "QC/saksi.json",
+    "QC/qc-frames.csv",
+    "QC/QC-P02-r1.jpg",
+    "QC/P02-ID-usulan.srt",
+    "QC/QC-P02-r1.md"
+  ],
+  "stages": {
+    "RuangMakan": {
+      "file": "Library/Stage_RuangMakan.blend",
+      "collection": "SET_RuangMakan",
+      "sha256": "d2ad9ecc2a73cde4fe31f19a3a7ad6f7b1cb3a85e3d67967ba208eefc96b4f65",
+      "world": "World_RuangMakan",
+      "hdri": "kloppenheim_06_puresky_2k.hdr",
+      "objects": 150,
+      "lamps": [
+        "MatahariPagi",
+        "LangitJendela",
+        "PantulC1",
+        "PantulC1b"
+      ],
+      "rain": [],
+      "images": [
+        "foto.png"
+      ],
+      "verified": [
+        "append",
+        "origin",
+        "lamps",
+        "evidence_textures"
+      ]
+    },
+    "Bengkel": {
+      "file": "Library/Stage_Bengkel.blend",
+      "collection": "SET_Bengkel",
+      "sha256": "3fff5865a60e10dab049dafd7523816dcf401206a36359920cabe1e9cf2db4d5",
+      "world": "World_Bengkel",
+      "hdri": "rogland_moonlit_night_2k.hdr",
+      "objects": 304,
+      "lamps": [
+        "Neon",
+        "JalanOranye",
+        "IsiD",
+        "SorotMobil",
+        "JalanD"
+      ],
+      "rain": [
+        "Gerimis"
+      ],
+      "images": [
+        "bengkel.png"
+      ],
+      "verified": [
+        "append",
+        "origin",
+        "lamps",
+        "evidence_textures"
+      ]
+    },
+    "Makam": {
+      "file": "Library/Stage_Makam.blend",
+      "collection": "SET_Makam",
+      "sha256": "db9225a4c799a62557b3941d824032037dd6b4bc243003a34d34c69954ad6eba",
+      "world": "World_Makam",
+      "hdri": "kloppenheim_06_puresky_2k.hdr",
+      "objects": 215,
+      "lamps": [
+        "MendungAtas",
+        "MendungDepan"
+      ],
+      "rain": [
+        "Gerimis",
+        "Gerimis.001"
+      ],
+      "images": [
+        "nisan.png"
+      ],
+      "verified": [
+        "append",
+        "origin",
+        "lamps",
+        "evidence_textures"
+      ]
+    },
+    "Notaris": {
+      "file": "Library/Stage_Notaris.blend",
+      "collection": "SET_Notaris",
+      "sha256": "08558fa789221e4c4a45f5164c8537a945271291b07c8750835e6e7f6bafe0d4",
+      "world": "World_Notaris",
+      "hdri": "canary_wharf_2k.hdr",
+      "objects": 624,
+      "lamps": [
+        "CahayaBankir",
+        "JendelaSiang",
+        "IsiC2",
+        "RimC2"
+      ],
+      "rain": [],
+      "images": [],
+      "verified": [
+        "append",
+        "origin",
+        "lamps",
+        "evidence_textures"
+      ]
+    },
+    "PosKopi": {
+      "file": "Library/Stage_PosKopi.blend",
+      "collection": "SET_PosKopi",
+      "sha256": "eedc269b8dc70f858351e2388fa38494ad95253e92b3852991127cf680951cb8",
+      "world": "World_PosKopi",
+      "hdri": "kiara_1_dawn_2k.hdr",
+      "objects": 228,
+      "lamps": [
+        "CahayaLentera",
+        "IsiLentera",
+        "LangitSubuh",
+        "RimSubuh",
+        "CahayaBlk"
+      ],
+      "rain": [],
+      "images": [
+        "pos.png",
+        "rekaman.png",
+        "tambal.png"
+      ],
+      "verified": [
+        "append",
+        "origin",
+        "lamps",
+        "evidence_textures"
+      ]
+    }
+  },
+  "extras": {
+    "Saksi": {
+      "file": "Library/Master_Saksi.blend",
+      "collection": "CHAR_Saksi",
+      "sha256": "63270b8b34b8d86f83a0d49b48ce9322cf19bee91aa064e15e601f1658e2bafa",
+      "root": "ROOT_Saksi",
+      "static": true,
+      "facial_meshes": 0,
+      "previous_sha256": "a56a8c1606f4ce6a7a751552deb80665810970c03176109332424381777f629e",
+      "diffuse_matches_base_color": [
+        "Kaos",
+        "Denim",
+        "Selimut"
+      ]
+    }
+  },
+  "actors_B": {
+    "Damar": {
+      "file": "Library-B/Master_Damar.blend",
+      "sha256": "75b033b2a94cd0e6f2d4b224562fd68b79c58602b4610eb95736344a4b08c1a1",
+      "collection": "CHAR_Damar",
+      "armature": "RIG_Damar",
+      "root": "ROOT_Damar",
+      "sleeve": "long",
+      "sockets": [
+        "grip_socket.l",
+        "grip_socket.r",
+        "tap_socket.l",
+        "tap_socket.r",
+        "thumb_socket.l",
+        "thumb_socket.r",
+        "pat_socket.l",
+        "pat_socket.r"
+      ],
+      "verified": [
+        "link_override",
+        "blink",
+        "brow",
+        "wide_narrow_closed",
+        "wrist",
+        "grip",
+        "append",
+        "fcurve_keys_1_4_8_12"
+      ],
+      "wardrobe": "B"
+    },
+    "Bagas": {
+      "file": "Library-B/Master_Bagas.blend",
+      "sha256": "e95eded67ceb47313bdf1ecf776b1b923d2876455411bb4a6e802c48d5a63fbd",
+      "collection": "CHAR_Bagas",
+      "armature": "RIG_Bagas",
+      "root": "ROOT_Bagas",
+      "sleeve": "short",
+      "sockets": [
+        "grip_socket.l",
+        "grip_socket.r",
+        "tap_socket.l",
+        "tap_socket.r",
+        "thumb_socket.l",
+        "thumb_socket.r",
+        "pat_socket.l",
+        "pat_socket.r"
+      ],
+      "verified": [
+        "link_override",
+        "blink",
+        "brow",
+        "wide_narrow_closed",
+        "wrist",
+        "grip",
+        "append",
+        "fcurve_keys_1_4_8_12"
+      ],
+      "wardrobe": "B"
+    },
+    "Hendra": {
+      "file": "Library-B/Master_Hendra.blend",
+      "sha256": "f725f34bce15c78c60c7c41ec2aef6d41463bbe76641450dce62e16561770150",
+      "collection": "CHAR_Hendra",
+      "armature": "RIG_Hendra",
+      "root": "ROOT_Hendra",
+      "sleeve": "long",
+      "sockets": [
+        "grip_socket.l",
+        "grip_socket.r",
+        "tap_socket.l",
+        "tap_socket.r",
+        "thumb_socket.l",
+        "thumb_socket.r",
+        "pat_socket.l",
+        "pat_socket.r"
+      ],
+      "verified": [
+        "link_override",
+        "blink",
+        "brow",
+        "wide_narrow_closed",
+        "wrist",
+        "grip",
+        "append",
+        "fcurve_keys_1_4_8_12"
+      ],
+      "wardrobe": "B"
+    },
+    "Notaris": {
+      "file": "Library-B/Master_Notaris.blend",
+      "sha256": "43d9dc2293dc58b62c396e3fce642615555c602b0b5c9cbf9207e4c55b936f45",
+      "collection": "CHAR_Notaris",
+      "armature": "RIG_Notaris",
+      "root": "ROOT_Notaris",
+      "sleeve": "long",
+      "sockets": [
+        "grip_socket.l",
+        "grip_socket.r",
+        "tap_socket.l",
+        "tap_socket.r",
+        "thumb_socket.l",
+        "thumb_socket.r",
+        "pat_socket.l",
+        "pat_socket.r"
+      ],
+      "verified": [
+        "link_override",
+        "blink",
+        "brow",
+        "wide_narrow_closed",
+        "wrist",
+        "grip",
+        "append",
+        "fcurve_keys_1_4_8_12"
+      ],
+      "wardrobe": "B"
+    },
+    "DamarH": {
+      "file": "Library-B/Master_DamarH.blend",
+      "sha256": "3cb551dadc305d951444c6ccafbf4ff7ae457f11778c7d6064377db726414c38",
+      "collection": "CHAR_DamarH",
+      "armature": "RIG_DamarH",
+      "root": "ROOT_DamarH",
+      "sleeve": "long",
+      "sockets": [
+        "grip_socket.l",
+        "grip_socket.r",
+        "tap_socket.l",
+        "tap_socket.r",
+        "thumb_socket.l",
+        "thumb_socket.r",
+        "pat_socket.l",
+        "pat_socket.r"
+      ],
+      "verified": [
+        "link_override",
+        "blink",
+        "brow",
+        "wide_narrow_closed",
+        "wrist",
+        "grip",
+        "append",
+        "fcurve_keys_1_4_8_12"
+      ],
+      "wardrobe": "B"
+    },
+    "BagasH": {
+      "file": "Library-B/Master_BagasH.blend",
+      "sha256": "52bf3f82dd0b3251c120f9c0825241498815e87f3d08d05f62abc0c7c613f494",
+      "collection": "CHAR_BagasH",
+      "armature": "RIG_BagasH",
+      "root": "ROOT_BagasH",
+      "sleeve": "short",
+      "sockets": [
+        "grip_socket.l",
+        "grip_socket.r",
+        "tap_socket.l",
+        "tap_socket.r",
+        "thumb_socket.l",
+        "thumb_socket.r",
+        "pat_socket.l",
+        "pat_socket.r"
+      ],
+      "verified": [
+        "link_override",
+        "blink",
+        "brow",
+        "wide_narrow_closed",
+        "wrist",
+        "grip",
+        "append",
+        "fcurve_keys_1_4_8_12"
+      ],
+      "wardrobe": "B"
+    }
+  },
+  "design_preference": "actors_B",
+  "alternatives": {
+    "open_bowl": {
+      "file": "Library/Props_P02_open.blend",
+      "sha256": "d2cc8a637db87c80c4dc132bbd3324d217d2da94cbfbbcca195f0c75b8a9ca5a",
+      "sockets": "unchanged",
+      "status": "isolated_test_only",
+      "frames_stirred": 586,
+      "spoon_ceramic_intersections_after": 0
+    }
+  }
+}

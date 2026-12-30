@@ -1,0 +1,435 @@
+{
+ "all_passed": true,
+ "lines": [
+  {
+   "id": "L01",
+   "coverage": 1.0,
+   "qc_pass": true,
+   "words": [
+    {
+     "word": "Dipannya",
+     "start": 0.5,
+     "end": 0.84
+    },
+    {
+     "word": "parkir,",
+     "start": 0.84,
+     "end": 1.24
+    },
+    {
+     "word": "Bang.",
+     "start": 1.24,
+     "end": 1.44
+    },
+    {
+     "word": "Lima",
+     "start": 1.66,
+     "end": 1.97
+    },
+    {
+     "word": "ribu.",
+     "start": 1.97,
+     "end": 2.28
+    }
+   ]
+  },
+  {
+   "id": "L02",
+   "coverage": 1.0,
+   "qc_pass": true,
+   "words": [
+    {
+     "word": "Lah,",
+     "start": 5.09,
+     "end": 5.33
+    },
+    {
+     "word": "tulisannya",
+     "start": 5.61,
+     "end": 6.11
+    },
+    {
+     "word": "parkir",
+     "start": 6.11,
+     "end": 6.49
+    },
+    {
+     "word": "gratis!",
+     "start": 6.49,
+     "end": 7.03
+    }
+   ]
+  },
+  {
+   "id": "L03",
+   "coverage": 1.0,
+   "qc_pass": true,
+   "words": [
+    {
+     "word": "Itu",
+     "start": 7.375,
+     "end": 7.555
+    },
+    {
+     "word": "tokonya.",
+     "start": 7.555,
+     "end": 7.955
+    },
+    {
+     "word": "Motornya,",
+     "start": 8.535,
+     "end": 9.095
+    },
+    {
+     "word": "sepuluh",
+     "start": 9.275,
+     "end": 9.743
+    },
+    {
+     "word": "ribu.",
+     "start": 9.743,
+     "end": 10.055
+    }
+   ]
+  },
+  {
+   "id": "L04",
+   "coverage": 1.0,
+   "qc_pass": true,
+   "words": [
+    {
+     "word": "Cuma",
+     "start": 10.955,
+     "end": 11.215
+    },
+    {
+     "word": "numpang",
+     "start": 11.215,
+     "end": 11.575
+    },
+    {
+     "word": "lewat!",
+     "start": 11.575,
+     "end": 11.895
+    }
+   ]
+  },
+  {
+   "id": "L05",
+   "coverage": 1.0,
+   "qc_pass": true,
+   "words": [
+    {
+     "word": "Lewat,",
+     "start": 12.44,
+     "end": 12.92
+    },
+    {
+     "word": "dua",
+     "start": 12.92,
+     "end": 13.35
+    },
+    {
+     "word": "puluh",
+     "start": 13.35,
+     "end": 13.78
+    },
+    {
+     "word": "ribu.",
+     "start": 13.78,
+     "end": 14.32
+    }
+   ]
+  },
+  {
+   "id": "L06",
+   "coverage": 1.0,
+   "qc_pass": true,
+   "words": [
+    {
+     "word": "Napas,",
+     "start": 14.93,
+     "end": 15.41
+    },
+    {
+     "word": "lima",
+     "start": 15.63,
+     "end": 15.93
+    },
+    {
+     "word": "puluh",
+     "start": 15.93,
+     "end": 16.23
+    },
+    {
+     "word": "ribu.",
+     "start": 16.23,
+     "end": 16.61
+    }
+   ]
+  },
+  {
+   "id": "L07",
+   "coverage": 1.0,
+   "qc_pass": true,
+   "words": [
+    {
+     "word": "Woy,",
+     "start": 19.781,
+     "end": 20.141
+    },
+    {
+     "word": "Bulan!",
+     "start": 20.381,
+     "end": 20.741
+    },
+    {
+     "word": "Parkir",
+     "start": 21.161,
+     "end": 21.881
+    },
+    {
+     "word": "dari",
+     "start": 21.881,
+     "end": 22.121
+    },
+    {
+     "word": "zaman",
+     "start": 22.121,
+     "end": 22.401
+    },
+    {
+     "word": "dinosaurus,",
+     "start": 22.401,
+     "end": 23.221
+    },
+    {
+     "word": "belum",
+     "start": 23.221,
+     "end": 23.581
+    },
+    {
+     "word": "bayar!",
+     "start": 23.581,
+     "end": 24.081
+    }
+   ]
+  },
+  {
+   "id": "L08",
+   "coverage": 1.0,
+   "qc_pass": true,
+   "words": [
+    {
+     "word": "Asep!",
+     "start": 25.231,
+     "end": 25.791
+    },
+    {
+     "word": "Tidur",
+     "start": 25.951,
+     "end": 26.471
+    },
+    {
+     "word": "delapan",
+     "start": 26.471,
+     "end": 26.691
+    },
+    {
+     "word": "jam.",
+     "start": 26.691,
+     "end": 27.091
+    },
+    {
+     "word": "Delapan",
+     "start": 27.671,
+     "end": 27.891
+    },
+    {
+     "word": "miliar!",
+     "start": 27.891,
+     "end": 28.431
+    }
+   ]
+  },
+  {
+   "id": "L09",
+   "coverage": 1.0,
+   "qc_pass": true,
+   "words": [
+    {
+     "word": "Karcisnya",
+     "start": 30.45,
+     "end": 31.07
+    },
+    {
+     "word": "mana,",
+     "start": 31.07,
+     "end": 31.33
+    },
+    {
+     "word": "Bang?",
+     "start": 31.33,
+     "end": 31.73
+    }
+   ]
+  },
+  {
+   "id": "L10",
+   "coverage": 1.0,
+   "qc_pass": true,
+   "words": [
+    {
+     "word": "Ketinggalan",
+     "start": 33.85,
+     "end": 34.51
+    },
+    {
+     "word": "di",
+     "start": 34.51,
+     "end": 34.61
+    },
+    {
+     "word": "rumah.",
+     "start": 34.61,
+     "end": 34.87
+    }
+   ]
+  },
+  {
+   "id": "L11",
+   "coverage": 1.0,
+   "qc_pass": true,
+   "words": [
+    {
+     "word": "Nggak",
+     "start": 35.68,
+     "end": 35.92
+    },
+    {
+     "word": "ada",
+     "start": 35.92,
+     "end": 36.06
+    },
+    {
+     "word": "karcis,",
+     "start": 36.06,
+     "end": 36.58
+    },
+    {
+     "word": "berarti",
+     "start": 36.82,
+     "end": 37.3
+    },
+    {
+     "word": "gratis.",
+     "start": 37.3,
+     "end": 37.92
+    }
+   ]
+  },
+  {
+   "id": "L12",
+   "coverage": 1.0,
+   "qc_pass": true,
+   "words": [
+    {
+     "word": "Mundur,",
+     "start": 39.63,
+     "end": 40.21
+    },
+    {
+     "word": "Bang.",
+     "start": 40.21,
+     "end": 40.53
+    },
+    {
+     "word": "Terus.",
+     "start": 41.11,
+     "end": 41.87
+    },
+    {
+     "word": "Terus.",
+     "start": 42.11,
+     "end": 42.51
+    }
+   ]
+  },
+  {
+   "id": "L13",
+   "coverage": 1.0,
+   "qc_pass": true,
+   "words": [
+    {
+     "word": "Nah,",
+     "start": 46.211,
+     "end": 46.531
+    },
+    {
+     "word": "stop.",
+     "start": 46.911,
+     "end": 47.151
+    }
+   ]
+  },
+  {
+   "id": "L14",
+   "coverage": 1.0,
+   "qc_pass": true,
+   "words": [
+    {
+     "word": "Kanan",
+     "start": 48.081,
+     "end": 48.441
+    },
+    {
+     "word": "dikit",
+     "start": 48.441,
+     "end": 48.681
+    },
+    {
+     "word": "bantalnya.",
+     "start": 48.681,
+     "end": 49.221
+    },
+    {
+     "word": "Nah,",
+     "start": 49.541,
+     "end": 50.021
+    },
+    {
+     "word": "pas.",
+     "start": 50.341,
+     "end": 50.601
+    }
+   ]
+  },
+  {
+   "id": "L15",
+   "coverage": 1.0,
+   "qc_pass": true,
+   "words": [
+    {
+     "word": "Dua",
+     "start": 51.151,
+     "end": 51.381
+    },
+    {
+     "word": "ribu",
+     "start": 51.381,
+     "end": 51.711
+    },
+    {
+     "word": "aja,",
+     "start": 51.711,
+     "end": 51.971
+    },
+    {
+     "word": "Bang.",
+     "start": 52.431,
+     "end": 52.691
+    }
+   ]
+  }
+ ]
+}

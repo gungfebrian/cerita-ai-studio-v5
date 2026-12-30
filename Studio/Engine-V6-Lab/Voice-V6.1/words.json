@@ -1,0 +1,2441 @@
+{
+  "0-0-82b879d3a412f78a.wav": {
+    "cov": 0.7857142857142857,
+    "heard": "Lo masih pegang buku khas Bapangga? Sini. Biar gue amankan di tempat gue.",
+    "words": [
+      {
+        "word": "Lo",
+        "s": -0.1,
+        "e": 0.14
+      },
+      {
+        "word": "masih",
+        "s": 0.14,
+        "e": 0.38
+      },
+      {
+        "word": "pegang",
+        "s": 0.38,
+        "e": 0.68
+      },
+      {
+        "word": "buku",
+        "s": 0.68,
+        "e": 0.92
+      },
+      {
+        "word": "khas",
+        "s": 0.92,
+        "e": 1.18
+      },
+      {
+        "word": "Bapangga?",
+        "s": 1.18,
+        "e": 1.6
+      },
+      {
+        "word": "Sini.",
+        "s": 1.82,
+        "e": 2.26
+      },
+      {
+        "word": "Biar",
+        "s": 2.48,
+        "e": 2.88
+      },
+      {
+        "word": "gue",
+        "s": 2.88,
+        "e": 3.02
+      },
+      {
+        "word": "amankan",
+        "s": 3.02,
+        "e": 3.48
+      },
+      {
+        "word": "di",
+        "s": 3.48,
+        "e": 3.58
+      },
+      {
+        "word": "tempat",
+        "s": 3.58,
+        "e": 3.86
+      },
+      {
+        "word": "gue.",
+        "s": 3.86,
+        "e": 4.06
+      }
+    ]
+  },
+  "0-1-4123eb2dc80d89ee.wav": {
+    "cov": 1.0,
+    "heard": "Lo masih pegang buku kas Bapak nggak? Sini. Biar gue amankan di tempat gue.",
+    "words": [
+      {
+        "word": "Lo",
+        "s": -0.1,
+        "e": 0.14
+      },
+      {
+        "word": "masih",
+        "s": 0.14,
+        "e": 0.38
+      },
+      {
+        "word": "pegang",
+        "s": 0.38,
+        "e": 0.66
+      },
+      {
+        "word": "buku",
+        "s": 0.66,
+        "e": 0.88
+      },
+      {
+        "word": "kas",
+        "s": 0.88,
+        "e": 1.06
+      },
+      {
+        "word": "Bapak",
+        "s": 1.06,
+        "e": 1.38
+      },
+      {
+        "word": "nggak?",
+        "s": 1.38,
+        "e": 1.48
+      },
+      {
+        "word": "Sini.",
+        "s": 2.08,
+        "e": 2.56
+      },
+      {
+        "word": "Biar",
+        "s": 2.82,
+        "e": 3.22
+      },
+      {
+        "word": "gue",
+        "s": 3.22,
+        "e": 3.32
+      },
+      {
+        "word": "amankan",
+        "s": 3.32,
+        "e": 3.72
+      },
+      {
+        "word": "di",
+        "s": 3.72,
+        "e": 3.84
+      },
+      {
+        "word": "tempat",
+        "s": 3.84,
+        "e": 4.08
+      },
+      {
+        "word": "gue.",
+        "s": 4.08,
+        "e": 4.26
+      }
+    ]
+  },
+  "1-0-14928e16b41b411a.wav": {
+    "cov": 1.0,
+    "heard": "Nggak ada, gas, buku hitam Bapak hilang.",
+    "words": [
+      {
+        "word": "Nggak",
+        "s": -0.1,
+        "e": 0.24
+      },
+      {
+        "word": "ada,",
+        "s": 0.24,
+        "e": 0.58
+      },
+      {
+        "word": "gas,",
+        "s": 0.76,
+        "e": 1.2
+      },
+      {
+        "word": "buku",
+        "s": 1.56,
+        "e": 1.9
+      },
+      {
+        "word": "hitam",
+        "s": 1.9,
+        "e": 2.2
+      },
+      {
+        "word": "Bapak",
+        "s": 2.2,
+        "e": 2.46
+      },
+      {
+        "word": "hilang.",
+        "s": 2.46,
+        "e": 2.86
+      }
+    ]
+  },
+  "1-1-8c13fc3c9e83479c.wav": {
+    "cov": 1.0,
+    "heard": "Gak ada gas, buku hitam Bapak hilang.",
+    "words": [
+      {
+        "word": "Gak",
+        "s": -0.1,
+        "e": 0.36
+      },
+      {
+        "word": "ada",
+        "s": 0.36,
+        "e": 0.5
+      },
+      {
+        "word": "gas,",
+        "s": 0.5,
+        "e": 0.88
+      },
+      {
+        "word": "buku",
+        "s": 1.2,
+        "e": 1.66
+      },
+      {
+        "word": "hitam",
+        "s": 1.66,
+        "e": 1.98
+      },
+      {
+        "word": "Bapak",
+        "s": 1.98,
+        "e": 2.26
+      },
+      {
+        "word": "hilang.",
+        "s": 2.26,
+        "e": 2.64
+      }
+    ]
+  },
+  "2-0-cbbd979bf4967845.wav": {
+    "cov": 1.0,
+    "heard": "Om, mau baca halaman keempatnya dulu?",
+    "words": [
+      {
+        "word": "Om,",
+        "s": -0.1,
+        "e": 0.28
+      },
+      {
+        "word": "mau",
+        "s": 0.56,
+        "e": 0.82
+      },
+      {
+        "word": "baca",
+        "s": 0.82,
+        "e": 1.12
+      },
+      {
+        "word": "halaman",
+        "s": 1.12,
+        "e": 1.48
+      },
+      {
+        "word": "keempatnya",
+        "s": 1.48,
+        "e": 2.02
+      },
+      {
+        "word": "dulu?",
+        "s": 2.02,
+        "e": 2.26
+      }
+    ]
+  },
+  "2-1-c9f920b2b39ddad6.wav": {
+    "cov": 1.0,
+    "heard": "Om mau baca halaman keempatnya dulu.",
+    "words": [
+      {
+        "word": "Om",
+        "s": -0.1,
+        "e": 0.24
+      },
+      {
+        "word": "mau",
+        "s": 0.24,
+        "e": 0.48
+      },
+      {
+        "word": "baca",
+        "s": 0.48,
+        "e": 0.84
+      },
+      {
+        "word": "halaman",
+        "s": 0.84,
+        "e": 1.26
+      },
+      {
+        "word": "keempatnya",
+        "s": 1.26,
+        "e": 1.88
+      },
+      {
+        "word": "dulu.",
+        "s": 1.88,
+        "e": 2.12
+      }
+    ]
+  },
+  "3-0-e3ed63d82b6de23e.wav": {
+    "cov": 1.0,
+    "heard": "Ah, formalitas notaris biasa, sini penanya. Om tanda tangan sekarang, biar besok beres.",
+    "words": [
+      {
+        "word": "Ah,",
+        "s": -0.1,
+        "e": 0.28
+      },
+      {
+        "word": "formalitas",
+        "s": 0.56,
+        "e": 1.0
+      },
+      {
+        "word": "notaris",
+        "s": 1.0,
+        "e": 1.42
+      },
+      {
+        "word": "biasa,",
+        "s": 1.42,
+        "e": 1.84
+      },
+      {
+        "word": "sini",
+        "s": 2.22,
+        "e": 2.5
+      },
+      {
+        "word": "penanya.",
+        "s": 2.5,
+        "e": 2.9
+      },
+      {
+        "word": "Om",
+        "s": 3.32,
+        "e": 3.66
+      },
+      {
+        "word": "tanda",
+        "s": 3.66,
+        "e": 3.94
+      },
+      {
+        "word": "tangan",
+        "s": 3.94,
+        "e": 4.18
+      },
+      {
+        "word": "sekarang,",
+        "s": 4.18,
+        "e": 4.5
+      },
+      {
+        "word": "biar",
+        "s": 4.86,
+        "e": 5.16
+      },
+      {
+        "word": "besok",
+        "s": 5.16,
+        "e": 5.48
+      },
+      {
+        "word": "beres.",
+        "s": 5.48,
+        "e": 5.86
+      }
+    ]
+  },
+  "3-1-dfd8ebb2ab88aa64.wav": {
+    "cov": 1.0,
+    "heard": "Ah, formalitas notaris biasa, sini penanya. Om tanda tangan sekarang, biar besok beres.",
+    "words": [
+      {
+        "word": "Ah,",
+        "s": -0.1,
+        "e": 0.24
+      },
+      {
+        "word": "formalitas",
+        "s": 0.58,
+        "e": 1.02
+      },
+      {
+        "word": "notaris",
+        "s": 1.02,
+        "e": 1.36
+      },
+      {
+        "word": "biasa,",
+        "s": 1.36,
+        "e": 1.74
+      },
+      {
+        "word": "sini",
+        "s": 2.04,
+        "e": 2.24
+      },
+      {
+        "word": "penanya.",
+        "s": 2.24,
+        "e": 2.58
+      },
+      {
+        "word": "Om",
+        "s": 3.06,
+        "e": 3.5
+      },
+      {
+        "word": "tanda",
+        "s": 3.5,
+        "e": 3.72
+      },
+      {
+        "word": "tangan",
+        "s": 3.72,
+        "e": 3.94
+      },
+      {
+        "word": "sekarang,",
+        "s": 3.94,
+        "e": 4.22
+      },
+      {
+        "word": "biar",
+        "s": 4.48,
+        "e": 4.78
+      },
+      {
+        "word": "besok",
+        "s": 4.78,
+        "e": 5.04
+      },
+      {
+        "word": "beres.",
+        "s": 5.04,
+        "e": 5.4
+      }
+    ]
+  },
+  "4-0-4752f94c894fab5e.wav": {
+    "cov": 0.75,
+    "heard": "Om kamu nuduh saya nyuri ondardirem mar.",
+    "words": [
+      {
+        "word": "Om",
+        "s": -0.1,
+        "e": 0.12
+      },
+      {
+        "word": "kamu",
+        "s": 0.12,
+        "e": 0.36
+      },
+      {
+        "word": "nuduh",
+        "s": 0.36,
+        "e": 0.64
+      },
+      {
+        "word": "saya",
+        "s": 0.64,
+        "e": 0.8
+      },
+      {
+        "word": "nyuri",
+        "s": 0.8,
+        "e": 1.04
+      },
+      {
+        "word": "ondardirem",
+        "s": 1.04,
+        "e": 1.82
+      },
+      {
+        "word": "mar.",
+        "s": 1.82,
+        "e": 1.94
+      }
+    ]
+  },
+  "4-1-9a77f08c6336c166.wav": {
+    "cov": 0.7,
+    "heard": "Om kamu nuduh saya nyuri on the deal rem, mar.",
+    "words": [
+      {
+        "word": "Om",
+        "s": -0.1,
+        "e": 0.16
+      },
+      {
+        "word": "kamu",
+        "s": 0.16,
+        "e": 0.44
+      },
+      {
+        "word": "nuduh",
+        "s": 0.44,
+        "e": 0.74
+      },
+      {
+        "word": "saya",
+        "s": 0.74,
+        "e": 0.94
+      },
+      {
+        "word": "nyuri",
+        "s": 0.94,
+        "e": 1.2
+      },
+      {
+        "word": "on",
+        "s": 1.2,
+        "e": 1.38
+      },
+      {
+        "word": "the",
+        "s": 1.38,
+        "e": 1.46
+      },
+      {
+        "word": "deal",
+        "s": 1.46,
+        "e": 1.66
+      },
+      {
+        "word": "rem,",
+        "s": 1.66,
+        "e": 1.9
+      },
+      {
+        "word": "mar.",
+        "s": 2.36,
+        "e": 2.6
+      }
+    ]
+  },
+  "5-0-80dde6cab79ac420.wav": {
+    "cov": 1.0,
+    "heard": "Oh, mobil hitam gede malam sebulan lalu itu? Ingatlah, bang.",
+    "words": [
+      {
+        "word": "Oh,",
+        "s": -0.1,
+        "e": 0.2
+      },
+      {
+        "word": "mobil",
+        "s": 0.62,
+        "e": 0.86
+      },
+      {
+        "word": "hitam",
+        "s": 0.86,
+        "e": 1.26
+      },
+      {
+        "word": "gede",
+        "s": 1.26,
+        "e": 1.5
+      },
+      {
+        "word": "malam",
+        "s": 1.5,
+        "e": 1.84
+      },
+      {
+        "word": "sebulan",
+        "s": 1.84,
+        "e": 2.26
+      },
+      {
+        "word": "lalu",
+        "s": 2.26,
+        "e": 2.56
+      },
+      {
+        "word": "itu?",
+        "s": 2.56,
+        "e": 2.86
+      },
+      {
+        "word": "Ingatlah,",
+        "s": 3.16,
+        "e": 3.76
+      },
+      {
+        "word": "bang.",
+        "s": 3.96,
+        "e": 4.14
+      }
+    ]
+  },
+  "5-1-379fb412a42bec1d.wav": {
+    "cov": 1.0,
+    "heard": "Oh mobil hitam gede malam sebulan lalu itu? Ingatlah bang.",
+    "words": [
+      {
+        "word": "Oh",
+        "s": -0.1,
+        "e": 0.22
+      },
+      {
+        "word": "mobil",
+        "s": 0.22,
+        "e": 0.64
+      },
+      {
+        "word": "hitam",
+        "s": 0.64,
+        "e": 1.04
+      },
+      {
+        "word": "gede",
+        "s": 1.04,
+        "e": 1.3
+      },
+      {
+        "word": "malam",
+        "s": 1.3,
+        "e": 1.62
+      },
+      {
+        "word": "sebulan",
+        "s": 1.62,
+        "e": 2.06
+      },
+      {
+        "word": "lalu",
+        "s": 2.06,
+        "e": 2.32
+      },
+      {
+        "word": "itu?",
+        "s": 2.32,
+        "e": 2.62
+      },
+      {
+        "word": "Ingatlah",
+        "s": 3.26,
+        "e": 3.9
+      },
+      {
+        "word": "bang.",
+        "s": 3.9,
+        "e": 4.14
+      }
+    ]
+  },
+  "6-0-1348e637c287a2be.wav": {
+    "cov": 1.0,
+    "heard": "Jangan pernah menghentikan orang serakah yang sedang buru-buru tanda tangan.",
+    "words": [
+      {
+        "word": "Jangan",
+        "s": -0.1,
+        "e": 0.32
+      },
+      {
+        "word": "pernah",
+        "s": 0.32,
+        "e": 0.6
+      },
+      {
+        "word": "menghentikan",
+        "s": 0.6,
+        "e": 1.16
+      },
+      {
+        "word": "orang",
+        "s": 1.16,
+        "e": 1.4
+      },
+      {
+        "word": "serakah",
+        "s": 1.4,
+        "e": 1.82
+      },
+      {
+        "word": "yang",
+        "s": 1.82,
+        "e": 2.08
+      },
+      {
+        "word": "sedang",
+        "s": 2.08,
+        "e": 2.42
+      },
+      {
+        "word": "buru",
+        "s": 2.42,
+        "e": 2.68
+      },
+      {
+        "word": "-buru",
+        "s": 2.68,
+        "e": 2.84
+      },
+      {
+        "word": "tanda",
+        "s": 2.84,
+        "e": 3.12
+      },
+      {
+        "word": "tangan.",
+        "s": 3.12,
+        "e": 3.52
+      }
+    ]
+  },
+  "6-1-5034712439227149.wav": {
+    "cov": 1.0,
+    "heard": "Jangan pernah menghentikan orang serakah yang sedang buru-buru tanda tangan.",
+    "words": [
+      {
+        "word": "Jangan",
+        "s": -0.1,
+        "e": 0.32
+      },
+      {
+        "word": "pernah",
+        "s": 0.32,
+        "e": 0.58
+      },
+      {
+        "word": "menghentikan",
+        "s": 0.58,
+        "e": 1.14
+      },
+      {
+        "word": "orang",
+        "s": 1.14,
+        "e": 1.38
+      },
+      {
+        "word": "serakah",
+        "s": 1.38,
+        "e": 1.8
+      },
+      {
+        "word": "yang",
+        "s": 1.8,
+        "e": 2.06
+      },
+      {
+        "word": "sedang",
+        "s": 2.06,
+        "e": 2.4
+      },
+      {
+        "word": "buru",
+        "s": 2.4,
+        "e": 2.64
+      },
+      {
+        "word": "-buru",
+        "s": 2.64,
+        "e": 2.82
+      },
+      {
+        "word": "tanda",
+        "s": 2.82,
+        "e": 3.1
+      },
+      {
+        "word": "tangan.",
+        "s": 3.1,
+        "e": 3.48
+      }
+    ]
+  },
+  "0-2-dd87cdfee0da689b.wav": {
+    "cov": 0.7857142857142857,
+    "heard": "Lo masih pegang buku khas Bapangga? Sini, biar gue amankan di tempat gue.",
+    "words": [
+      {
+        "word": "Lo",
+        "s": -0.1,
+        "e": 0.12
+      },
+      {
+        "word": "masih",
+        "s": 0.12,
+        "e": 0.36
+      },
+      {
+        "word": "pegang",
+        "s": 0.36,
+        "e": 0.68
+      },
+      {
+        "word": "buku",
+        "s": 0.68,
+        "e": 0.88
+      },
+      {
+        "word": "khas",
+        "s": 0.88,
+        "e": 1.08
+      },
+      {
+        "word": "Bapangga?",
+        "s": 1.08,
+        "e": 1.46
+      },
+      {
+        "word": "Sini,",
+        "s": 1.72,
+        "e": 2.18
+      },
+      {
+        "word": "biar",
+        "s": 2.36,
+        "e": 2.62
+      },
+      {
+        "word": "gue",
+        "s": 2.62,
+        "e": 2.72
+      },
+      {
+        "word": "amankan",
+        "s": 2.72,
+        "e": 3.18
+      },
+      {
+        "word": "di",
+        "s": 3.18,
+        "e": 3.28
+      },
+      {
+        "word": "tempat",
+        "s": 3.28,
+        "e": 3.52
+      },
+      {
+        "word": "gue.",
+        "s": 3.52,
+        "e": 3.72
+      }
+    ]
+  },
+  "0-3-5d4c08b306658415.wav": {
+    "cov": 0.8,
+    "heard": "Oh lo masih pegang buku khas Bapak nggak sini biar gue amankan di tempat gua",
+    "words": [
+      {
+        "word": "Oh",
+        "s": -0.1,
+        "e": 0.14
+      },
+      {
+        "word": "lo",
+        "s": 0.14,
+        "e": 1.52
+      },
+      {
+        "word": "masih",
+        "s": 1.52,
+        "e": 1.94
+      },
+      {
+        "word": "pegang",
+        "s": 1.94,
+        "e": 2.62
+      },
+      {
+        "word": "buku",
+        "s": 2.62,
+        "e": 2.86
+      },
+      {
+        "word": "khas",
+        "s": 2.86,
+        "e": 3.12
+      },
+      {
+        "word": "Bapak",
+        "s": 3.12,
+        "e": 3.48
+      },
+      {
+        "word": "nggak",
+        "s": 3.48,
+        "e": 3.68
+      },
+      {
+        "word": "sini",
+        "s": 3.68,
+        "e": 4.14
+      },
+      {
+        "word": "biar",
+        "s": 4.14,
+        "e": 4.78
+      },
+      {
+        "word": "gue",
+        "s": 4.78,
+        "e": 4.88
+      },
+      {
+        "word": "amankan",
+        "s": 4.88,
+        "e": 5.28
+      },
+      {
+        "word": "di",
+        "s": 5.28,
+        "e": 5.36
+      },
+      {
+        "word": "tempat",
+        "s": 5.36,
+        "e": 5.62
+      },
+      {
+        "word": "gua",
+        "s": 5.62,
+        "e": 5.82
+      }
+    ]
+  },
+  "1-2-bac19784d8eac5b5.wav": {
+    "cov": 1.0,
+    "heard": "Nggak ada gas. Buku hitam Bapak hilang.",
+    "words": [
+      {
+        "word": "Nggak",
+        "s": -0.1,
+        "e": 0.26
+      },
+      {
+        "word": "ada",
+        "s": 0.26,
+        "e": 0.58
+      },
+      {
+        "word": "gas.",
+        "s": 0.58,
+        "e": 1.3
+      },
+      {
+        "word": "Buku",
+        "s": 1.58,
+        "e": 2.06
+      },
+      {
+        "word": "hitam",
+        "s": 2.06,
+        "e": 2.48
+      },
+      {
+        "word": "Bapak",
+        "s": 2.48,
+        "e": 2.8
+      },
+      {
+        "word": "hilang.",
+        "s": 2.8,
+        "e": 3.14
+      }
+    ]
+  },
+  "1-3-1ec75101f50c17de.wav": {
+    "cov": 1.0,
+    "heard": "Gak ada gas Buku hitam Bapak hilang",
+    "words": [
+      {
+        "word": "Gak",
+        "s": -0.1,
+        "e": 0.24
+      },
+      {
+        "word": "ada",
+        "s": 0.24,
+        "e": 0.38
+      },
+      {
+        "word": "gas",
+        "s": 0.38,
+        "e": 0.76
+      },
+      {
+        "word": "Buku",
+        "s": 0.76,
+        "e": 1.78
+      },
+      {
+        "word": "hitam",
+        "s": 1.78,
+        "e": 2.24
+      },
+      {
+        "word": "Bapak",
+        "s": 2.24,
+        "e": 2.6
+      },
+      {
+        "word": "hilang",
+        "s": 2.6,
+        "e": 3.02
+      }
+    ]
+  },
+  "2-2-966df838e3301e10.wav": {
+    "cov": 1.0,
+    "heard": "Om, mau baca halaman keempatnya dulu.",
+    "words": [
+      {
+        "word": "Om,",
+        "s": -0.1,
+        "e": 0.28
+      },
+      {
+        "word": "mau",
+        "s": 0.54,
+        "e": 0.8
+      },
+      {
+        "word": "baca",
+        "s": 0.8,
+        "e": 1.06
+      },
+      {
+        "word": "halaman",
+        "s": 1.06,
+        "e": 1.42
+      },
+      {
+        "word": "keempatnya",
+        "s": 1.42,
+        "e": 1.88
+      },
+      {
+        "word": "dulu.",
+        "s": 1.88,
+        "e": 2.1
+      }
+    ]
+  },
+  "2-3-7398e42123c9dcc9.wav": {
+    "cov": 1.0,
+    "heard": "Om, mau baca halaman keempatnya dulu.",
+    "words": [
+      {
+        "word": "Om,",
+        "s": -0.1,
+        "e": 0.38
+      },
+      {
+        "word": "mau",
+        "s": 0.64,
+        "e": 0.78
+      },
+      {
+        "word": "baca",
+        "s": 0.78,
+        "e": 1.04
+      },
+      {
+        "word": "halaman",
+        "s": 1.04,
+        "e": 1.38
+      },
+      {
+        "word": "keempatnya",
+        "s": 1.38,
+        "e": 1.86
+      },
+      {
+        "word": "dulu.",
+        "s": 1.86,
+        "e": 2.02
+      }
+    ]
+  },
+  "3-2-aef3566e71363b15.wav": {
+    "cov": 1.0,
+    "heard": "Ah, formalitas notaris biasa. Sini penanya. Om tanda tangan sekarang, biar besok beres.",
+    "words": [
+      {
+        "word": "Ah,",
+        "s": -0.1,
+        "e": 0.34
+      },
+      {
+        "word": "formalitas",
+        "s": 0.7,
+        "e": 1.26
+      },
+      {
+        "word": "notaris",
+        "s": 1.26,
+        "e": 1.64
+      },
+      {
+        "word": "biasa.",
+        "s": 1.64,
+        "e": 2.06
+      },
+      {
+        "word": "Sini",
+        "s": 2.32,
+        "e": 2.82
+      },
+      {
+        "word": "penanya.",
+        "s": 2.82,
+        "e": 3.18
+      },
+      {
+        "word": "Om",
+        "s": 3.46,
+        "e": 3.76
+      },
+      {
+        "word": "tanda",
+        "s": 3.76,
+        "e": 4.06
+      },
+      {
+        "word": "tangan",
+        "s": 4.06,
+        "e": 4.34
+      },
+      {
+        "word": "sekarang,",
+        "s": 4.34,
+        "e": 4.68
+      },
+      {
+        "word": "biar",
+        "s": 4.92,
+        "e": 5.32
+      },
+      {
+        "word": "besok",
+        "s": 5.32,
+        "e": 5.6
+      },
+      {
+        "word": "beres.",
+        "s": 5.6,
+        "e": 5.94
+      }
+    ]
+  },
+  "3-3-effbcd7812fb4891.wav": {
+    "cov": 0.9230769230769231,
+    "heard": "Formalitas notaris biasa. Sini penanya. Om, tanda tangan sekarang. Biar besok beres.",
+    "words": [
+      {
+        "word": "Formalitas",
+        "s": -0.1,
+        "e": 0.98
+      },
+      {
+        "word": "notaris",
+        "s": 0.98,
+        "e": 1.5
+      },
+      {
+        "word": "biasa.",
+        "s": 1.5,
+        "e": 2.08
+      },
+      {
+        "word": "Sini",
+        "s": 2.42,
+        "e": 2.92
+      },
+      {
+        "word": "penanya.",
+        "s": 2.92,
+        "e": 3.4
+      },
+      {
+        "word": "Om,",
+        "s": 3.7,
+        "e": 4.0
+      },
+      {
+        "word": "tanda",
+        "s": 4.14,
+        "e": 4.28
+      },
+      {
+        "word": "tangan",
+        "s": 4.28,
+        "e": 4.54
+      },
+      {
+        "word": "sekarang.",
+        "s": 4.54,
+        "e": 4.9
+      },
+      {
+        "word": "Biar",
+        "s": 4.98,
+        "e": 5.2
+      },
+      {
+        "word": "besok",
+        "s": 5.2,
+        "e": 5.5
+      },
+      {
+        "word": "beres.",
+        "s": 5.5,
+        "e": 6.02
+      }
+    ]
+  },
+  "4-2-792ad71cecc5dc02.wav": {
+    "cov": 0.625,
+    "heard": "Om kamu nuduh saya, Nyuri Onder Dill Remar.",
+    "words": [
+      {
+        "word": "Om",
+        "s": -0.1,
+        "e": 0.12
+      },
+      {
+        "word": "kamu",
+        "s": 0.12,
+        "e": 0.38
+      },
+      {
+        "word": "nuduh",
+        "s": 0.38,
+        "e": 0.66
+      },
+      {
+        "word": "saya,",
+        "s": 0.66,
+        "e": 0.9
+      },
+      {
+        "word": "Nyuri",
+        "s": 1.34,
+        "e": 1.58
+      },
+      {
+        "word": "Onder",
+        "s": 1.58,
+        "e": 1.8
+      },
+      {
+        "word": "Dill",
+        "s": 1.8,
+        "e": 2.06
+      },
+      {
+        "word": "Remar.",
+        "s": 2.06,
+        "e": 2.4
+      }
+    ]
+  },
+  "4-3-a134ac48925c7497.wav": {
+    "cov": 0.625,
+    "heard": "Om kamu nuduh saya nyuri oleh diremar.",
+    "words": [
+      {
+        "word": "Om",
+        "s": -0.1,
+        "e": 0.1
+      },
+      {
+        "word": "kamu",
+        "s": 0.1,
+        "e": 0.24
+      },
+      {
+        "word": "nuduh",
+        "s": 0.24,
+        "e": 0.48
+      },
+      {
+        "word": "saya",
+        "s": 0.48,
+        "e": 0.72
+      },
+      {
+        "word": "nyuri",
+        "s": 0.72,
+        "e": 0.98
+      },
+      {
+        "word": "oleh",
+        "s": 0.98,
+        "e": 1.22
+      },
+      {
+        "word": "diremar.",
+        "s": 1.22,
+        "e": 1.9
+      }
+    ]
+  },
+  "5-2-5bdfcf5163c23db3.wav": {
+    "cov": 1.0,
+    "heard": "Oh mobil hitam gede malam sebulan lalu itu? Ingatlah bang.",
+    "words": [
+      {
+        "word": "Oh",
+        "s": -0.1,
+        "e": 0.22
+      },
+      {
+        "word": "mobil",
+        "s": 0.22,
+        "e": 0.56
+      },
+      {
+        "word": "hitam",
+        "s": 0.56,
+        "e": 0.92
+      },
+      {
+        "word": "gede",
+        "s": 0.92,
+        "e": 1.16
+      },
+      {
+        "word": "malam",
+        "s": 1.16,
+        "e": 1.5
+      },
+      {
+        "word": "sebulan",
+        "s": 1.5,
+        "e": 1.9
+      },
+      {
+        "word": "lalu",
+        "s": 1.9,
+        "e": 2.16
+      },
+      {
+        "word": "itu?",
+        "s": 2.16,
+        "e": 2.42
+      },
+      {
+        "word": "Ingatlah",
+        "s": 3.06,
+        "e": 3.74
+      },
+      {
+        "word": "bang.",
+        "s": 3.74,
+        "e": 4.04
+      }
+    ]
+  },
+  "5-3-bd1b4cb49f573842.wav": {
+    "cov": 1.0,
+    "heard": "Oh, mobil hitam gede malam sebulan lalu itu inget lah bang",
+    "words": [
+      {
+        "word": "Oh,",
+        "s": -0.1,
+        "e": 0.1
+      },
+      {
+        "word": "mobil",
+        "s": 0.44,
+        "e": 0.64
+      },
+      {
+        "word": "hitam",
+        "s": 0.64,
+        "e": 0.92
+      },
+      {
+        "word": "gede",
+        "s": 0.92,
+        "e": 1.18
+      },
+      {
+        "word": "malam",
+        "s": 1.18,
+        "e": 1.46
+      },
+      {
+        "word": "sebulan",
+        "s": 1.46,
+        "e": 1.84
+      },
+      {
+        "word": "lalu",
+        "s": 1.84,
+        "e": 2.08
+      },
+      {
+        "word": "itu",
+        "s": 2.08,
+        "e": 2.26
+      },
+      {
+        "word": "inget",
+        "s": 2.26,
+        "e": 2.54
+      },
+      {
+        "word": "lah",
+        "s": 2.54,
+        "e": 2.64
+      },
+      {
+        "word": "bang",
+        "s": 2.64,
+        "e": 2.84
+      }
+    ]
+  },
+  "0-4-c8965b4c125c7ae5.wav": {
+    "cov": 0.9285714285714286,
+    "heard": "Lo masih pegang buku khas Bapak? Nggak. Sini. Biar gue amankan di tempat gue.",
+    "words": [
+      {
+        "word": "Lo",
+        "s": -0.1,
+        "e": 0.18
+      },
+      {
+        "word": "masih",
+        "s": 0.18,
+        "e": 0.44
+      },
+      {
+        "word": "pegang",
+        "s": 0.44,
+        "e": 0.78
+      },
+      {
+        "word": "buku",
+        "s": 0.78,
+        "e": 1.02
+      },
+      {
+        "word": "khas",
+        "s": 1.02,
+        "e": 1.26
+      },
+      {
+        "word": "Bapak?",
+        "s": 1.26,
+        "e": 1.62
+      },
+      {
+        "word": "Nggak.",
+        "s": 1.88,
+        "e": 2.1
+      },
+      {
+        "word": "Sini.",
+        "s": 2.34,
+        "e": 2.76
+      },
+      {
+        "word": "Biar",
+        "s": 3.0,
+        "e": 3.44
+      },
+      {
+        "word": "gue",
+        "s": 3.44,
+        "e": 3.6
+      },
+      {
+        "word": "amankan",
+        "s": 3.6,
+        "e": 4.08
+      },
+      {
+        "word": "di",
+        "s": 4.08,
+        "e": 4.18
+      },
+      {
+        "word": "tempat",
+        "s": 4.18,
+        "e": 4.46
+      },
+      {
+        "word": "gue.",
+        "s": 4.46,
+        "e": 4.66
+      }
+    ]
+  },
+  "0-5-7b662279afcd4507.wav": {
+    "cov": 0.9285714285714286,
+    "heard": "Lo masih pegang buku khas Bapak gak? Sini, biar gue amankan di tempat gue",
+    "words": [
+      {
+        "word": "Lo",
+        "s": -0.1,
+        "e": 0.12
+      },
+      {
+        "word": "masih",
+        "s": 0.12,
+        "e": 0.36
+      },
+      {
+        "word": "pegang",
+        "s": 0.36,
+        "e": 0.64
+      },
+      {
+        "word": "buku",
+        "s": 0.64,
+        "e": 0.82
+      },
+      {
+        "word": "khas",
+        "s": 0.82,
+        "e": 1.04
+      },
+      {
+        "word": "Bapak",
+        "s": 1.04,
+        "e": 1.32
+      },
+      {
+        "word": "gak?",
+        "s": 1.32,
+        "e": 1.46
+      },
+      {
+        "word": "Sini,",
+        "s": 1.84,
+        "e": 2.3
+      },
+      {
+        "word": "biar",
+        "s": 2.64,
+        "e": 2.84
+      },
+      {
+        "word": "gue",
+        "s": 2.84,
+        "e": 2.94
+      },
+      {
+        "word": "amankan",
+        "s": 2.94,
+        "e": 3.28
+      },
+      {
+        "word": "di",
+        "s": 3.28,
+        "e": 3.38
+      },
+      {
+        "word": "tempat",
+        "s": 3.38,
+        "e": 3.62
+      },
+      {
+        "word": "gue",
+        "s": 3.62,
+        "e": 3.84
+      }
+    ]
+  },
+  "0-6-01e32daadd7684ab.wav": {
+    "cov": 0.9285714285714286,
+    "heard": "Lo masih pegang buku khas Bapak nggak? Sini, biar gue amankan di tempat gue.",
+    "words": [
+      {
+        "word": "Lo",
+        "s": -0.1,
+        "e": 0.12
+      },
+      {
+        "word": "masih",
+        "s": 0.12,
+        "e": 0.34
+      },
+      {
+        "word": "pegang",
+        "s": 0.34,
+        "e": 0.6
+      },
+      {
+        "word": "buku",
+        "s": 0.6,
+        "e": 0.78
+      },
+      {
+        "word": "khas",
+        "s": 0.78,
+        "e": 0.94
+      },
+      {
+        "word": "Bapak",
+        "s": 0.94,
+        "e": 1.24
+      },
+      {
+        "word": "nggak?",
+        "s": 1.24,
+        "e": 1.36
+      },
+      {
+        "word": "Sini,",
+        "s": 1.64,
+        "e": 1.96
+      },
+      {
+        "word": "biar",
+        "s": 2.32,
+        "e": 2.52
+      },
+      {
+        "word": "gue",
+        "s": 2.52,
+        "e": 2.6
+      },
+      {
+        "word": "amankan",
+        "s": 2.6,
+        "e": 2.96
+      },
+      {
+        "word": "di",
+        "s": 2.96,
+        "e": 3.04
+      },
+      {
+        "word": "tempat",
+        "s": 3.04,
+        "e": 3.26
+      },
+      {
+        "word": "gue.",
+        "s": 3.26,
+        "e": 3.44
+      }
+    ]
+  },
+  "3-5-f58aeb1caa76b969.wav": {
+    "cov": 1.0,
+    "heard": "Ah formalitas notaris biasa sini penanya Om tanda tangan sekarang biar besok beres",
+    "words": [
+      {
+        "word": "Ah",
+        "s": -0.1,
+        "e": 0.32
+      },
+      {
+        "word": "formalitas",
+        "s": 0.32,
+        "e": 1.3
+      },
+      {
+        "word": "notaris",
+        "s": 1.3,
+        "e": 1.86
+      },
+      {
+        "word": "biasa",
+        "s": 1.86,
+        "e": 2.48
+      },
+      {
+        "word": "sini",
+        "s": 2.48,
+        "e": 3.08
+      },
+      {
+        "word": "penanya",
+        "s": 3.08,
+        "e": 3.58
+      },
+      {
+        "word": "Om",
+        "s": 3.58,
+        "e": 4.08
+      },
+      {
+        "word": "tanda",
+        "s": 4.08,
+        "e": 4.38
+      },
+      {
+        "word": "tangan",
+        "s": 4.38,
+        "e": 4.68
+      },
+      {
+        "word": "sekarang",
+        "s": 4.68,
+        "e": 4.98
+      },
+      {
+        "word": "biar",
+        "s": 4.98,
+        "e": 5.58
+      },
+      {
+        "word": "besok",
+        "s": 5.58,
+        "e": 5.86
+      },
+      {
+        "word": "beres",
+        "s": 5.86,
+        "e": 6.3
+      }
+    ]
+  },
+  "4-4-79b2a90060d4a973.wav": {
+    "cov": 0.7777777777777778,
+    "heard": "Om kamu nuduh saya nyuri onder di rem. Mar.",
+    "words": [
+      {
+        "word": "Om",
+        "s": -0.1,
+        "e": 0.16
+      },
+      {
+        "word": "kamu",
+        "s": 0.16,
+        "e": 0.52
+      },
+      {
+        "word": "nuduh",
+        "s": 0.52,
+        "e": 0.82
+      },
+      {
+        "word": "saya",
+        "s": 0.82,
+        "e": 1.02
+      },
+      {
+        "word": "nyuri",
+        "s": 1.02,
+        "e": 1.28
+      },
+      {
+        "word": "onder",
+        "s": 1.28,
+        "e": 1.52
+      },
+      {
+        "word": "di",
+        "s": 1.52,
+        "e": 1.76
+      },
+      {
+        "word": "rem.",
+        "s": 1.76,
+        "e": 2.08
+      },
+      {
+        "word": "Mar.",
+        "s": 3.04,
+        "e": 3.64
+      }
+    ]
+  },
+  "4-5-7906e63cbf6d6694.wav": {
+    "cov": 0.625,
+    "heard": "Om kamu nuduh saya, nyuri onder dil remar.",
+    "words": [
+      {
+        "word": "Om",
+        "s": -0.1,
+        "e": 0.2
+      },
+      {
+        "word": "kamu",
+        "s": 0.2,
+        "e": 0.52
+      },
+      {
+        "word": "nuduh",
+        "s": 0.52,
+        "e": 1.0
+      },
+      {
+        "word": "saya,",
+        "s": 1.0,
+        "e": 1.36
+      },
+      {
+        "word": "nyuri",
+        "s": 1.68,
+        "e": 1.96
+      },
+      {
+        "word": "onder",
+        "s": 1.96,
+        "e": 2.2
+      },
+      {
+        "word": "dil",
+        "s": 2.2,
+        "e": 2.48
+      },
+      {
+        "word": "remar.",
+        "s": 2.48,
+        "e": 2.9
+      }
+    ]
+  },
+  "4-6-76d7c3566708adc1.wav": {
+    "cov": 0.7,
+    "heard": "Om kamu nuduh saya nyuri on the deal rem. Mar.",
+    "words": [
+      {
+        "word": "Om",
+        "s": -0.1,
+        "e": 0.2
+      },
+      {
+        "word": "kamu",
+        "s": 0.2,
+        "e": 0.48
+      },
+      {
+        "word": "nuduh",
+        "s": 0.48,
+        "e": 0.78
+      },
+      {
+        "word": "saya",
+        "s": 0.78,
+        "e": 0.96
+      },
+      {
+        "word": "nyuri",
+        "s": 0.96,
+        "e": 1.2
+      },
+      {
+        "word": "on",
+        "s": 1.2,
+        "e": 1.4
+      },
+      {
+        "word": "the",
+        "s": 1.4,
+        "e": 1.48
+      },
+      {
+        "word": "deal",
+        "s": 1.48,
+        "e": 1.64
+      },
+      {
+        "word": "rem.",
+        "s": 1.64,
+        "e": 1.86
+      },
+      {
+        "word": "Mar.",
+        "s": 2.36,
+        "e": 2.82
+      }
+    ]
+  },
+  "6-4-0637a50b81da12cb.wav": {
+    "cov": 1.0,
+    "heard": "Jangan pernah menghentikan orang serakah yang sedang buru-buru tanda tangan.",
+    "words": [
+      {
+        "word": "Jangan",
+        "s": -0.1,
+        "e": 0.28
+      },
+      {
+        "word": "pernah",
+        "s": 0.28,
+        "e": 0.6
+      },
+      {
+        "word": "menghentikan",
+        "s": 0.6,
+        "e": 1.2
+      },
+      {
+        "word": "orang",
+        "s": 1.2,
+        "e": 1.48
+      },
+      {
+        "word": "serakah",
+        "s": 1.48,
+        "e": 2.02
+      },
+      {
+        "word": "yang",
+        "s": 2.02,
+        "e": 2.76
+      },
+      {
+        "word": "sedang",
+        "s": 2.76,
+        "e": 3.08
+      },
+      {
+        "word": "buru",
+        "s": 3.08,
+        "e": 3.38
+      },
+      {
+        "word": "-buru",
+        "s": 3.38,
+        "e": 3.54
+      },
+      {
+        "word": "tanda",
+        "s": 3.54,
+        "e": 3.84
+      },
+      {
+        "word": "tangan.",
+        "s": 3.84,
+        "e": 4.22
+      }
+    ]
+  },
+  "6-5-f2378c3f1228af89.wav": {
+    "cov": 0.9166666666666666,
+    "heard": "Jangan pernah menghentikan orang serakah yang sedang buru-buru tanda tangan. Kita...",
+    "words": [
+      {
+        "word": "Jangan",
+        "s": -0.1,
+        "e": 0.58
+      },
+      {
+        "word": "pernah",
+        "s": 0.58,
+        "e": 0.84
+      },
+      {
+        "word": "menghentikan",
+        "s": 0.84,
+        "e": 1.44
+      },
+      {
+        "word": "orang",
+        "s": 1.44,
+        "e": 1.7
+      },
+      {
+        "word": "serakah",
+        "s": 1.7,
+        "e": 2.14
+      },
+      {
+        "word": "yang",
+        "s": 2.14,
+        "e": 2.8
+      },
+      {
+        "word": "sedang",
+        "s": 2.8,
+        "e": 3.12
+      },
+      {
+        "word": "buru",
+        "s": 3.12,
+        "e": 3.38
+      },
+      {
+        "word": "-buru",
+        "s": 3.38,
+        "e": 3.6
+      },
+      {
+        "word": "tanda",
+        "s": 3.6,
+        "e": 3.84
+      },
+      {
+        "word": "tangan.",
+        "s": 3.84,
+        "e": 4.3
+      },
+      {
+        "word": "Kita...",
+        "s": 4.86,
+        "e": 5.5
+      }
+    ]
+  },
+  "6-6-a2b07e1f7b906645.wav": {
+    "cov": 1.0,
+    "heard": "Jangan pernah menghentikan orang serakah yang sedang buru-buru tanda tangan.",
+    "words": [
+      {
+        "word": "Jangan",
+        "s": -0.1,
+        "e": 0.36
+      },
+      {
+        "word": "pernah",
+        "s": 0.36,
+        "e": 0.66
+      },
+      {
+        "word": "menghentikan",
+        "s": 0.66,
+        "e": 1.28
+      },
+      {
+        "word": "orang",
+        "s": 1.28,
+        "e": 1.52
+      },
+      {
+        "word": "serakah",
+        "s": 1.52,
+        "e": 2.02
+      },
+      {
+        "word": "yang",
+        "s": 2.02,
+        "e": 2.62
+      },
+      {
+        "word": "sedang",
+        "s": 2.62,
+        "e": 2.96
+      },
+      {
+        "word": "buru",
+        "s": 2.96,
+        "e": 3.24
+      },
+      {
+        "word": "-buru",
+        "s": 3.24,
+        "e": 3.46
+      },
+      {
+        "word": "tanda",
+        "s": 3.46,
+        "e": 3.78
+      },
+      {
+        "word": "tangan.",
+        "s": 3.78,
+        "e": 4.18
+      }
+    ]
+  },
+  "4-7-643be6a2c3bbe435.wav": {
+    "cov": 1.0,
+    "heard": "Om kamu nuduh saya nyuri onderdil remmar. Padahal malam ayahmu kena serangan jantung. Saya balik ke garasi jam 11 buat ambil kunci Inggris.",
+    "words": [
+      {
+        "word": "Om",
+        "s": -0.1,
+        "e": 0.18
+      },
+      {
+        "word": "kamu",
+        "s": 0.18,
+        "e": 0.48
+      },
+      {
+        "word": "nuduh",
+        "s": 0.48,
+        "e": 0.82
+      },
+      {
+        "word": "saya",
+        "s": 0.82,
+        "e": 1.02
+      },
+      {
+        "word": "nyuri",
+        "s": 1.02,
+        "e": 1.3
+      },
+      {
+        "word": "onderdil",
+        "s": 1.3,
+        "e": 1.78
+      },
+      {
+        "word": "remmar.",
+        "s": 1.78,
+        "e": 2.3
+      },
+      {
+        "word": "Padahal",
+        "s": 2.7,
+        "e": 3.3
+      },
+      {
+        "word": "malam",
+        "s": 3.3,
+        "e": 3.6
+      },
+      {
+        "word": "ayahmu",
+        "s": 3.6,
+        "e": 4.0
+      },
+      {
+        "word": "kena",
+        "s": 4.0,
+        "e": 4.2
+      },
+      {
+        "word": "serangan",
+        "s": 4.2,
+        "e": 4.5
+      },
+      {
+        "word": "jantung.",
+        "s": 4.5,
+        "e": 5.02
+      },
+      {
+        "word": "Saya",
+        "s": 5.24,
+        "e": 5.64
+      },
+      {
+        "word": "balik",
+        "s": 5.64,
+        "e": 5.92
+      },
+      {
+        "word": "ke",
+        "s": 5.92,
+        "e": 6.02
+      },
+      {
+        "word": "garasi",
+        "s": 6.02,
+        "e": 6.36
+      },
+      {
+        "word": "jam",
+        "s": 6.36,
+        "e": 6.56
+      },
+      {
+        "word": "11",
+        "s": 6.56,
+        "e": 6.84
+      },
+      {
+        "word": "buat",
+        "s": 6.84,
+        "e": 7.22
+      },
+      {
+        "word": "ambil",
+        "s": 7.22,
+        "e": 7.58
+      },
+      {
+        "word": "kunci",
+        "s": 7.58,
+        "e": 7.88
+      },
+      {
+        "word": "Inggris.",
+        "s": 7.88,
+        "e": 8.34
+      }
+    ]
+  },
+  "4-8-6a36dac8dbec2e89.wav": {
+    "cov": 0.9166666666666666,
+    "heard": "Om kamu nuduh saya nyuri onderdil remar. Padahal malam ayahmu kena serangan jantung. Saya balik ke garasi jam 11 buat ambil kunci Inggris.",
+    "words": [
+      {
+        "word": "Om",
+        "s": -0.1,
+        "e": 0.16
+      },
+      {
+        "word": "kamu",
+        "s": 0.16,
+        "e": 0.38
+      },
+      {
+        "word": "nuduh",
+        "s": 0.38,
+        "e": 0.64
+      },
+      {
+        "word": "saya",
+        "s": 0.64,
+        "e": 0.84
+      },
+      {
+        "word": "nyuri",
+        "s": 0.84,
+        "e": 1.08
+      },
+      {
+        "word": "onderdil",
+        "s": 1.08,
+        "e": 1.5
+      },
+      {
+        "word": "remar.",
+        "s": 1.5,
+        "e": 1.92
+      },
+      {
+        "word": "Padahal",
+        "s": 3.14,
+        "e": 3.68
+      },
+      {
+        "word": "malam",
+        "s": 3.68,
+        "e": 3.92
+      },
+      {
+        "word": "ayahmu",
+        "s": 3.92,
+        "e": 4.22
+      },
+      {
+        "word": "kena",
+        "s": 4.22,
+        "e": 4.44
+      },
+      {
+        "word": "serangan",
+        "s": 4.44,
+        "e": 4.7
+      },
+      {
+        "word": "jantung.",
+        "s": 4.7,
+        "e": 5.18
+      },
+      {
+        "word": "Saya",
+        "s": 5.5,
+        "e": 5.94
+      },
+      {
+        "word": "balik",
+        "s": 5.94,
+        "e": 6.2
+      },
+      {
+        "word": "ke",
+        "s": 6.2,
+        "e": 6.28
+      },
+      {
+        "word": "garasi",
+        "s": 6.28,
+        "e": 6.56
+      },
+      {
+        "word": "jam",
+        "s": 6.56,
+        "e": 6.76
+      },
+      {
+        "word": "11",
+        "s": 6.76,
+        "e": 7.04
+      },
+      {
+        "word": "buat",
+        "s": 7.04,
+        "e": 7.42
+      },
+      {
+        "word": "ambil",
+        "s": 7.42,
+        "e": 7.76
+      },
+      {
+        "word": "kunci",
+        "s": 7.76,
+        "e": 8.02
+      },
+      {
+        "word": "Inggris.",
+        "s": 8.02,
+        "e": 8.48
+      }
+    ]
+  },
+  "4-9-09c0674e3571b191.wav": {
+    "cov": 0.8846153846153846,
+    "heard": "Om kamu nuduh saya nyuri on the deal rem, Mar. Padahal malam ayahmu kena serangan jantung. Saya balik ke garasi jam 11 buat ambil kunci Inggris.",
+    "words": [
+      {
+        "word": "Om",
+        "s": -0.1,
+        "e": 0.18
+      },
+      {
+        "word": "kamu",
+        "s": 0.18,
+        "e": 0.46
+      },
+      {
+        "word": "nuduh",
+        "s": 0.46,
+        "e": 0.76
+      },
+      {
+        "word": "saya",
+        "s": 0.76,
+        "e": 0.98
+      },
+      {
+        "word": "nyuri",
+        "s": 0.98,
+        "e": 1.26
+      },
+      {
+        "word": "on",
+        "s": 1.26,
+        "e": 1.46
+      },
+      {
+        "word": "the",
+        "s": 1.46,
+        "e": 1.52
+      },
+      {
+        "word": "deal",
+        "s": 1.52,
+        "e": 1.7
+      },
+      {
+        "word": "rem,",
+        "s": 1.7,
+        "e": 1.94
+      },
+      {
+        "word": "Mar.",
+        "s": 2.38,
+        "e": 2.62
+      },
+      {
+        "word": "Padahal",
+        "s": 3.44,
+        "e": 4.02
+      },
+      {
+        "word": "malam",
+        "s": 4.02,
+        "e": 4.3
+      },
+      {
+        "word": "ayahmu",
+        "s": 4.3,
+        "e": 4.72
+      },
+      {
+        "word": "kena",
+        "s": 4.72,
+        "e": 4.98
+      },
+      {
+        "word": "serangan",
+        "s": 4.98,
+        "e": 5.3
+      },
+      {
+        "word": "jantung.",
+        "s": 5.3,
+        "e": 5.8
+      },
+      {
+        "word": "Saya",
+        "s": 6.42,
+        "e": 7.0
+      },
+      {
+        "word": "balik",
+        "s": 7.0,
+        "e": 7.3
+      },
+      {
+        "word": "ke",
+        "s": 7.3,
+        "e": 7.38
+      },
+      {
+        "word": "garasi",
+        "s": 7.38,
+        "e": 7.7
+      },
+      {
+        "word": "jam",
+        "s": 7.7,
+        "e": 7.92
+      },
+      {
+        "word": "11",
+        "s": 7.92,
+        "e": 8.2
+      },
+      {
+        "word": "buat",
+        "s": 8.2,
+        "e": 8.54
+      },
+      {
+        "word": "ambil",
+        "s": 8.54,
+        "e": 8.88
+      },
+      {
+        "word": "kunci",
+        "s": 8.88,
+        "e": 9.2
+      },
+      {
+        "word": "Inggris.",
+        "s": 9.2,
+        "e": 9.64
+      }
+    ]
+  }
+}

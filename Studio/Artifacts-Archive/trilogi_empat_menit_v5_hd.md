@@ -22,7 +22,7 @@
 ![Contact Sheet E03 — Yang Mulai Duluan (Full-HD 4x MSAA)](/Users/gung/.gemini/antigravity/brain/44324ede-ab0e-4b18-8a14-ec50abb4e5d5/contact_sheet_trilogi_v5_e03.png)
 ````
 
-## Berkas Final Siap Kirim (`[REDACTED-PHONE]`)
+## Berkas Final Siap Kirim (`082147067136`)
 
 Semua file final sudah disalin ke folder pengiriman [Kirim-Ke-HP-Uji-Pasar](file:///Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Kirim-Ke-HP-Uji-Pasar):
 

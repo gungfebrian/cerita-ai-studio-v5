@@ -1,0 +1,208 @@
+{
+  "episode": "SB01_P02_Sarapan_Dari_Pengkhianat",
+  "series_dir": "Serial-Section-B/01-Tanda-Tangan-Hari-Jumat",
+  "choreography_bible": "Serial-Section-B/01-Tanda-Tangan-Hari-Jumat/CHOREOGRAPHY-BIBLE-SB01.md",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "target_duration_sec": 72.0,
+  "total_frames": 1728,
+  "workflow_version": "V5_MultiShot_AntiLeak",
+  "stage_sets": ["SET_E_MiniFuneralFlashback", "SET_C1_MotherDiningTable", "SET_C2_NotaryOffice", "SET_D_HendraWorkshop"],
+  "mandatory_mesh_hides": ["Protagonist_A_Backpack", "Protagonist_B_Backpack", "Protagonist_B_Cap"],
+  "audio_contract": {
+    "target_lufs": -15.0,
+    "max_true_peak_mp4_dbtp": -1.5,
+    "whisper_min_coverage": 0.85,
+    "narration_lipsync_rule": "Mouth MUST stay closed (0.12) on all Narator lines (L01, L03, L05, L06, L07, L09, L12).",
+    "active_mouth_lines": {
+      "L02": "bagas",
+      "L04": "damar",
+      "L08": "damar",
+      "L10": "hendra",
+      "L11": "hendra"
+    },
+    "vacuum_silence_drops_sec": [56.80]
+  },
+  "shots": [
+    {
+      "id": "Sh01",
+      "script": "Blender/shots/render_sh01.py",
+      "start_frame": 1,
+      "end_frame": 204,
+      "set": "SET_E_MiniFuneralFlashback_MATCHCUT_TO_SET_C1_MotherDiningTable",
+      "micro_header": "HARI PEMAKAMAN",
+      "micro_header_switch_at_frame": {"frame": 68, "text": "UMPAN PERTAMA"},
+      "lines": ["L01"],
+      "sub_cut_internal": "Frames 1-67 (0.0-2.8s): Rainy desaturated funeral at Wiryo's wet wooden grave marker—Bagas in black shirt gripping/patting Damar's left shoulder while fake-crying. Frame 68 MATCH-CUT on exact hand-on-shoulder geometry into bright Thursday morning dining room (polo shirt), camera then tilts/trucks down below table height Z=0.66m to reveal Bagas's left hand holding glowing chat screen 'Ayah' under the table!",
+      "camera": {
+        "preset": "preset_parallax_truck",
+        "pos_start": [-0.62, 0.25, 1.18],
+        "lateral_offset": [0.22, -0.05, -0.52],
+        "target": [0.08, 0.35, 0.62],
+        "lens_mm": 44.0,
+        "dof_fstop": 2.8,
+        "note": "Frames 1-67 lock at shoulder height Z=1.18m for funeral pat; from frame 68 match-cut in dining room, camera glides down to Z=0.66m peeking at Bagas's glowing phone under the table while porridge bowl sits above at Z=0.75m"
+      },
+      "blocking": {
+        "damar": {"loc": [0.0, -0.68, 0.0], "rot_z_deg": 0.0,   "nla_action": "Sit_Chair_Idle", "eyelids": [0.55, 0.55], "mouth": "closed"},
+        "bagas": {"loc": [0.0, 0.68, 0.0],  "rot_z_deg": 180.0, "nla_action": "Sit_Chair_Idle", "mouth": "closed"}
+      },
+      "props_xyz": {
+        "WiryoGraveMarker_Frames1to67": [0.0, 0.95, 0.0],
+        "PorridgeBowl_FromFrame68": [0.0, -0.15, 0.75],
+        "BagasUnderTablePhone": [0.16, 0.48, 0.58]
+      }
+    },
+    {
+      "id": "Sh02",
+      "script": "Blender/shots/render_sh02.py",
+      "start_frame": 193,
+      "end_frame": 432,
+      "set": "SET_C1_MotherDiningTable",
+      "micro_header": "PANCINGAN BAGAS",
+      "lines": ["L02", "L03"],
+      "camera": {
+        "preset": "preset_ots_reverse",
+        "pos": [-0.38, -1.15, 1.34],
+        "target": [0.0, 0.65, 1.24],
+        "lens_mm": 52.0
+      },
+      "blocking": {
+        "bagas": {"loc": [0.0, 0.68, 0.0],  "rot_z_deg": 180.0, "nla_action": "Sit_Chair_Idle", "overlay_action": "Interact", "mouth": "lipsync_L02_only"},
+        "damar": {"loc": [0.0, -0.68, 0.0], "rot_z_deg": 0.0,   "nla_action": "Sit_Chair_Idle", "mouth": "closed"}
+      }
+    },
+    {
+      "id": "Sh03",
+      "script": "Blender/shots/render_sh03.py",
+      "start_frame": 433,
+      "end_frame": 684,
+      "set": "SET_C1_MotherDiningTable",
+      "micro_header": "AKTING PASRAH",
+      "lines": ["L04", "L05"],
+      "sub_cut_internal": "Frames 433-575: reverse OTS on Damar feigning defeat (eyelids 0.52); Frames 576-684: macro insert on Bagas's thumb typing 'Aman, bukti kosong' under table.",
+      "camera": {
+        "preset": "preset_deadpan_breathing",
+        "pos": [0.36, 1.12, 1.32],
+        "target": [0.0, -0.65, 1.22],
+        "push_in_m": 0.12,
+        "lens_mm": 54.0
+      },
+      "blocking": {
+        "damar": {"loc": [0.0, -0.68, 0.0], "rot_z_deg": 0.0, "nla_action": "Sit_Chair_Idle", "eyelids": [0.52, 0.52], "mouth": "lipsync_L04_only"},
+        "bagas": {"loc": [0.0, 0.68, 0.0],  "rot_z_deg": 180.0, "nla_action": "Use_Item", "mouth": "closed"}
+      }
+    },
+    {
+      "id": "Sh04",
+      "script": "Blender/shots/render_sh04.py",
+      "start_frame": 685,
+      "end_frame": 912,
+      "set": "SET_C2_NotaryOffice",
+      "micro_header": "DUA MAP",
+      "lines": ["L06", "L07"],
+      "camera": {
+        "preset": "preset_parallax_truck",
+        "pos_start": [-0.55, 0.95, 1.28],
+        "lateral_offset": [0.24, 0.0, 0.0],
+        "target": [0.0, -0.10, 0.82],
+        "lens_mm": 42.0,
+        "dof_fstop": 2.8
+      },
+      "blocking": {
+        "damar": {"loc": [0.0, -0.75, 0.0], "rot_z_deg": 0.0, "nla_action": "Sit_Chair_Idle", "eyelids": [0.78, 0.78], "mouth": "closed"}
+      },
+      "props_xyz": {
+        "BlueFolder_Peace": [-0.22, -0.10, 0.75],
+        "RedFolder_Trap_Chekhov5": [0.22, -0.10, 0.75]
+      }
+    },
+    {
+      "id": "Sh05",
+      "script": "Blender/shots/render_sh05.py",
+      "start_frame": 913,
+      "end_frame": 1104,
+      "set": "SET_C2_NotaryOffice",
+      "micro_header": "PASAL 18 CV",
+      "lines": ["L08"],
+      "camera": {
+        "preset": "preset_snap_crash_zoom",
+        "pos_start": [0.42, 0.95, 1.34],
+        "pos_end": [0.18, 0.35, 1.28],
+        "target": [0.0, -0.72, 1.25],
+        "lens_start": 44.0,
+        "lens_end": 68.0,
+        "dutch_deg": -2.0
+      },
+      "blocking": {
+        "damar": {"loc": [0.0, -0.75, 0.0], "rot_z_deg": 0.0, "nla_action": "Sit_Chair_Idle", "eyelids": [0.64, 0.64], "mouth": "lipsync_L08"}
+      }
+    },
+    {
+      "id": "Sh06",
+      "script": "Blender/shots/render_sh06.py",
+      "start_frame": 1105,
+      "end_frame": 1344,
+      "set": "SET_D_HendraWorkshop",
+      "micro_header": "DIPECAT SEPIHAK",
+      "lines": ["L09", "L10"],
+      "camera": {
+        "preset": "preset_epic_low_angle",
+        "pos_start": [0.85, -1.85, 0.95],
+        "pos_end": [0.62, -1.45, 1.05],
+        "target_start": [-0.20, 0.35, 1.42],
+        "target_end": [-0.28, 0.35, 1.52],
+        "lens_mm": 32.0,
+        "dutch_deg": -4.0
+      },
+      "blocking": {
+        "hendra": {"loc": [-0.30, 0.35, 0.0], "rot_z_deg": 165.0, "nla_action": "Interact", "mouth": "lipsync_L10_only"},
+        "damar":  {"loc": [0.28, -0.65, 0.0], "rot_z_deg": -15.0, "nla_action": "Idle_A", "eyelids": [0.82, 0.82], "mouth": "closed"}
+      },
+      "props_xyz": {
+        "RedToolbox": [0.0, 0.85, 0.83]
+      }
+    },
+    {
+      "id": "Sh07",
+      "script": "Blender/shots/render_sh07.py",
+      "start_frame": 1345,
+      "end_frame": 1560,
+      "set": "SET_D_HendraWorkshop",
+      "micro_header": "MALAM BAPAK WAFAT",
+      "lines": ["L11"],
+      "camera": {
+        "preset": "preset_snap_crash_zoom",
+        "pos_start": [0.20, -0.95, 1.58],
+        "pos_end": [-0.05, -0.35, 1.60],
+        "target": [-0.30, 0.35, 1.60],
+        "lens_start": 42.0,
+        "lens_end": 74.0,
+        "dutch_deg": -3.5
+      },
+      "blocking": {
+        "hendra": {"loc": [-0.30, 0.35, 0.0], "rot_z_deg": 165.0, "nla_action": "Idle_A", "eyelids": [0.95, 0.95], "mouth": "lipsync_L11"}
+      }
+    },
+    {
+      "id": "Sh08",
+      "script": "Blender/shots/render_sh08.py",
+      "start_frame": 1561,
+      "end_frame": 1728,
+      "set": "SET_D_HendraWorkshop",
+      "micro_header": "BERSAMBUNG",
+      "lines": ["L12"],
+      "camera": {
+        "preset": "preset_deadpan_breathing",
+        "pos": [-0.15, 0.15, 1.62],
+        "target": [0.28, -0.65, 1.60],
+        "push_in_m": 0.10,
+        "lens_mm": 65.0
+      },
+      "blocking": {
+        "damar": {"loc": [0.28, -0.65, 0.0], "rot_z_deg": -15.0, "nla_action": "Idle_A", "eyelids": [0.68, 0.68], "mouth": "closed"}
+      }
+    }
+  ]
+}

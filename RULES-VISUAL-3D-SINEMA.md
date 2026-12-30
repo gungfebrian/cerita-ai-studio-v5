@@ -120,14 +120,23 @@ Semua shot 3D Blender WAJIB memakai modul [`Studio/Alat/camera_rig_cinema.py`](S
 
 ---
 
-## 9. Zero Double-Lip Bug & 10-Character Master Rig Vault (Standar V5.1)
-**Sumber Kebenaran:** [`Studio/Master-Rigs/character_registry.json`](Studio/Master-Rigs/character_registry.json) & [`Studio/Alat/build_master_rigs.py`](Studio/Alat/build_master_rigs.py).
+## 9. Unified Single Animated Mouth (Hapus Bibir Sculpture Kaku) & 10-Character Master Rig Vault (Standar V6)
+**Sumber Kebenaran:** [`Studio/Master-Rigs/character_registry.json`](Studio/Master-Rigs/character_registry.json) & [`Studio/Engine-V6-Lab/`](Studio/Engine-V6-Lab/).
 
-### A. Aturan Mutlak Zero Double-Lip Bug (Anti-2-Bibir Bertumpuk)
-1. **Tokoh 0% Dialog Mulut (Narasi / Monolog Batin):** Mesh kepala KayKit (`Protagonist_A/B`) sudah memiliki pahatan bibir asli. Tokoh yang tidak berdialog lewat mulut dalam satu episode **DILARANG** dipasangi `attach_lipsync_mouth` (`c.ctrl = None`).
-2. **Tokoh Berdialog (`set_master_mouth`):** Saat diam (`mouth_open <= 0.025`), seluruh mesh anak mulut tempelan (`LipRim`, `Cavity`, `Tongue`, `Teeth`) **WAJIB** di-set `hide_render = True` dan `hide_viewport = True` (di-bake per frame) agar wajah tampil bersih dengan pahatan bibir asli.
-3. **Material `LipRim` Alami:** Saat berbicara (`mouth_open > 0.025`), warna `LipRim` wajib mengikuti warna kulit gelap natural (`skin_color * 0.64`, `roughness = 0.82`) — **dilarang** warna pink terang atau putih plastik.
+### A. Aturan Mutlak 1 Mulut Tunggal (HAPUS TOTAL Bibir Sculpture Kaku Bawaan GLB!)
+1. **Ratakan 100% Bibir Sculpture Bawaan KayKit:** Mesh kepala bawaan `Protagonist_A/B.glb` memiliki pahatan (sculpture) lekuk senyum miring kaku yang tidak bisa bergerak — membuat tokoh tampak selalu nyengir saat sedih/tegang dan meninggalkan bekas garis ganda di pipi saat mulut bicara dipasang. **WAJIB ratakan (*Laplacian smooth / surface projection* + *recalculate normals*) area mulut depan mesh `Head` (`1.30 < z < 1.49, y < -0.34, |x| < 0.23`) sampai kulit wajah 100% mulus seperti kulit pipi!**
+2. **Pakai HANYA 1 Mulut Animasi Flat/Stylized untuk Diam maupun Bicara:**
+   - **Saat Diam (`v <= 0.025`, narasi / monolog batin):** Mulut animasi **TETAP TAMPIL** sebagai **1 garis bibir flat/matte bersih yang tertutup rapat** (rongga dalam/gigi/lidah tertutup rapat tidak terlihat, tanpa kilap plastik, dan garis bibirnya bisa melengkung ekspresif mengikuti emosi `Neutral`, `Grief/Sad`, `Anger`, `Resolve`, atau `Smirk`!).
+   - **Saat Bicara (`v > 0.025`):** Mulut yang sama membuka mulus mengikuti penutupan konsonan `B/M/P` + `spectral_visemes` (`wide` vs `narrow`), memperlihatkan rongga gelap, gigi atas rapi, dan lidah — tanpa pernah berganti-ganti antara 2 bibir berbeda!
+3. **Material Bibir Matte Natural:** Warna garis/tepi bibir mengikuti `skin_color * 0.58` (`roughness = 0.85`, `specular = 0.15`) — **dilarang** warna pink terang atau putih plastik.
 4. **Sembunyikan Mesh Bawaan Non-Drama:** `Protagonist_A_Backpack`, `Protagonist_B_Backpack`, dan `Protagonist_B_Cap` wajib `hide_render = True` pada seluruh tokoh drama perkotaan.
+
+### A.1 Lengan, tangan dan ekspresi netral V6 · 30 Desember 2026
+
+- Pilih panjang lengan per kostum dan pertahankan antarpotongan. Dalam benchmark, Damar memakai kemeja lengan panjang (`sleeve="long"`) dan Bagas lengan pendek (`sleeve="short"`). Kain panjang mengikuti siku hingga pergelangan. Pada lengan pendek, kulit tersambung dari ujung kain sampai telapak. Hindari manset lepas yang terlihat seperti gelang. Aksesori cerita seperti jam Om Aris tetap mengikuti desain tokoh.
+- Pertahankan tiga jari chibi beruas dan satu ibu jari. Periksa tampak depan dan samping saat tangan turun, siku menekuk, menggenggam dan melepas.
+- Wajah netral memakai satu garis dengan kelengkungan dasar `0.0` dan kedua ujung sejajar. Utamakan tatapan, kelopak dan alis untuk menyampaikan reaksi. Lengkungkan mulut sesuai emosi yang diarahkan. Saat narasi, mulut tertutup tetap boleh berekspresi. Periksa dengan mematikan audio.
+- [Perbandingan lengan pada rig Damar](Studio/Engine-V6-Lab/Output/QC/sleeves/Damar-Lengan-V6.png) · [Hasil uji gerak](Studio/Engine-V6-Lab/Output/QC/sleeves/validation.json). Eksperimen busana di folder QC perlu persetujuan sebelum dipakai di episode.
 
 ### B. Pustaka 10 Master Rig Permanen (`Studio/Master-Rigs/`)
 Semua skrip shot wajib menautkan karakter lewat `link_master_character()` (`Library Linking` + `override_hierarchy_create`) agar konsisten 100% lintas episode:

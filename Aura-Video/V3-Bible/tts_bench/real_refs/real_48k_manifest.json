@@ -1,0 +1,74 @@
+[
+  {
+    "idx": 0,
+    "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Aura-Video/V3-Bible/tts_bench/real_refs/real_id_00.wav",
+    "native_sr": 48000,
+    "dur": 5.88,
+    "rms": 0.1232,
+    "path": "/home/cluster-dgxa100/slp01/.cache/huggingface/datasets/down",
+    "text": "Sejauh yang saya tahu, desas-desus itu tidak benar."
+  },
+  {
+    "idx": 1,
+    "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Aura-Video/V3-Bible/tts_bench/real_refs/real_id_01.wav",
+    "native_sr": 48000,
+    "dur": 5.14,
+    "rms": 0.1321,
+    "path": "/home/cluster-dgxa100/slp01/.cache/huggingface/datasets/down",
+    "text": "Kemarin siang saya pergi ke kedai kopi bersama dengan Pak Kimura."
+  },
+  {
+    "idx": 2,
+    "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Aura-Video/V3-Bible/tts_bench/real_refs/real_id_02.wav",
+    "native_sr": 48000,
+    "dur": 6.34,
+    "rms": 0.1209,
+    "path": "/home/cluster-dgxa100/slp01/.cache/huggingface/datasets/down",
+    "text": "Misalnya seorang pembunuh yang sengaja tidak mau bertobat kemungkinan besar akan dihukum mati."
+  },
+  {
+    "idx": 3,
+    "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Aura-Video/V3-Bible/tts_bench/real_refs/real_id_03.wav",
+    "native_sr": 48000,
+    "dur": 5.47,
+    "rms": 0.0656,
+    "path": "/home/cluster-dgxa100/slp01/.cache/huggingface/datasets/down",
+    "text": "Desa itu terletak di atas tepi sungai kiri sungai Rhone."
+  },
+  {
+    "idx": 4,
+    "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Aura-Video/V3-Bible/tts_bench/real_refs/real_id_04.wav",
+    "native_sr": 48000,
+    "dur": 7.31,
+    "rms": 0.0285,
+    "path": "/home/cluster-dgxa100/slp01/.cache/huggingface/datasets/down",
+    "text": "Banyak hal yang bisa diambil alih, namun kebanyakan agensi pengambil alih fokus pada pengambilalihan otomotif."
+  },
+  {
+    "idx": 5,
+    "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Aura-Video/V3-Bible/tts_bench/real_refs/real_id_05.wav",
+    "native_sr": 48000,
+    "dur": 5.33,
+    "rms": 0.0951,
+    "path": "/home/cluster-dgxa100/slp01/.cache/huggingface/datasets/down",
+    "text": "Pak guru menyerahkan salinan koran kepada muridnya."
+  },
+  {
+    "idx": 6,
+    "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Aura-Video/V3-Bible/tts_bench/real_refs/real_id_06.wav",
+    "native_sr": 48000,
+    "dur": 5.8,
+    "rms": 0.1163,
+    "path": "/home/cluster-dgxa100/slp01/.cache/huggingface/datasets/down",
+    "text": "Dan semua kecuali satu lagu di sini memberi gitar peran utama."
+  },
+  {
+    "idx": 7,
+    "file": "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Aura-Video/V3-Bible/tts_bench/real_refs/real_id_07.wav",
+    "native_sr": 48000,
+    "dur": 7.74,
+    "rms": 0.1028,
+    "path": "/home/cluster-dgxa100/slp01/.cache/huggingface/datasets/down",
+    "text": "Orang-orang ingin menyalahkan kenaikan harga pada pedagang yang mengambil untung dalam kebingungan pergantian."
+  }
+]

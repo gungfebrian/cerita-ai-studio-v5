@@ -1,0 +1,112 @@
+{
+ "episode": "SB01_P02_Sarapan_Dari_Pengkhianat",
+ "fps": 24,
+ "width": 1080,
+ "height": 1920,
+ "shots": [
+  {
+   "id": "Sh01",
+   "script": "shots/render_sh01.py",
+   "start_frame": 1,
+   "end_frame": 187,
+   "hash_inputs": [
+    "../../Part-01/Blender/sb01_core.py",
+    "../../Part-01/Blender/sb01_set.py",
+    "set_p02.py",
+    "../Audio/lipsync_p02.csv",
+    "../Audio/timeline_p02.json"
+   ]
+  },
+  {
+   "id": "Sh02",
+   "script": "shots/render_sh02.py",
+   "start_frame": 188,
+   "end_frame": 465,
+   "hash_inputs": [
+    "../../Part-01/Blender/sb01_core.py",
+    "../../Part-01/Blender/sb01_set.py",
+    "set_p02.py",
+    "../Audio/lipsync_p02.csv",
+    "../Audio/timeline_p02.json"
+   ]
+  },
+  {
+   "id": "Sh03",
+   "script": "shots/render_sh03.py",
+   "start_frame": 466,
+   "end_frame": 773,
+   "hash_inputs": [
+    "../../Part-01/Blender/sb01_core.py",
+    "../../Part-01/Blender/sb01_set.py",
+    "set_p02.py",
+    "../Audio/lipsync_p02.csv",
+    "../Audio/timeline_p02.json"
+   ]
+  },
+  {
+   "id": "Sh04",
+   "script": "shots/render_sh04.py",
+   "start_frame": 774,
+   "end_frame": 1113,
+   "hash_inputs": [
+    "../../Part-01/Blender/sb01_core.py",
+    "../../Part-01/Blender/sb01_set.py",
+    "set_p02.py",
+    "../Audio/lipsync_p02.csv",
+    "../Audio/timeline_p02.json"
+   ]
+  },
+  {
+   "id": "Sh05",
+   "script": "shots/render_sh05.py",
+   "start_frame": 1114,
+   "end_frame": 1324,
+   "hash_inputs": [
+    "../../Part-01/Blender/sb01_core.py",
+    "../../Part-01/Blender/sb01_set.py",
+    "set_p02.py",
+    "../Audio/lipsync_p02.csv",
+    "../Audio/timeline_p02.json"
+   ]
+  },
+  {
+   "id": "Sh06",
+   "script": "shots/render_sh06.py",
+   "start_frame": 1325,
+   "end_frame": 1669,
+   "hash_inputs": [
+    "../../Part-01/Blender/sb01_core.py",
+    "../../Part-01/Blender/sb01_set.py",
+    "set_p02.py",
+    "../Audio/lipsync_p02.csv",
+    "../Audio/timeline_p02.json"
+   ]
+  },
+  {
+   "id": "Sh07",
+   "script": "shots/render_sh07.py",
+   "start_frame": 1670,
+   "end_frame": 1857,
+   "hash_inputs": [
+    "../../Part-01/Blender/sb01_core.py",
+    "../../Part-01/Blender/sb01_set.py",
+    "set_p02.py",
+    "../Audio/lipsync_p02.csv",
+    "../Audio/timeline_p02.json"
+   ]
+  },
+  {
+   "id": "Sh08",
+   "script": "shots/render_sh08.py",
+   "start_frame": 1858,
+   "end_frame": 2031,
+   "hash_inputs": [
+    "../../Part-01/Blender/sb01_core.py",
+    "../../Part-01/Blender/sb01_set.py",
+    "set_p02.py",
+    "../Audio/lipsync_p02.csv",
+    "../Audio/timeline_p02.json"
+   ]
+  }
+ ]
+}

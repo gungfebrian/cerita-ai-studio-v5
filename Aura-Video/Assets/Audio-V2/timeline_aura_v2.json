@@ -1,0 +1,182 @@
+{
+  "title": "ASEP: JAM TIDUR SUCI",
+  "fps": 24,
+  "bpm": 124.0,
+  "total_duration": 55.814,
+  "total_frames_24fps": 1340,
+  "beats": {
+    "hook_end": 6.331,
+    "ufo_in": 6.331,
+    "laser": 16.696,
+    "swat": 17.146,
+    "sil1_start": 18.496,
+    "sil1_end": 20.814,
+    "blackhole": 23.243,
+    "one_eye": 28.561,
+    "sandal_plug": 29.411,
+    "sil2_start": 30.661,
+    "sil2_end": 33.833,
+    "time_freeze": 37.062,
+    "asep_situp": 43.81,
+    "sil3_start": 46.368,
+    "snap": 47.088,
+    "prismatic_end": 50.538,
+    "radio": 50.788,
+    "loop_bridge": 54.285,
+    "loop_end": 55.814
+  },
+  "lines": [
+    {
+      "id": "C01",
+      "speaker": "narator_vo",
+      "start": 0.22,
+      "end": 2.541,
+      "pan": 0.0,
+      "sub": "Di atap ini, jangan pernah\nganggu tidurnya Asep."
+    },
+    {
+      "id": "C02",
+      "speaker": "narator_vo",
+      "start": 2.841,
+      "end": 5.881,
+      "pan": 0.0,
+      "sub": "Malam ini, tiga bencana\nluar angkasa nekat nyoba."
+    },
+    {
+      "id": "C03",
+      "speaker": "alien_cmd",
+      "start": 6.681,
+      "end": 9.151,
+      "pan": 0.08,
+      "sub": "\"MAKHLUK BUMI!\nMENYERAH ATAU LENYAP!\""
+    },
+    {
+      "id": "C04",
+      "speaker": "dedi",
+      "start": 9.371,
+      "end": 12.303,
+      "pan": -0.14,
+      "sub": "\"Woi, Bang Alien!\nMending mundur deh.\""
+    },
+    {
+      "id": "C05",
+      "speaker": "alien_cmd",
+      "start": 12.503,
+      "end": 14.473,
+      "pan": 0.08,
+      "sub": "\"Kalian takut sama\nlaser kami?\""
+    },
+    {
+      "id": "C06",
+      "speaker": "dedi",
+      "start": 14.653,
+      "end": 16.346,
+      "pan": -0.14,
+      "sub": "\"Bukan.\nGua kasihan sama kapal lu.\""
+    },
+    {
+      "id": "C07",
+      "speaker": "asep",
+      "start": 18.746,
+      "end": 20.594,
+      "pan": 0.0,
+      "sub": "\"Nyamuk zaman sekarang\ngede amat.\""
+    },
+    {
+      "id": "C08",
+      "speaker": "narator_vo",
+      "start": 21.064,
+      "end": 22.633,
+      "pan": 0.0,
+      "sub": "Matanya aja belum kebuka."
+    },
+    {
+      "id": "C09",
+      "speaker": "narator_vo",
+      "start": 22.893,
+      "end": 25.257,
+      "pan": 0.0,
+      "sub": "Eh, langit langsung robek\njadi lubang hitam."
+    },
+    {
+      "id": "C10",
+      "speaker": "dedi",
+      "start": 25.607,
+      "end": 28.211,
+      "pan": -0.16,
+      "sub": "\"ASEP! Meteor jatuh!\nAtap mau kesedot!\""
+    },
+    {
+      "id": "C11",
+      "speaker": "asep",
+      "start": 30.881,
+      "end": 32.195,
+      "pan": 0.0,
+      "sub": "\"Tutup pintunya.\""
+    },
+    {
+      "id": "C12",
+      "speaker": "asep",
+      "start": 32.555,
+      "end": 33.613,
+      "pan": 0.0,
+      "sub": "\"Masuk angin.\""
+    },
+    {
+      "id": "C13",
+      "speaker": "narator_vo",
+      "start": 34.083,
+      "end": 36.532,
+      "pan": 0.0,
+      "sub": "Cuma modal sandal,\nlubang hitam langsung ketutup."
+    },
+    {
+      "id": "C14",
+      "speaker": "narator_vo",
+      "start": 36.812,
+      "end": 39.303,
+      "pan": 0.0,
+      "sub": "Seketika, seluruh waktu\nberhenti total."
+    },
+    {
+      "id": "C15",
+      "speaker": "titan_galaksi",
+      "start": 39.753,
+      "end": 43.53,
+      "pan": 0.0,
+      "sub": "\"DUNIA INI SELESAI\nMALAM INI.\""
+    },
+    {
+      "id": "C16",
+      "speaker": "narator_vo",
+      "start": 43.93,
+      "end": 46.188,
+      "pan": 0.0,
+      "sub": "Untuk pertama kalinya,\nAsep duduk."
+    },
+    {
+      "id": "C17",
+      "speaker": "alien_cmd",
+      "start": 50.788,
+      "end": 52.488,
+      "pan": 0.18,
+      "sub": "\"Salah titik koordinat, Bang.\""
+    },
+    {
+      "id": "C18",
+      "speaker": "alien_cmd",
+      "start": 52.768,
+      "end": 53.835,
+      "pan": 0.18,
+      "sub": "\"Lanjut tidur.\""
+    },
+    {
+      "id": "C19",
+      "speaker": "narator_vo",
+      "start": 54.285,
+      "end": 55.634,
+      "pan": 0.0,
+      "sub": "Dan itulah alasannya..."
+    }
+  ]
+}

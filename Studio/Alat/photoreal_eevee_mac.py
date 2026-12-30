@@ -1,29 +1,29 @@
 #!/usr/bin/env python3
 """
-CERITA-AI · CROSS-PLATFORM PHOTOREALISTIC RENDER ENGINE (NVIDIA RTX + MAC APPLE SILICON)
-Membaca otomatis `.env` di root repo dan pustaka aset CC0 `Studio/Assets-Photoreal/manifest.json`.
-Mendukung 2 mode otomatis dari `.env`:
-  1. `RENDER_ENGINE=BLENDER_EEVEE` -> Blender 5.3 EEVEE Raytracing + Fast GI (super cepat di RTX & Mac!)
-  2. `RENDER_ENGINE=CYCLES`        -> Cycles GPU (`OPTIX` untuk NVIDIA RTX / `METAL` untuk Mac) + Denoiser!
+CERITA-AI · MODUL PHOTOREALISTIC BLENDER 5.3.1 EEVEE RAYTRACING (MAC APPLE SILICON)
+Membaca otomatis `Cerita-AI/.env` dan pustaka aset CC0 `Studio/Assets-Photoreal/manifest.json`.
+Menjadikan Blender 5.3.1 `BLENDER_EEVEE` dengan Screen-Space Raytracing + Fast GI
+sebagai standar render foto-realistis cepat di Mac M5 tanpa butuh NVIDIA GPU.
 
-Nama modul tetap `photoreal_eevee_mac.py` (dengan alias `configure_render_engine`) agar 100% kompatibel
-dengan semua skrip lama maupun baru di Windows, Linux, dan macOS.
+Pemakaian di dalam skrip Blender (`bpy`):
+    import sys
+    sys.path.insert(0, "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Alat")
+    import photoreal_eevee_mac as pem
+
+    pem.configure_photoreal_eevee_mac(scene)
+    pem.load_hdri_world(scene, "spruit_sunrise", strength=1.15)
+    mat_road = pem.build_photoreal_pbr("Mat_WetAsphalt", "asphalt_02", uv_scale=4.0, wet_puddles=True)
+    fern_objs = pem.import_photoreal_model("fern_02", location=(1.2, 0.5, 0.0), scale=1.0)
 """
 from __future__ import annotations
 
 import json
 import os
-import platform
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
 STUDIO_ROOT = Path(__file__).resolve().parents[2]
 ENV_FILE = STUDIO_ROOT / ".env"
-
-
-def _resolve_repo_path(val: str) -> Path:
-    p = Path(val)
-    return p if p.is_absolute() else (STUDIO_ROOT / p).resolve()
 
 
 def load_studio_env(env_path: Path = ENV_FILE) -> Dict[str, str]:
@@ -36,13 +36,10 @@ def load_studio_env(env_path: Path = ENV_FILE) -> Dict[str, str]:
             k, v = line.split("=", 1)
             cfg[k.strip()] = v.strip().strip('"').strip("'")
     for k, v in os.environ.items():
-        if k in cfg or k.startswith(("RENDER_", "EEVEE_", "CYCLES_", "PHOTOREAL_", "AUDIO_", "RUNPOD_")):
+        if k in cfg or k.startswith(("RENDER_", "EEVEE_", "PHOTOREAL_", "AUDIO_", "RUNPOD_")):
             cfg[k] = v
-    cfg.setdefault("RENDER_ENGINE", "BLENDER_EEVEE")
-    cfg.setdefault("CYCLES_DEVICE", "METAL" if platform.system() == "Darwin" else "OPTIX")
-    cfg.setdefault("CYCLES_SAMPLES", "48")
-    cfg.setdefault("PHOTOREAL_ASSETS_DIR", "Studio/Assets-Photoreal")
-    cfg.setdefault("PHOTOREAL_MANIFEST", "Studio/Assets-Photoreal/manifest.json")
+    cfg.setdefault("PHOTOREAL_ASSETS_DIR", str(STUDIO_ROOT / "Studio" / "Assets-Photoreal"))
+    cfg.setdefault("PHOTOREAL_MANIFEST", str(Path(cfg["PHOTOREAL_ASSETS_DIR"]) / "manifest.json"))
     cfg.setdefault("EEVEE_USE_RAYTRACING", "1")
     cfg.setdefault("EEVEE_RAYTRACING_METHOD", "SCREEN")
     cfg.setdefault("EEVEE_RAYTRACING_RES_SCALE", "2")
@@ -59,84 +56,53 @@ def load_studio_env(env_path: Path = ENV_FILE) -> Dict[str, str]:
 
 def load_manifest(cfg: Optional[Dict[str, str]] = None) -> Tuple[Path, Dict]:
     cfg = cfg or load_studio_env()
-    assets_dir = _resolve_repo_path(cfg["PHOTOREAL_ASSETS_DIR"])
-    manifest_path = _resolve_repo_path(cfg["PHOTOREAL_MANIFEST"])
+    assets_dir = Path(cfg["PHOTOREAL_ASSETS_DIR"])
+    manifest_path = Path(cfg["PHOTOREAL_MANIFEST"])
     data = json.loads(manifest_path.read_text(encoding="utf-8"))
     return assets_dir, data
 
 
-def configure_render_engine(scene, cfg: Optional[Dict[str, str]] = None):
-    """Konfigurasi otomatis BLENDER_EEVEE (Raytracing) ATAU CYCLES (NVIDIA OptiX / Mac Metal) sesuai .env."""
-    import bpy
-
+def configure_photoreal_eevee_mac(scene, cfg: Optional[Dict[str, str]] = None):
+    """Mengaktifkan Blender 5.3.1 EEVEE Raytracing + Fast GI + output hemat SSD Mac."""
     cfg = cfg or load_studio_env()
-    engine = cfg["RENDER_ENGINE"].upper()
+    scene.render.engine = "BLENDER_EEVEE"
 
-    if engine == "CYCLES":
-        scene.render.engine = "CYCLES"
-        scene.cycles.device = "GPU"
-        scene.cycles.samples = int(cfg["CYCLES_SAMPLES"])
-        scene.cycles.use_adaptive_sampling = True
-        scene.cycles.adaptive_threshold = 0.03
-        scene.cycles.use_denoising = True
-        scene.cycles.max_bounces = 8
-        scene.cycles.diffuse_bounces = 4
-        scene.cycles.glossy_bounces = 4
-        scene.cycles.transparent_max_bounces = 8
+    ee = scene.eevee
+    ee.taa_render_samples = int(cfg["EEVEE_SAMPLES"])
+    ee.use_shadows = True
+    if hasattr(ee, "shadow_ray_count"):
+        ee.shadow_ray_count = int(cfg["EEVEE_SHADOW_RAY_COUNT"])
 
-        prefs = bpy.context.preferences.addons["cycles"].preferences
-        dev_type = cfg.get("CYCLES_DEVICE", "OPTIX").upper()
-        for cand in (dev_type, "CUDA", "METAL"):
-            try:
-                prefs.compute_device_type = cand
-                prefs.get_devices()
-                gpu_devs = [d for d in prefs.devices if d.type != "CPU"]
-                if gpu_devs:
-                    for d in prefs.devices:
-                        d.use = (d.type != "CPU")  # GPU-only agar CPU tidak menahan GPU!
-                    break
-            except Exception:
-                continue
-        if dev_type == "OPTIX":
-            try:
-                scene.cycles.denoiser = "OPTIX"
-            except Exception:
-                scene.cycles.denoiser = "OPENIMAGEDENOISE"
-        else:
-            scene.cycles.denoiser = "OPENIMAGEDENOISE"
-    else:
-        scene.render.engine = "BLENDER_EEVEE"
-        ee = scene.eevee
-        ee.taa_render_samples = int(cfg["EEVEE_SAMPLES"])
-        ee.use_shadows = True
-        if hasattr(ee, "shadow_ray_count"):
-            ee.shadow_ray_count = int(cfg["EEVEE_SHADOW_RAY_COUNT"])
-        use_rt = cfg["EEVEE_USE_RAYTRACING"] == "1"
-        if hasattr(ee, "use_raytracing"):
-            ee.use_raytracing = use_rt
-        if use_rt:
-            if hasattr(ee, "ray_tracing_method"):
-                ee.ray_tracing_method = cfg["EEVEE_RAYTRACING_METHOD"]
-            ro = getattr(ee, "ray_tracing_options", None)
-            if ro is not None:
-                ro.resolution_scale = str(cfg["EEVEE_RAYTRACING_RES_SCALE"])
-                ro.use_denoise = True
-                ro.denoise_spatial = True
-                ro.denoise_bilateral = True
-                ro.screen_trace_quality = 0.5
-                ro.trace_max_roughness = 0.55
-        if hasattr(ee, "use_fast_gi"):
-            ee.use_fast_gi = cfg["EEVEE_USE_FAST_GI"] == "1"
-            if ee.use_fast_gi:
-                ee.fast_gi_method = cfg["EEVEE_FAST_GI_METHOD"]
-                ee.fast_gi_resolution = str(cfg["EEVEE_RAYTRACING_RES_SCALE"])
+    # Blender 5.3.1 Native EEVEE Raytracing & Fast GI
+    use_rt = cfg["EEVEE_USE_RAYTRACING"] == "1"
+    if hasattr(ee, "use_raytracing"):
+        ee.use_raytracing = use_rt
+    if use_rt:
+        if hasattr(ee, "ray_tracing_method"):
+            ee.ray_tracing_method = cfg["EEVEE_RAYTRACING_METHOD"]
+        ro = getattr(ee, "ray_tracing_options", None)
+        if ro is not None:
+            ro.resolution_scale = str(cfg["EEVEE_RAYTRACING_RES_SCALE"])
+            ro.use_denoise = True
+            ro.denoise_spatial = True
+            ro.denoise_bilateral = True
+            ro.screen_trace_quality = 0.5
+            ro.trace_max_roughness = 0.55
 
+    if hasattr(ee, "use_fast_gi"):
+        ee.use_fast_gi = cfg["EEVEE_USE_FAST_GI"] == "1"
+        if ee.use_fast_gi:
+            ee.fast_gi_method = cfg["EEVEE_FAST_GI_METHOD"]
+            ee.fast_gi_resolution = str(cfg["EEVEE_RAYTRACING_RES_SCALE"])
+
+    # Motion Blur sinema
     scene.render.use_motion_blur = cfg["EEVEE_MOTION_BLUR"] == "1"
     if scene.render.use_motion_blur:
         scene.render.motion_blur_shutter = float(cfg["EEVEE_MOTION_BLUR_SHUTTER"])
         if hasattr(scene.render, "motion_blur_steps"):
             scene.render.motion_blur_steps = 1
 
+    # Output frame cepat & hemat tulis SSD (JPEG 96 default, atau PNG comp=15)
     fmt = cfg["EEVEE_FRAME_FORMAT"].upper()
     if fmt == "JPEG":
         scene.render.image_settings.file_format = "JPEG"
@@ -145,6 +111,7 @@ def configure_render_engine(scene, cfg: Optional[Dict[str, str]] = None):
         scene.render.image_settings.file_format = "PNG"
         scene.render.image_settings.compression = 15
 
+    # AgX Filmic Look (warna natural ala kamera sinema)
     scene.view_settings.view_transform = "AgX"
     try:
         scene.view_settings.look = "AgX - Medium High Contrast"
@@ -154,11 +121,8 @@ def configure_render_engine(scene, cfg: Optional[Dict[str, str]] = None):
     return scene
 
 
-# Backward-compatible alias
-configure_photoreal_eevee_mac = configure_render_engine
-
-
 def load_hdri_world(scene, hdri_id: str, strength: float = 1.0, z_rot_deg: float = 0.0, cfg: Optional[Dict[str, str]] = None):
+    """Memasang 2K CC0 HDRI dari `Studio/Assets-Photoreal/HDRI/` ke World Shader."""
     import bpy, math
 
     assets_dir, manifest = load_manifest(cfg)
@@ -198,6 +162,7 @@ def build_photoreal_pbr(
     puddle_threshold: float = 0.54,
     cfg: Optional[Dict[str, str]] = None,
 ):
+    """Membangun material PBR 2K (Diffuse*AO + Roughness + Normal + opsional genangan air cermin)."""
     import bpy
 
     assets_dir, manifest = load_manifest(cfg)
@@ -230,6 +195,7 @@ def build_photoreal_pbr(
     def _rgba_inputs(mix_node):
         return [inp for inp in mix_node.inputs if inp.type == "RGBA"]
 
+    # Diffuse + AO multiply (using Blender 5.3 ShaderNodeMix RGBA!)
     diff = _load_tex(tinfo["diffuse"], "sRGB")
     color_out = diff.outputs["Color"]
     if "ao" in tinfo:
@@ -243,9 +209,11 @@ def build_photoreal_pbr(
         nt.links.new(ao_tex.outputs["Color"], rgba_in[1])
         color_out = [o for o in mix_ao.outputs if o.type == "RGBA"][0]
 
+    # Roughness
     rough_tex = _load_tex(tinfo["rough"], "Non-Color")
     rough_out = rough_tex.outputs["Color"]
 
+    # Normal Map
     nor_tex = _load_tex(tinfo["nor_gl"], "Non-Color")
     nor_map = nt.nodes.new("ShaderNodeNormalMap")
     nor_map.inputs["Strength"].default_value = normal_strength
@@ -266,6 +234,7 @@ def build_photoreal_pbr(
         ramp.color_ramp.elements[1].color = (1.0, 1.0, 1.0, 1.0)
         nt.links.new(noise.outputs["Fac"], ramp.inputs["Fac"])
 
+        # Darken wet surface slightly
         dark_mix = nt.nodes.new("ShaderNodeMix")
         dark_mix.data_type = "RGBA"
         dark_mix.blend_type = "MULTIPLY"
@@ -281,6 +250,7 @@ def build_photoreal_pbr(
         nt.links.new([o for o in dark_mix.outputs if o.type == "RGBA"][0], wc_rgba[1])
         color_out = [o for o in wet_color_mix.outputs if o.type == "RGBA"][0]
 
+        # Mirror-like puddle roughness (0.04) vs textured dry roughness
         r_mix = nt.nodes.new("ShaderNodeMix")
         r_mix.data_type = "FLOAT"
         nt.links.new(ramp.outputs["Color"], r_mix.inputs["Factor"])
@@ -289,6 +259,7 @@ def build_photoreal_pbr(
         f_in[1].default_value = 0.04
         rough_out = [o for o in r_mix.outputs if o.type == "VALUE"][0]
 
+        # Flatten normal inside puddles + add wet clearcoat
         n_str = nt.nodes.new("ShaderNodeMix")
         n_str.data_type = "FLOAT"
         nt.links.new(ramp.outputs["Color"], n_str.inputs["Factor"])
@@ -314,6 +285,7 @@ def import_photoreal_model(
     collection=None,
     cfg: Optional[Dict[str, str]] = None,
 ) -> List:
+    """Mengimpor model 3D fotorealistis CC0 (.gltf) dari `Studio/Assets-Photoreal/Models/`."""
     import bpy, math
 
     assets_dir, manifest = load_manifest(cfg)
@@ -340,3 +312,17 @@ def import_photoreal_model(
     root.rotation_euler = (0.0, 0.0, math.radians(rotation_z_deg))
     root.scale = (scale, scale, scale)
     return [root] + imported
+
+
+if __name__ == "__main__":
+    cfg = load_studio_env()
+    assets_dir, manifest = load_manifest(cfg)
+    print(json.dumps({
+        "studio_env": str(ENV_FILE),
+        "render_engine": cfg["RENDER_ENGINE"],
+        "eevee_raytracing": cfg["EEVEE_USE_RAYTRACING"],
+        "assets_dir": str(assets_dir),
+        "hdris": list(manifest["hdris"].keys()),
+        "textures": list(manifest["textures"].keys()),
+        "models": list(manifest["models"].keys()),
+    }, indent=2))

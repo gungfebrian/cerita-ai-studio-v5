@@ -1,0 +1,232 @@
+{
+  "episode": "SB01_P03_Saksi_Jam_Sebelas_Malam",
+  "series_dir": "Serial-Section-B/01-Tanda-Tangan-Hari-Jumat",
+  "choreography_bible": "Serial-Section-B/01-Tanda-Tangan-Hari-Jumat/CHOREOGRAPHY-BIBLE-SB01.md",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "target_duration_sec": 76.0,
+  "total_frames": 1824,
+  "workflow_version": "V5_MultiShot_AntiLeak",
+  "stage_sets": ["SET_B_AsepBackCoffeePost", "SET_A_GarageOffice_And_GlassArchive"],
+  "shared_universe_link": {
+    "character": "asep",
+    "master_blend": "Studio/Master-Rigs/Master_Asep.blend",
+    "collection": "CHAR_Asep",
+    "voice_anchor": "Aura-Video/Assets/Audio-V4/anchors/studio_asep.wav"
+  },
+  "mandatory_mesh_hides": ["Protagonist_A_Backpack", "Protagonist_B_Backpack", "Protagonist_B_Cap"],
+  "audio_contract": {
+    "target_lufs": -15.0,
+    "max_true_peak_mp4_dbtp": -1.5,
+    "whisper_min_coverage": 0.85,
+    "narration_lipsync_rule": "Mouth MUST stay closed (0.12) on all Narator lines (L01, L04, L08, L09, L10, L11, L12).",
+    "active_mouth_lines": {
+      "L02": "asep",
+      "L03": "asep",
+      "L05": "aris",
+      "L06": "damar",
+      "L07": "aris"
+    },
+    "vacuum_silence_drops_sec": [66.20]
+  },
+  "shots": [
+    {
+      "id": "Sh01",
+      "script": "Blender/shots/render_sh01.py",
+      "start_frame": 1,
+      "end_frame": 168,
+      "set": "SET_B_AsepBackCoffeePost",
+      "micro_header": "POS BELAKANG 05.15",
+      "lines": ["L01"],
+      "lighting_mode": "dawn_mist_plus_amber_lantern_cone",
+      "camera": {
+        "preset": "preset_parallax_truck",
+        "pos_start": [-0.95, -2.25, 1.18],
+        "lateral_offset": [0.35, 0.10, 0.0],
+        "target": [0.05, 0.0, 0.72],
+        "lens_mm": 34.0,
+        "dof_fstop": 2.8
+      },
+      "blocking": {
+        "asep":   {"loc": [0.0, 0.0, 0.45],     "pose": "Jomok_SideLounge", "eyelids": [0.0, 0.0], "mouth": "closed"},
+        "damar":  {"loc": [-0.85, -1.10, 0.0],  "rot_z_deg": -28.0, "nla_action": "Idle_A", "mouth": "closed"},
+        "hendra": {"loc": [-1.25, -0.75, 0.0],  "rot_z_deg": -45.0, "nla_action": "Idle_A", "mouth": "closed"}
+      },
+      "props_xyz": {
+        "SandalSwallow3D_SafeZone": [0.72, 0.12, 0.85],
+        "EsKopi": [-0.55, -0.18, 0.54],
+        "PoleTimelapsePhone_Chekhov4": [-0.90, 0.95, 1.65]
+      }
+    },
+    {
+      "id": "Sh02",
+      "script": "Blender/shots/render_sh02.py",
+      "start_frame": 169,
+      "end_frame": 384,
+      "set": "SET_B_AsepBackCoffeePost",
+      "micro_header": "JAM 23:14",
+      "lines": ["L02"],
+      "camera": {
+        "preset": "preset_deadpan_breathing",
+        "pos": [-0.35, -1.45, 0.92],
+        "target": [0.0, 0.0, 0.68],
+        "push_in_m": 0.14,
+        "lens_mm": 46.0
+      },
+      "blocking": {
+        "asep": {"loc": [0.0, 0.0, 0.45], "pose": "Jomok_SideLounge", "eyelids": [1.0, 0.0], "note": "Iconic Asep 1-left-eye open sleepy glare!", "mouth": "lipsync_L02"}
+      }
+    },
+    {
+      "id": "Sh03",
+      "script": "Blender/shots/render_sh03.py",
+      "start_frame": 385,
+      "end_frame": 576,
+      "set": "SET_B_AsepBackCoffeePost",
+      "micro_header": "REKAMAN POS KOPI",
+      "lines": ["L03", "L04"],
+      "camera": {
+        "preset": "preset_whip_pan",
+        "pos": [-0.45, -1.35, 1.08],
+        "target_start": [0.05, 0.0, 0.72],
+        "target_end": [-0.90, 0.95, 1.65],
+        "whip_start_frame": 495,
+        "lens_mm": 38.0
+      },
+      "blocking": {
+        "asep":  {"loc": [0.0, 0.0, 0.45],    "pose": "Jomok_BackhandSwat", "eyelids_transition": [[0.62, 0.62], [0.0, 0.0]], "mouth": "lipsync_L03_only"},
+        "damar": {"loc": [-0.70, -0.85, 0.0], "rot_z_deg": -20.0, "nla_action": "PickUp", "mouth": "closed"}
+      }
+    },
+    {
+      "id": "Sh04",
+      "script": "Blender/shots/render_sh04.py",
+      "start_frame": 577,
+      "end_frame": 816,
+      "set": "SET_A_GarageOffice_And_GlassArchive",
+      "micro_header": "JUMAT 20.30",
+      "lines": ["L05"],
+      "camera": {
+        "preset": "preset_ots_reverse",
+        "pos": [-0.65, 1.25, 1.38],
+        "target": [0.15, 2.90, 1.26],
+        "lens_mm": 50.0
+      },
+      "blocking": {
+        "aris":  {"loc": [0.15, 2.95, 0.0],  "rot_z_deg": 195.0, "nla_action": "Sit_Chair_Idle", "overlay_action": "Interact", "mouth": "lipsync_L05"},
+        "bagas": {"loc": [0.75, 3.25, 0.0],  "rot_z_deg": 200.0, "nla_action": "Idle_A", "mouth": "closed"},
+        "damar": {"loc": [-0.45, 1.75, 0.0], "rot_z_deg": 25.0,  "nla_action": "Sit_Chair_Idle", "mouth": "closed"}
+      }
+    },
+    {
+      "id": "Sh05",
+      "script": "Blender/shots/render_sh05.py",
+      "start_frame": 817,
+      "end_frame": 1056,
+      "set": "SET_A_GarageOffice_And_GlassArchive",
+      "micro_header": "TIGA LEMBAR",
+      "lines": ["L06"],
+      "camera": {
+        "preset": "preset_parallax_truck",
+        "pos_start": [0.95, 1.65, 1.16],
+        "lateral_offset": [-0.20, 0.0, 0.0],
+        "target": [0.35, 2.15, 0.86],
+        "lens_mm": 45.0,
+        "note": "Frames Printer3Sheets_Chekhov1 blinking empty-paper LED cleanly at Y < 1080 px while Damar offers notary copy"
+      },
+      "blocking": {
+        "damar": {"loc": [-0.45, 1.75, 0.0], "rot_z_deg": 25.0, "nla_action": "Sit_Chair_Idle", "eyelids": [0.74, 0.74], "mouth": "lipsync_L06"}
+      },
+      "props_xyz": {
+        "Printer3Sheets_Chekhov1": [0.62, 2.35, 0.75]
+      }
+    },
+    {
+      "id": "Sh06",
+      "script": "Blender/shots/render_sh06.py",
+      "start_frame": 1057,
+      "end_frame": 1248,
+      "set": "SET_A_GarageOffice_And_GlassArchive",
+      "micro_header": "DI ATAS MATERAI",
+      "lines": ["L07", "L08"],
+      "camera": {
+        "preset": "preset_snap_crash_zoom",
+        "pos_start": [-0.25, 1.55, 1.28],
+        "pos_end": [-0.08, 1.92, 0.98],
+        "target": [-0.10, 2.25, 0.76],
+        "lens_start": 40.0,
+        "lens_end": 70.0,
+        "dutch_deg": -2.5
+      },
+      "blocking": {
+        "aris": {"loc": [0.15, 2.95, 0.0], "rot_z_deg": 195.0, "nla_action": "Use_Item", "mouth": "lipsync_L07_only"}
+      }
+    },
+    {
+      "id": "Sh07",
+      "script": "Blender/shots/render_sh07.py",
+      "start_frame": 1249,
+      "end_frame": 1464,
+      "set": "SET_A_GarageOffice_And_GlassArchive",
+      "micro_header": "SABTU PAGI",
+      "lines": ["L09"],
+      "lighting_mode": "saturday_morning_hard_daylight_canary_wharf",
+      "camera": {
+        "preset": "preset_whip_pan",
+        "pos": [-0.85, 1.65, 1.38],
+        "target_start": [0.15, 2.95, 1.28],
+        "target_end": [1.70, 3.80, 1.45],
+        "whip_start_frame": 1375,
+        "lens_mm": 35.0
+      },
+      "blocking": {
+        "aris": {"loc": [0.15, 2.95, 0.0], "rot_z_deg": 185.0, "nla_action": "Sit_Chair_Idle", "mouth": "closed"}
+      }
+    },
+    {
+      "id": "Sh08",
+      "script": "Blender/shots/render_sh08.py",
+      "start_frame": 1465,
+      "end_frame": 1680,
+      "set": "SET_A_GarageOffice_And_GlassArchive",
+      "micro_header": "REKENING BEKU",
+      "lines": ["L10", "L11"],
+      "camera": {
+        "preset": "preset_snap_crash_zoom",
+        "pos_start": [0.45, 1.75, 1.34],
+        "pos_end": [0.22, 2.25, 1.30],
+        "target": [0.15, 2.95, 1.28],
+        "lens_start": 38.0,
+        "lens_end": 76.0,
+        "dutch_deg": -5.0,
+        "impact_frames": [[1540, 0.9]]
+      },
+      "blocking": {
+        "aris": {"loc": [0.15, 2.95, 0.0], "rot_z_deg": 185.0, "nla_action": "Hit_A", "eyelids": [1.0, 1.0], "mouth": "closed"}
+      },
+      "props_xyz": {
+        "RedDemandLetter_ArisWijaya": [0.05, 2.38, 0.76]
+      }
+    },
+    {
+      "id": "Sh09",
+      "script": "Blender/shots/render_sh09.py",
+      "start_frame": 1681,
+      "end_frame": 1824,
+      "set": "SET_A_GarageOffice_And_GlassArchive",
+      "micro_header": "BERSAMBUNG",
+      "lines": ["L12"],
+      "camera": {
+        "preset": "preset_deadpan_breathing",
+        "pos": [0.18, 2.15, 1.32],
+        "target": [0.15, 2.95, 1.28],
+        "push_in_m": 0.08,
+        "lens_mm": 72.0
+      },
+      "blocking": {
+        "aris": {"loc": [0.15, 2.95, 0.0], "rot_z_deg": 185.0, "nla_action": "Sit_Chair_Idle", "eyelids": [0.52, 0.52], "mouth": "closed"}
+      }
+    }
+  ]
+}

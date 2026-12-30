@@ -1,0 +1,87 @@
+[
+ {
+  "word": "CCTV",
+  "start": 0.0,
+  "end": 0.42
+ },
+ {
+  "word": "depan",
+  "start": 0.42,
+  "end": 1.02
+ },
+ {
+  "word": "sudah",
+  "start": 1.02,
+  "end": 1.26
+ },
+ {
+  "word": "beres",
+  "start": 1.26,
+  "end": 1.62
+ },
+ {
+  "word": "sejak",
+  "start": 1.62,
+  "end": 1.92
+ },
+ {
+  "word": "bulan",
+  "start": 1.92,
+  "end": 2.18
+ },
+ {
+  "word": "lalu,",
+  "start": 2.18,
+  "end": 2.5
+ },
+ {
+  "word": "ya,",
+  "start": 2.72,
+  "end": 2.86
+ },
+ {
+  "word": "besok",
+  "start": 3.08,
+  "end": 3.48
+ },
+ {
+  "word": "pagi",
+  "start": 3.48,
+  "end": 3.8
+ },
+ {
+  "word": "biar",
+  "start": 3.8,
+  "end": 4.08
+ },
+ {
+  "word": "bagas",
+  "start": 4.08,
+  "end": 4.4
+ },
+ {
+  "word": "yang",
+  "start": 4.4,
+  "end": 4.54
+ },
+ {
+  "word": "bujuk",
+  "start": 4.54,
+  "end": 4.86
+ },
+ {
+  "word": "damar",
+  "start": 4.86,
+  "end": 5.2
+ },
+ {
+  "word": "pelan",
+  "start": 5.2,
+  "end": 5.46
+ },
+ {
+  "word": "-pelan.",
+  "start": 5.46,
+  "end": 5.76
+ }
+]

@@ -8,7 +8,7 @@
 
 ![Contact Sheet 12 Keyframe — Jangan Bangunin Asep (Full-HD 1080x1920)](/Users/gung/.gemini/antigravity/brain/44324ede-ab0e-4b18-8a14-ec50abb4e5d5/contact_sheet_aura_asep_12kf.png)
 
-## Link Google Drive (`[REDACTED-EMAIL]`)
+## Link Google Drive (`gunkfebrian@gmail.com`)
 
 - **Folder `Aura-Video-Asep`:** https://drive.google.com/drive/folders/1-fOiKepmcCjiCRI7cEGnTWtkZuvwZE44
 - **Video Final Full-HD (`65.79 dtk`, `69.7 MiB`, `1080×1920` 24fps, `-14.0 LUFS`):** [Aura-Video_Asep-Jangan-Bangunin_HD.mp4](https://drive.google.com/file/d/1DfbJa_CTqkFQc7dvcGgv0uzTphFUl6E_/view)

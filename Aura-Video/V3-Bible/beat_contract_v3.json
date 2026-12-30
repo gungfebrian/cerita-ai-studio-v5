@@ -1,0 +1,752 @@
+{
+  "contract_version": "3.0-LOCKED",
+  "project_title": "ASEP: AURA JOMOK ATAP LANGIT",
+  "episode_code": "AURA_V3",
+  "rating_guardrail": "PG-13 Pixar/Roblox Cartoon Meme Comedy — 100% fully clothed sculpted oversized cartoon gyatt + sassy deadpan Indonesian jomok swagger, ZERO explicit or vulgar content",
+  "technical_spec": {
+    "resolution": [1080, 1920],
+    "aspect_ratio": "9:16",
+    "fps": 24,
+    "bpm": 128.0,
+    "beat_seconds": 0.46875,
+    "bar_seconds": 1.875,
+    "bar_frames": 45,
+    "target_bars": 27,
+    "target_duration_s": 50.625,
+    "target_total_frames": 1215,
+    "seamless_loop": true,
+    "loop_equivalence_rule": "Frame 1215 (virtual end) === Frame 0: identical camera pos/target/lens/fstop, identical twilight sky & lantern energy, identical breathing phase sin(0)=0, both Prop_SandalSwallow_L/R parked at Frame 0 coords.",
+    "audio_master_spec": {
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "target_lufs": -15.0,
+      "target_true_peak_dbtp": -1.0,
+      "music_style": "128 BPM Cosmic Jomok Synth-Phonk / Bass-House with -4.5 dB vocal-pocket EQ carving (1.2-3.8 kHz) and 3 complete Vacuum Silence Drops",
+      "lipsync_output_file": "lipsync_aura_v3.json",
+      "timeline_output_file": "timeline_aura_v3.json"
+    }
+  },
+  "safe_zones_1080x1920": {
+    "top_platform_ui_px_from_top": [0, 192],
+    "prime_hero_action_box_px_from_top": {
+      "x_min": 130,
+      "x_max": 907,
+      "y_min": 268,
+      "y_max": 1267,
+      "rule": "ALL speaking character faces/mouths, Asep's sculpted gyatt centerpiece, Dedi clinging horizontally to streetlight pole, 3D Sandal Swallow corking Black Hole, Titan vocal grille, and Alien Walkie-Talkie MUST stay inside this box."
+    },
+    "subtitle_band_px_from_top": {
+      "y_min": 1325,
+      "y_max": 1595,
+      "coregraphics_base_y_from_bottom": 445.0,
+      "max_rows": 2,
+      "max_width_px": 860,
+      "rule": "ZERO speaking faces or key punchline props behind this band."
+    },
+    "bottom_platform_ui_px_from_top": [1612, 1920]
+  },
+  "stage_layout_blender_coords": {
+    "roof_deck_z": 0.0,
+    "asep_lounger": {
+      "center": [0.10, 0.25, 0.34],
+      "scale": [2.55, 1.15, 0.22],
+      "top_surface_z": 0.45,
+      "pillow_loc": [0.88, 0.25, 0.49]
+    },
+    "side_crate": {
+      "center": [1.78, -0.10, 0.26],
+      "top_surface_z": 0.52,
+      "es_kopi_loc": [1.62, -0.16, 0.52],
+      "alien_radio_loc": [1.92, -0.08, 0.52],
+      "alien_radio_rot_z_rad": -0.35
+    },
+    "warm_lantern_loc": [-3.35, 0.75, 2.85],
+    "streetlight_pole_v3": {
+      "loc": [-3.10, 2.85, 0.0],
+      "scale": 1.35,
+      "dedi_cling_anchor": [-3.10, 2.85, 1.65],
+      "note": "Relocated and bolted to concrete deck so Dedi clings horizontally in Act 2 clear of warm lantern and with Black Hole visible behind him."
+    },
+    "sandal_swallow_pair_home": {
+      "right_loc": [0.55, -0.58, 0.02],
+      "left_loc": [0.85, -0.62, 0.02],
+      "design": "Sculpted 3D Indonesian Sandal Jepit Swallow biru-putih: beveled white rubber foam sole + classic blue footbed + iconic blue Y-strap, length 0.28m, thickness 0.032m (NEVER a generic orb!)."
+    },
+    "frame_0_camera_lock": {
+      "pos": [1.35, -2.15, 1.45],
+      "target": [0.30, 0.25, 0.78],
+      "lens_mm": 44.0,
+      "fstop": 2.2
+    }
+  },
+  "characters": {
+    "narator_vo": {
+      "display_name": "Narator",
+      "mouth_lipsync_char": "none",
+      "rig_asset": null,
+      "anchor_id": "narator",
+      "dsp_chain": "narrator_cinema",
+      "voice_profile": "Indonesian charismatic male storyteller age 29, warm smooth low-mid baritone, calm dry conspiratorial deadpan delivery, firm downward pitch on periods, never shouting.",
+      "subtitle_style": {
+        "font": "Georgia-Bold",
+        "size_pt": 56,
+        "color_hex": "#FAF7F0",
+        "stroke_width": 9.5,
+        "italic": false
+      }
+    },
+    "asep": {
+      "display_name": "Asep",
+      "mouth_lipsync_char": "asep",
+      "rig_asset": "Protagonist_B.glb",
+      "scale": 0.90,
+      "hide_substrings": ["Backpack"],
+      "v3_rig_upgrades": {
+        "gyatt_mesh_name": "Asep_Gyatt_Mesh",
+        "gyatt_parent_bone": "hips",
+        "gyatt_proportions": {
+          "width_multiplier": 2.4,
+          "rear_projection_multiplier": 2.6,
+          "style": "PG-13 Pixar/Roblox sculpted twin-lobe cartoon thicc silhouette fully clothed in matte cotton-fleece stretch joggers with crisp silhouette rim specular",
+          "spring_jiggle_hz": 4.2,
+          "lounge_pelvis_min_z": 0.62,
+          "no_clipping_rule": "Lower cheek rests flush on AsepLounger top surface Z=0.45 with subtle squash compression; NEVER penetrates wood mesh."
+        },
+        "mouth_mesh_name": "Asep_Mouth",
+        "mouth_parent_bone": "head",
+        "mouth_scale_z_range": [0.05, 0.42],
+        "eye_glint_bone_target": "head_left_eye"
+      },
+      "anchor_id": "asep",
+      "dsp_chain": "asep_jomok_sleepy_asmr",
+      "voice_profile": "Indonesian young man age 22, ultra-relaxed sleepy warm deep baritone with hilariously lazy sassy deadpan jomok diva cadence, soft breathy close-mic ASMR, gentle playful drawl on Duh and Mas, zero urgency.",
+      "subtitle_style": {
+        "font": "Georgia-Bold",
+        "size_pt": 58,
+        "color_hex": "#FFE0F0",
+        "stroke_width": 10.0,
+        "italic": false
+      }
+    },
+    "dedi": {
+      "display_name": "Dedi",
+      "mouth_lipsync_char": "dedi",
+      "rig_asset": "Protagonist_A.glb",
+      "scale": 0.84,
+      "v3_rig_upgrades": {
+        "mouth_mesh_name": "Dedi_Mouth",
+        "mouth_parent_bone": "head",
+        "mouth_scale_z_range": [0.05, 0.48],
+        "pole_cling_rig": "Custom horizontal wind-flag clinging pose anchored to Prop_Streetlight at (-3.10, 2.85, 1.65) with legs flapping 55-75 deg upward toward Black Hole."
+      },
+      "anchor_id": "dedi",
+      "dsp_chain": "dedi_clean",
+      "voice_profile": "Indonesian young Jakarta man age 20, nimble expressive natural conversational voice, comic contrast of frantic street panic and dry honest sarcasm.",
+      "subtitle_style": {
+        "font": "Georgia-BoldItalic",
+        "size_pt": 54,
+        "color_hex": "#F5F7FF",
+        "stroke_width": 9.0,
+        "italic": true
+      }
+    },
+    "alien_cmd": {
+      "display_name": "Komandan Alien",
+      "mouth_lipsync_char": "alien_cmd",
+      "radio_mode_visual_target": "Prop_AlienRadio_LED",
+      "rig_asset": "SpaceRanger.glb",
+      "scale": 0.96,
+      "v3_rig_upgrades": {
+        "visor_waveform_bar": "Alien_VisorMouth",
+        "visor_emission_range": [2.0, 16.0],
+        "radio_screen_material": "Mat_RadioScreen",
+        "radio_emission_range": [2.5, 12.0]
+      },
+      "anchor_id": "alien_cmd",
+      "dsp_chain": "alien_vocoder",
+      "radio_dsp_chain": "deep_space_radio",
+      "voice_profile": "Indonesian theatrical sci-fi alien commander male age 35: cold arrogant clipped warlord in Act 1, humbled trembling polite apology over static radio in Act 4.",
+      "subtitle_style_boss": {
+        "font": "Georgia-Bold",
+        "size_pt": 62,
+        "color_hex": "#FFD95C",
+        "stroke_width": 11.0,
+        "italic": false
+      },
+      "subtitle_style_normal": {
+        "font": "Georgia-Bold",
+        "size_pt": 56,
+        "color_hex": "#C8FFE0",
+        "stroke_width": 9.5,
+        "italic": false
+      },
+      "subtitle_style_radio": {
+        "font": "Georgia-BoldItalic",
+        "size_pt": 54,
+        "color_hex": "#9CFFBE",
+        "stroke_width": 9.5,
+        "italic": true
+      }
+    },
+    "titan_galaksi": {
+      "display_name": "Mecha-Titan Kosmik",
+      "mouth_lipsync_char": "titan",
+      "rig_asset": "Mech_George.glb",
+      "scale": 3.8,
+      "v3_rig_upgrades": {
+        "vocal_grille_mesh": "Titan_VocalGrille",
+        "vocal_grille_emission_range": [3.0, 24.0],
+        "head_bass_microshake": true
+      },
+      "anchor_id": "titan_galaksi",
+      "dsp_chain": "cosmic_titan",
+      "voice_profile": "Indonesian ancient colossal cosmic entity male age 48, ultra-deep slow resonant bass, terrifying calm inevitable finality.",
+      "subtitle_style": {
+        "font": "Georgia-Bold",
+        "size_pt": 62,
+        "color_hex": "#FFD95C",
+        "stroke_width": 11.0,
+        "italic": false
+      }
+    }
+  },
+  "beats": {
+    "hook_start": 0.0,
+    "ufo_in": 5.625,
+    "laser_fire": 14.25,
+    "sass_swat": 14.70,
+    "ufo_reflect_boom": 14.85,
+    "sil1_start": 16.05,
+    "sil1_end": 18.35,
+    "blackhole_rip": 20.15,
+    "dedi_pole_cling_start": 22.55,
+    "hip_pop_one_eye": 25.15,
+    "sandal_grab_fling": 25.90,
+    "sandal_cork_thwomp": 26.75,
+    "sil2_start": 27.65,
+    "sil2_end": 30.20,
+    "time_freeze": 32.8125,
+    "asep_stand_start": 38.90,
+    "jomok_mini_sway_start": 41.22,
+    "sil3_start": 42.32,
+    "jomok_hip_snap": 43.125,
+    "prismatic_end": 46.15,
+    "radio_tag": 46.15,
+    "loop_bridge": 49.30,
+    "loop_end": 50.625
+  },
+  "vfx_action_windows": [
+    {
+      "id": "VFX_01_SASS_SWAT",
+      "act": 1,
+      "start_s": 14.25,
+      "end_s": 16.05,
+      "frames": [342, 385],
+      "sky_palette": "neon_emerald",
+      "choreography": {
+        "asep_pose": "Remains lounging on side on daybed (NEVER stands up!). At 14.70s pops massive cartoon gyatt upward with plush squash-and-stretch while lazily flicking one limp sassy wrist backwards (backhand_sass_swat).",
+        "gyatt_action": "gyatt_sass_pop_rebound (amplitude 1.35x, spring 4.2 Hz)",
+        "dedi_pose": "Ducks behind hands shielding glasses at (-2.05, 1.95, 0.0).",
+        "props_active": ["VFX_EmeraldBeam", "VFX_HeartAuraShield", "ShockRing_Gold", "ShockRing_Pink", "UFO_Flagship", "VFX_Sparks_EmeraldGold"],
+        "vfx_sequence": "14.25s emerald laser fires at Asep -> 14.70s limp backhand wrist flick spawns golden-pink heart-aura pulse -> 14.85s 2-frame impact flash reflects emerald beam straight back into UFO_Flagship -> 15.10s flagship tumbles and bursts into saturated emerald-gold sparks.",
+        "camera_shot": "14.25s wide diagonal (3.4, -4.0, 2.6)->(0.0, 4.5, 4.5) 28mm; 14.70s hero reaction (0.7, -5.0, 2.2)->(0.0, 9.2, 8.2) 26mm with decaying impact shake 0.14.",
+        "sfx_cues": ["sfx_emerald_laser_blast@14.25", "sfx_gyatt_boing_sass_whoosh@14.70", "sfx_heart_deflect_ping@14.85", "sfx_ufo_firework_boom@15.05"]
+      }
+    },
+    {
+      "id": "VFX_02_ONE_EYE_SANDAL_CORK",
+      "act": 2,
+      "start_s": 25.15,
+      "end_s": 27.65,
+      "frames": [604, 664],
+      "sky_palette": "apocalypse_crimson",
+      "choreography": {
+        "asep_pose": "25.15s rises on daybed (-0.15, 0.25, 0.45) into iconic sassy hip-popped look-back-over-shoulder pose (massive gyatt popped right in foreground, left hand on hip, head glanced over left shoulder with ONE glowing golden eye flare!). 25.90s bends with exaggerated hip sway, grabs actual 3D Prop_SandalSwallow_R from concrete deck, and flings it limp-wrist spin straight into Black Hole center.",
+        "gyatt_action": "gyatt_hero_hip_pop_hold -> gyatt_bend_sway_fling",
+        "dedi_pose": "Still clinging horizontally to Prop_Streetlight until 26.85s, then slides down onto rooftop deck with soft thump at 27.25s.",
+        "props_active": ["VFX_BlackHole", "VFX_AsepEyeGlint", "Prop_SandalSwallow_R", "Prop_SandalSwallow_L", "ShockRing_Gold", "VFX_Sparks_Gold"],
+        "vfx_sequence": "25.15s bone-tracked golden anamorphic flare on Asep's left pupil -> 25.90s 3D blue-white Sandal Jepit Swallow spins skyward with gold-pink ribbon trail -> 26.75s Sandal scales up comically and physically corks Black Hole center (holds 0.22s!) -> 26.97s THWOMP-POP suction collapse + 2-frame impact flash + golden shockwave ring + falling golden embers.",
+        "camera_shot": "25.15s low-mid foreground-gyatt + sharp over-shoulder face portrait 50mm f/2.0; 25.90s dynamic chase whip 28mm tracking spinning 3D sandal; 26.75s wide sky shot 26mm framing 3D sandal physically corking Black Hole in Prime Safe Zone.",
+        "sfx_cues": ["sfx_golden_eye_shing@25.20", "sfx_sandal_whip_spin@26.15", "sfx_sandal_thwomp_cork_pop@26.75"]
+      }
+    },
+    {
+      "id": "VFX_03_DEAD_SILENCE_HIP_SNAP",
+      "act": 3,
+      "start_s": 42.32,
+      "end_s": 46.15,
+      "frames": [1016, 1108],
+      "sky_palette": "cosmic_violet_stars",
+      "choreography": {
+        "asep_pose": "42.32-43.125s DEAD SILENCE hold: standing tall on daybed (-0.15, 0.25, 0.45), left hand sassy on hip, massive gyatt cocked slightly left ready to pop, right arm raised gracefully overhead with thumb & middle finger poised to snap. 43.125s SINGLE thunderous sassy hip-bump pop right + crisp overhead finger snap!",
+        "gyatt_action": "gyatt_tension_cock -> gyatt_nuclear_hip_bump_pop (1.5x elastic snap + damped ripple)",
+        "dedi_pose": "Time-frozen mid-stumble until 43.25s, then blown backward slightly as wind clears, jaw dropped in awe.",
+        "props_active": ["BOSS_CosmicTitan", "VFX_Monoliths", "ShockRing_Gold", "ShockRing_HotPink", "ShockRing_Cyan", "VFX_Sparks_Prismatic"],
+        "vfx_sequence": "42.32-43.125s 100% audio & motion stillness -> 43.125s Bar 24 downbeat finger snap + hip bump triggers 2-frame impact flash -> triple thin razor-sharp prismatic shockwaves (Gold #FFC738, Hot Jomok Pink #FF4DA6, Electric Cyan #1EE6FF) erupt from hip & overhead hand -> 28m Obsidian-Gold Titan & 16 violet monoliths spin tumbling end-over-end into deep space!",
+        "camera_shot": "42.32s tight tension over-the-hip close-up 38mm f/2.0 (popped hip + poised overhead snapping hand + Titan ahead); 43.125s epic wide hero blast 24mm f/4.0 keeping Asep's hand-on-hip silhouette in foreground as Titan blasts into tiny star twinkle.",
+        "sfx_cues": ["vacuum_silence_3@42.32-43.125", "sfx_crisp_finger_snap_hip_boom@43.125", "sfx_prismatic_triple_shockwave@43.15", "sfx_titan_teamrocket_whoosh@43.80"]
+      }
+    }
+  ],
+  "lines": [
+    {
+      "id": "L01",
+      "act": 0,
+      "speaker": "narator_vo",
+      "mouth_lipsync_char": "none",
+      "anchor": "narator",
+      "dsp_chain": "narrator_cinema",
+      "target_ending": "down",
+      "pan": 0.0,
+      "target_start_s": 0.20,
+      "target_end_s": 2.50,
+      "max_dur_s": 2.55,
+      "target_frames": [5, 60],
+      "tts_text": "Di atap ini, jangan pernah ganggu bobo cantiknya Asep.",
+      "subtitle_display": "Di atap ini, jangan pernah\nganggu bobo cantiknya Asep.",
+      "subtitle_style_key": "hook_gold_bar",
+      "voxcpm_instruct": "Indonesian charismatic male storyteller age 29, calm warm deep deadpan baritone, dry amused storytelling tone, grounded falling pitch on the final word Asep, zero rising inflection, never shouting",
+      "choreography": {
+        "asep_pose": "Side-lounging gracefully on AsepLounger (pelvis Z>=0.62, head on navy pillow +X, top knee bent stylishly), showcasing comically HUGE sculpted clothed cartoon gyatt gently rising and falling with cozy breathing.",
+        "gyatt_action": "gyatt_idle_breath_bounce (0.42 Hz gentle plush rise-fall)",
+        "dedi_pose": "Standing calmly at (-2.05, 1.95, 0.0) holding chill stance, looking toward horizon.",
+        "props_visible": ["AsepLounger", "AsepPillow", "SideCrate", "Prop_EsKopi", "Prop_AlienRadio", "Prop_SandalSwallow_L", "Prop_SandalSwallow_R", "Prop_WarmLantern"],
+        "camera_shot": "Warm twilight hero arc from (1.35, -2.15, 1.45) to (0.65, -2.45, 1.52) looking at (0.30, 0.25, 0.78), lens 44->40mm f/2.2. Frames sleeping Asep's face AND glorious rim-lit gyatt inside Prime Safe Zone."
+      }
+    },
+    {
+      "id": "L02",
+      "act": 0,
+      "speaker": "narator_vo",
+      "mouth_lipsync_char": "none",
+      "anchor": "narator",
+      "dsp_chain": "narrator_cinema",
+      "target_ending": "down",
+      "pan": 0.0,
+      "target_start_s": 2.75,
+      "target_end_s": 5.30,
+      "max_dur_s": 2.70,
+      "target_frames": [66, 127],
+      "tts_text": "Malam ini, tiga ancaman luar angkasa nekat cari gara-gara.",
+      "subtitle_display": "Malam ini, tiga ancaman\nluar angkasa nekat cari gara-gara.",
+      "subtitle_style_key": "narator",
+      "voxcpm_instruct": "Indonesian charismatic male storyteller age 29, cool wry urban-legend deadpan cadence with crisp downward final period on gara-gara",
+      "choreography": {
+        "asep_pose": "Continues deeply asleep in side_lounge_gyatt pose, completely unbothered.",
+        "gyatt_action": "gyatt_idle_breath_bounce",
+        "dedi_pose": "Looks up nervously at the darkening sky as eerie green shimmer tints upper clouds.",
+        "props_visible": ["AsepLounger", "Prop_EsKopi", "Prop_SandalSwallow_L", "Prop_SandalSwallow_R", "Prop_Streetlight", "Skyline"],
+        "camera_shot": "Smooth pull-back + upward tilt to (-0.75, -3.35, 1.78) looking at (0.15, 1.2, 1.35), lens 40->32mm f/2.8 revealing rooftop, Dedi, Sandal Swallow pair on deck, and looming emerald storm clouds."
+      }
+    },
+    {
+      "id": "L03",
+      "act": 1,
+      "speaker": "alien_cmd",
+      "mouth_lipsync_char": "alien_cmd",
+      "anchor": "alien_cmd",
+      "dsp_chain": "alien_vocoder",
+      "target_ending": "shout",
+      "pan": 0.08,
+      "target_start_s": 5.75,
+      "target_end_s": 7.95,
+      "max_dur_s": 2.35,
+      "target_frames": [138, 191],
+      "tts_text": "Makhluk bumi! Menyerah atau jadi abu sekarang!",
+      "subtitle_display": "\"MAKHLUK BUMI!\nMENYERAH ATAU JADI ABU SEKARANG!\"",
+      "subtitle_style_key": "boss_gold",
+      "voxcpm_instruct": "Indonesian arrogant sci-fi alien commander age 35, cold booming clipped military ultimatum, crisp hard diction, menacing theatrical authority",
+      "choreography": {
+        "asep_pose": "Off-frame below, still sleeping peacefully.",
+        "gyatt_action": "none",
+        "dedi_pose": "Off-frame below, bracing in shock.",
+        "alien_pose": "Floating imperiously at (0.0, 5.5, 4.3) below UFO_Flagship, pointing boldly downward. Alien_VisorMouth emerald waveform LED pulses 1:1 with speech RMS!",
+        "props_visible": ["CHAR_AlienCmd", "UFO_Flagship", "UFO_Escort1", "UFO_Escort2"],
+        "camera_shot": "Low-angle medium close-up on floating CHAR_AlienCmd (0.35, 1.8, 3.2)->(0.0, 5.5, 4.7), lens 36mm f/2.8. Helmet visor waveform bar dead-center inside Prime Safe Zone with UFO armada towering behind."
+      }
+    },
+    {
+      "id": "L04",
+      "act": 1,
+      "speaker": "dedi",
+      "mouth_lipsync_char": "dedi",
+      "anchor": "dedi",
+      "dsp_chain": "dedi_clean",
+      "target_ending": "shout",
+      "pan": -0.14,
+      "target_start_s": 8.15,
+      "target_end_s": 10.35,
+      "max_dur_s": 2.35,
+      "target_frames": [196, 248],
+      "tts_text": "Woi, Bang Alien! Mending putar balik deh!",
+      "subtitle_display": "\"Woi, Bang Alien!\nMending putar balik deh!\"",
+      "subtitle_style_key": "dedi_italic",
+      "voxcpm_instruct": "Indonesian young Jakarta guy age 20, worried urgent warning with relatable street-smart honesty, crisp natural emphasis on putar balik",
+      "choreography": {
+        "asep_pose": "Soft-focus background lounging asleep on daybed.",
+        "gyatt_action": "gyatt_idle_breath_bounce",
+        "dedi_pose": "Standing cleanly at (-2.05, 1.95, 0.0) facing sky/camera 3/4, waving both hands frantically like a tukang parkir signaling 'putar balik' (reverse!). Dedi_Mouth lip-syncs 1:1!",
+        "props_visible": ["CHAR_Dedi", "UFO_Flagship", "UFO_Escort1"],
+        "camera_shot": "Clean front 3/4 medium close-up on Dedi (-2.70, -1.25, 1.52)->(-2.05, 1.95, 1.48), lens 46mm f/2.2. ZERO pole obstruction! Dedi's face & lip-synced mouth crystal clear in Prime Safe Zone."
+      }
+    },
+    {
+      "id": "L05",
+      "act": 1,
+      "speaker": "alien_cmd",
+      "mouth_lipsync_char": "alien_cmd",
+      "anchor": "alien_cmd",
+      "dsp_chain": "alien_vocoder",
+      "target_ending": "up",
+      "pan": 0.08,
+      "target_start_s": 10.55,
+      "target_end_s": 12.30,
+      "max_dur_s": 1.90,
+      "target_frames": [253, 295],
+      "tts_text": "Kalian takut sama laser kami?",
+      "subtitle_display": "\"Kalian takut sama\nlaser kami?\"",
+      "subtitle_style_key": "alien_normal",
+      "voxcpm_instruct": "Indonesian arrogant alien commander age 35, smug mocking question with cold amusement and rising ending on kami",
+      "choreography": {
+        "asep_pose": "Off-frame below.",
+        "gyatt_action": "none",
+        "dedi_pose": "Off-frame below.",
+        "alien_pose": "Tilts head smugly with arms crossed/thumbing up toward UFO_Flagship emerald cannon charging bright green overhead. Alien_VisorMouth pulses 1:1!",
+        "props_visible": ["CHAR_AlienCmd", "UFO_Flagship", "VFX_LaserChargeGlow"],
+        "camera_shot": "Punch-in medium close-up on CHAR_AlienCmd (-0.30, 2.2, 3.6)->(0.0, 5.5, 4.9), lens 42mm f/2.4. Visor LED & charging cannon clearly framed."
+      }
+    },
+    {
+      "id": "L06",
+      "act": 1,
+      "speaker": "dedi",
+      "mouth_lipsync_char": "dedi",
+      "anchor": "dedi",
+      "dsp_chain": "dedi_clean",
+      "target_ending": "down",
+      "pan": -0.14,
+      "target_start_s": 12.50,
+      "target_end_s": 14.20,
+      "max_dur_s": 1.85,
+      "target_frames": [300, 341],
+      "tts_text": "Bukan. Gua kasihan sama kapal lu.",
+      "subtitle_display": "\"Bukan.\nGua kasihan sama kapal lu.\"",
+      "subtitle_style_key": "dedi_italic",
+      "voxcpm_instruct": "Indonesian young Jakarta guy age 20, dry deadpan honest comic punchline with empathetic flat downward finish on kapal lu",
+      "choreography": {
+        "asep_pose": "Visible in right-hand soft bokeh on daybed with unmistakable massive silhouette.",
+        "gyatt_action": "gyatt_idle_breath_bounce",
+        "dedi_pose": "Drops arms deadpan, blinks flatly, casually points thumb backward over his shoulder toward sleeping Asep. Dedi_Mouth lip-syncs 1:1!",
+        "props_visible": ["CHAR_Dedi", "CHAR_Asep"],
+        "camera_shot": "Deadpan front close-up on Dedi (-2.55, -0.95, 1.50)->(-2.00, 1.95, 1.48), lens 52mm f/2.0. Face & mouth sharp in Prime Safe Zone."
+      }
+    },
+    {
+      "id": "L07",
+      "act": 1,
+      "speaker": "asep",
+      "mouth_lipsync_char": "asep",
+      "anchor": "asep",
+      "dsp_chain": "asep_jomok_sleepy_asmr",
+      "target_ending": "down",
+      "pan": 0.0,
+      "target_start_s": 16.25,
+      "target_end_s": 18.15,
+      "max_dur_s": 2.05,
+      "target_frames": [390, 436],
+      "vacuum_silence_window": [16.05, 18.35],
+      "tts_text": "Duh, nyamuk zaman sekarang makin ganjen aja.",
+      "subtitle_display": "\"Duh, nyamuk zaman sekarang\nmakin ganjen aja.\"",
+      "subtitle_style_key": "asep_jomok",
+      "voxcpm_instruct": "Indonesian young man age 22, ultra-sleepy warm deep baritone mumbling lazily half-asleep with hilariously sassy unbothered jomok diva sigh on Duh and flat downward finish on aja",
+      "choreography": {
+        "asep_pose": "EYES STILL CLOSED! Lying peacefully on his side on pillow right after swatting the UFO; Asep_Mouth lazily lip-syncs 1:1; settles massive gyatt back down onto daybed with a satisfied plush mini-boing!",
+        "gyatt_action": "gyatt_settle_plush_boing",
+        "dedi_pose": "Off-frame stunned.",
+        "props_visible": ["CHAR_Asep", "Asep_Gyatt_Mesh", "AsepPillow", "Prop_WarmLantern"],
+        "camera_shot": "VACUUM SILENCE #1 warm intimate close-up (1.28, -1.98, 1.36)->(0.32, 0.24, 0.78), lens 46mm f/1.9. Frames BOTH Asep's sleeping lip-synced face AND the glorious rim-lit curve of his massive gyatt above subtitle band!"
+      }
+    },
+    {
+      "id": "L08",
+      "act": 2,
+      "speaker": "narator_vo",
+      "mouth_lipsync_char": "none",
+      "anchor": "narator",
+      "dsp_chain": "narrator_cinema",
+      "target_ending": "down",
+      "pan": 0.0,
+      "target_start_s": 18.45,
+      "target_end_s": 19.85,
+      "max_dur_s": 1.55,
+      "target_frames": [443, 476],
+      "tts_text": "Padahal matanya aja belum kebuka.",
+      "subtitle_display": "Padahal matanya aja\nbelum kebuka.",
+      "subtitle_style_key": "narator",
+      "voxcpm_instruct": "Indonesian charismatic storyteller age 29, dry amused calm deadpan observation with clean downward ending on kebuka",
+      "choreography": {
+        "asep_pose": "Deeply asleep on daybed as apocalyptic crimson rim-light creeps across his massive joggers silhouette.",
+        "gyatt_action": "gyatt_idle_breath_bounce",
+        "dedi_pose": "Starts backing up toward streetlight pole as sky reddens.",
+        "props_visible": ["CHAR_Asep", "AsepLounger", "Prop_WarmLantern"],
+        "camera_shot": "Slow push-out from (1.15, -2.05, 1.36) to (0.45, -3.40, 1.65), lens 46->36mm as warm twilight shifts blood-crimson."
+      }
+    },
+    {
+      "id": "L09",
+      "act": 2,
+      "speaker": "narator_vo",
+      "mouth_lipsync_char": "none",
+      "anchor": "narator",
+      "dsp_chain": "narrator_cinema",
+      "target_ending": "down",
+      "pan": 0.0,
+      "target_start_s": 20.15,
+      "target_end_s": 22.35,
+      "max_dur_s": 2.35,
+      "target_frames": [484, 536],
+      "tts_text": "Eh, langit langsung robek jadi lubang hitam.",
+      "subtitle_display": "Eh, langit langsung robek\njadi lubang hitam.",
+      "subtitle_style_key": "narator",
+      "voxcpm_instruct": "Indonesian charismatic storyteller age 29, calm dramatic deadpan build describing surreal cosmic chaos, crisp downward finish on hitam",
+      "choreography": {
+        "asep_pose": "Lounging serenely on daybed which stays magically anchored while rooftop lifts in anti-gravity!",
+        "gyatt_action": "gyatt_wind_flutter_unbothered",
+        "dedi_pose": "Sprints left to grab Prop_Streetlight at (-3.10, 2.85, 0.0) as gravity fails.",
+        "props_visible": ["VFX_BlackHole", "MeteorGrp_0..5", "Prop_AC_Floating", "Prop_Antenna_Floating", "Prop_Streetlight"],
+        "camera_shot": "Wide low-angle apocalyptic vista (0.0, -5.6, 2.0)->(0.0, 15.0, 11.2), lens 24mm f/4.0, subtle tremor shake 0.045. Gargantua Black Hole + 6 blazing magma meteors + floating AC/antenna fill upper sky!"
+      }
+    },
+    {
+      "id": "L10",
+      "act": 2,
+      "speaker": "dedi",
+      "mouth_lipsync_char": "dedi",
+      "anchor": "dedi",
+      "dsp_chain": "dedi_clean",
+      "target_ending": "shout",
+      "pan": -0.16,
+      "target_start_s": 22.55,
+      "target_end_s": 25.05,
+      "max_dur_s": 2.60,
+      "target_frames": [541, 601],
+      "tts_text": "Asep! Atap mau kesedot! Gua terbang nih!",
+      "subtitle_display": "\"ASEP! Atap mau kesedot!\nGua terbang nih!\"",
+      "subtitle_style_key": "dedi_italic",
+      "voxcpm_instruct": "Indonesian young Jakarta guy age 20, frantic terrified breathless shouting while clinging horizontally to a pole in hurricane suction",
+      "choreography": {
+        "asep_pose": "Background bottom-right still calm on daybed, beginning to stir lazily at 24.85s.",
+        "gyatt_action": "gyatt_lazy_stir",
+        "dedi_pose": "LITERAL 1:1! Dedi wraps BOTH arms tightly around Prop_Streetlight pole at (-3.10, 2.85, 1.65), entire body stretched HORIZONTALLY like a flag angled 55-75 degrees upward, legs kicking & flapping wildly toward the Black Hole! Face turned to camera, Dedi_Mouth wide-open lip-syncing 1:1!",
+        "props_visible": ["CHAR_Dedi", "Prop_Streetlight", "VFX_BlackHole", "MeteorGrp_0..5", "Prop_AC_Floating"],
+        "camera_shot": "Dynamic hero medium shot (-2.10, -1.65, 1.75)->(-2.55, 2.85, 2.15), lens 32mm f/2.8 with wind tremor shake 0.06. Frames Dedi clinging horizontally + flapping legs + panicked lip-synced face with Gargantua Black Hole raging in upper-right sky!"
+      }
+    },
+    {
+      "id": "L11",
+      "act": 2,
+      "speaker": "asep",
+      "mouth_lipsync_char": "asep",
+      "anchor": "asep",
+      "dsp_chain": "asep_jomok_sleepy_asmr",
+      "target_ending": "down",
+      "pan": 0.0,
+      "target_start_s": 27.85,
+      "target_end_s": 30.00,
+      "max_dur_s": 2.30,
+      "target_frames": [668, 720],
+      "vacuum_silence_window": [27.65, 30.20],
+      "tts_text": "Tutup pintunya dong, Mas. Masuk angin nih pantat.",
+      "subtitle_display": "\"Tutup pintunya dong, Mas.\nMasuk angin nih pantat.\"",
+      "subtitle_style_key": "asep_jomok",
+      "voxcpm_instruct": "Indonesian young man age 22, groggy sleepy deep baritone complaining in hilariously sassy deadpan cozy tone with gentle teasing emphasis on Mas and dry downward finish on pantat",
+      "choreography": {
+        "asep_pose": "LITERAL 1:1! Plops gracefully back onto his side on daybed right after corking the Black Hole, glances lazily at camera while Asep_Mouth lip-syncs 1:1, and lovingly pats his massive sculpted gyatt twice to shield it from the night breeze!",
+        "gyatt_action": "gyatt_double_pat_jiggle (2 cute spring ripples synced to 'Masuk angin nih pantat')",
+        "dedi_pose": "Off-frame catching breath on concrete floor.",
+        "props_visible": ["CHAR_Asep", "Asep_Gyatt_Mesh", "AsepPillow", "Prop_WarmLantern"],
+        "camera_shot": "VACUUM SILENCE #2 warm over-the-hip medium close-up (0.45, -1.98, 1.38)->(0.28, 0.24, 0.78), lens 46mm f/1.9. Shows BOTH Asep's lazy glancing lip-synced face AND his hand patting his giant plush gyatt inside Prime Safe Zone!"
+      }
+    },
+    {
+      "id": "L12",
+      "act": 2,
+      "speaker": "narator_vo",
+      "mouth_lipsync_char": "none",
+      "anchor": "narator",
+      "dsp_chain": "narrator_cinema",
+      "target_ending": "down",
+      "pan": 0.0,
+      "target_start_s": 30.30,
+      "target_end_s": 32.35,
+      "max_dur_s": 2.20,
+      "target_frames": [727, 776],
+      "tts_text": "Lubang hitam aja kalah sama sandal jepit.",
+      "subtitle_display": "Lubang hitam aja kalah\nsama sandal jepit.",
+      "subtitle_style_key": "narator",
+      "voxcpm_instruct": "Indonesian charismatic storyteller age 29, dry amused deadpan disbelief, smooth steady baritone with clean downward finish on jepit",
+      "choreography": {
+        "asep_pose": "Already curled back asleep on daybed, huge gyatt peacefully resting.",
+        "gyatt_action": "gyatt_idle_breath_bounce",
+        "dedi_pose": "Sitting dazed on rooftop deck staring at the sky.",
+        "props_visible": ["Prop_SandalSwallow_L_Alone", "CHAR_Asep", "AsepLounger", "Prop_EsKopi"],
+        "camera_shot": "Medium wide pull-back (1.15, -3.15, 1.55)->(0.45, 0.0, 0.55), lens 34mm f/2.8 highlighting the lone remaining left Swallow sandal on concrete beside sleeping Asep as sky turns deep cosmic violet."
+      }
+    },
+    {
+      "id": "L13",
+      "act": 3,
+      "speaker": "narator_vo",
+      "mouth_lipsync_char": "none",
+      "anchor": "narator",
+      "dsp_chain": "narrator_cinema",
+      "target_ending": "down",
+      "pan": 0.0,
+      "target_start_s": 32.90,
+      "target_end_s": 35.05,
+      "max_dur_s": 2.30,
+      "target_frames": [790, 841],
+      "tts_text": "Seketika, seluruh waktu berhenti total.",
+      "subtitle_display": "Seketika, seluruh waktu\nberhenti total.",
+      "subtitle_style_key": "narator",
+      "voxcpm_instruct": "Indonesian charismatic storyteller age 29, hushed chilling low dramatic tone, slow crisp clear downward finish on total",
+      "choreography": {
+        "asep_pose": "Still reclining peacefully on daybed as golden sparks freeze mid-air around him.",
+        "gyatt_action": "frozen_still",
+        "dedi_pose": "Frozen mid-stumble like a statue with eyes wide behind glasses.",
+        "titan_pose": "Colossal 28m Obsidian-Gold BOSS_CosmicTitan rises smoothly from Z=-14.0 to Z=-1.0 behind skyline surrounded by 16 orbiting violet Fresnel monoliths!",
+        "props_visible": ["BOSS_CosmicTitan", "VFX_Monoliths", "CHAR_Dedi_Frozen"],
+        "camera_shot": "Sweeping low-angle cosmic dolly (0.0, -5.2, 2.0)->(0.0, -6.4, 2.3), target (0.0, 20.0, 11.8), lens 26mm f/4.0."
+      }
+    },
+    {
+      "id": "L14",
+      "act": 3,
+      "speaker": "titan_galaksi",
+      "mouth_lipsync_char": "titan",
+      "anchor": "titan_galaksi",
+      "dsp_chain": "cosmic_titan",
+      "target_ending": "down",
+      "pan": 0.0,
+      "target_start_s": 35.30,
+      "target_end_s": 38.65,
+      "max_dur_s": 3.55,
+      "target_frames": [847, 928],
+      "tts_text": "Dunia ini selesai malam ini.",
+      "subtitle_display": "\"DUNIA INI SELESAI\nMALAM INI.\"",
+      "subtitle_style_key": "boss_gold",
+      "voxcpm_instruct": "Indonesian colossal ancient cosmic titan male age 48, ultra-deep slow resonant calm apocalyptic finality, heavy measured syllables",
+      "choreography": {
+        "asep_pose": "Off-frame below on tiny rooftop.",
+        "gyatt_action": "none",
+        "dedi_pose": "Frozen below.",
+        "titan_pose": "Colossal Obsidian-Gold Mecha-Titan looms overhead raising armored arms in Shoot/power-charge pose; twin blazing eyes + glowing golden jaw Titan_VocalGrille pulse 1:1 with every booming syllable!",
+        "props_visible": ["BOSS_CosmicTitan", "Titan_VocalGrille", "VFX_Monoliths"],
+        "camera_shot": "Dramatic upward hero shot on Titan upper torso & head (0.0, -4.5, 2.8)->(0.0, 22.5, 16.5), lens 32mm f/4.0 with heavy low-frequency rumble shake 0.05. Eyes & glowing vocal grille framed inside Prime Safe Zone."
+      }
+    },
+    {
+      "id": "L15",
+      "act": 3,
+      "speaker": "narator_vo",
+      "mouth_lipsync_char": "none",
+      "anchor": "narator",
+      "dsp_chain": "narrator_cinema",
+      "target_ending": "down",
+      "pan": 0.0,
+      "target_start_s": 38.90,
+      "target_end_s": 41.00,
+      "max_dur_s": 2.25,
+      "target_frames": [934, 984],
+      "tts_text": "Untuk pertama kalinya malam ini, Asep berdiri.",
+      "subtitle_display": "Untuk pertama kalinya malam ini,\nAsep berdiri.",
+      "subtitle_style_key": "narator",
+      "voxcpm_instruct": "Indonesian charismatic storyteller age 29, hushed chills-inducing slow dramatic reveal, serious epic cinema delivery with firm downward finish on berdiri",
+      "choreography": {
+        "asep_pose": "LITERAL 1:1! Rises smoothly off the pillow onto his feet atop AsepLounger at (-0.15, 0.25, 0.45) facing the 28m Titan, then snaps into his ULTIMATE ULTRA-JOMOK ICONIC SILHOUETTE: left hand sassily perched on waist, massive cartoon gyatt popped dramatically out to the right, weight shifted onto right hip, dramatic look-back over shoulder!",
+        "gyatt_action": "gyatt_standup_hero_pop (dramatic side-out silhouette pop!)",
+        "dedi_pose": "Frozen in awe to the left.",
+        "titan_pose": "Towering ahead in violet starry sky.",
+        "props_visible": ["CHAR_Asep", "Asep_Gyatt_Mesh", "BOSS_CosmicTitan", "VFX_Monoliths"],
+        "camera_shot": "Epic low-angle 3/4 rear-side silhouette shot (1.75, -2.75, 1.48)->(-0.05, 8.5, 5.2), lens 34mm f/2.6 showcasing BOTH Asep's unmistakable hand-on-hip giant gyatt silhouette in foreground AND the towering 28m Mecha-Titan dead ahead!"
+      }
+    },
+    {
+      "id": "L16",
+      "act": 3,
+      "speaker": "narator_vo",
+      "mouth_lipsync_char": "none",
+      "anchor": "narator",
+      "dsp_chain": "narrator_cinema",
+      "target_ending": "down",
+      "pan": 0.0,
+      "target_start_s": 41.22,
+      "target_end_s": 42.32,
+      "max_dur_s": 1.25,
+      "target_frames": [989, 1016],
+      "tts_text": "Terus goyang dikit.",
+      "subtitle_display": "Terus goyang dikit.",
+      "subtitle_style_key": "narator",
+      "voxcpm_instruct": "Indonesian charismatic storyteller age 29, sudden hilariously dry deadpan comedic undercut, short casual downward finish on dikit",
+      "choreography": {
+        "asep_pose": "LITERAL 1:1 PUNCHLINE! Keeping hand sassy on hip facing the Titan, Asep executes a cheeky 2-beat mini side-to-side jomok hip sway (left-right-pop!) releasing tiny golden-pink sparkle dust!",
+        "gyatt_action": "jomok_mini_sway_2beat (bouncy exaggerated cartoon elastic side-to-side wobble!)",
+        "dedi_pose": "Frozen in disbelief.",
+        "titan_pose": "Lofty menacing posture hilariously contrasted against Asep's hip wiggle.",
+        "props_visible": ["CHAR_Asep", "Asep_Gyatt_Mesh", "BOSS_CosmicTitan", "VFX_Monoliths"],
+        "camera_shot": "Slight punch-in on Asep's swaying jomok silhouette (1.45, -2.35, 1.52)->(-0.10, 4.0, 2.5), lens 36mm f/2.4 so the 2-beat gyatt sway reads instantaneously!"
+      }
+    },
+    {
+      "id": "L17",
+      "act": 4,
+      "speaker": "alien_cmd",
+      "mouth_lipsync_char": "alien_cmd",
+      "lipsync_visual_target": "Prop_AlienRadio_LED",
+      "anchor": "alien_cmd",
+      "dsp_chain": "deep_space_radio",
+      "target_ending": "down",
+      "pan": 0.16,
+      "target_start_s": 46.30,
+      "target_end_s": 49.15,
+      "max_dur_s": 3.00,
+      "target_frames": [1111, 1180],
+      "tts_text": "Maaf Bang Asep, salah titik koordinat. Lanjut bobo cantiknya.",
+      "subtitle_display": "\"Maaf Bang Asep, salah titik koordinat.\nLanjut bobo cantiknya.\"",
+      "subtitle_style_key": "alien_radio",
+      "voxcpm_instruct": "Indonesian alien commander male age 35 now utterly humbled polite nervous and apologetic, quiet respectful hurried whisper-apology with gentle downward finish on cantiknya",
+      "choreography": {
+        "asep_pose": "Already flopped peacefully back into Frame 0 side_lounge_gyatt sleeping pose in the dreamy warm bokeh background!",
+        "gyatt_action": "gyatt_idle_breath_bounce",
+        "dedi_pose": "Sitting peacefully exhaling in distant bokeh.",
+        "props_visible": ["Prop_AlienRadio", "Prop_EsKopi", "SideCrate", "CHAR_Asep_Bokeh", "Prop_SandalSwallow_L", "Prop_SandalSwallow_R"],
+        "camera_shot": "Warm twilight returns! Crisp macro close-up (1.74, -1.18, 0.94)->(1.78, -0.10, 0.68), lens 54mm f/2.0 on beveled Prop_AlienRadio next to Prop_EsKopi. Emerald screen & antenna beacon pulse 1:1 with speech RMS while Asep's sleeping gyatt silhouette breathes warmly behind!"
+      }
+    },
+    {
+      "id": "L18",
+      "act": 4,
+      "speaker": "narator_vo",
+      "mouth_lipsync_char": "none",
+      "anchor": "narator",
+      "dsp_chain": "narrator_cinema",
+      "target_ending": "down",
+      "pan": 0.0,
+      "target_start_s": 49.35,
+      "target_end_s": 50.60,
+      "max_dur_s": 1.30,
+      "target_frames": [1184, 1215],
+      "tts_text": "Dan itulah alasannya.",
+      "subtitle_display": "Dan itulah alasannya...",
+      "subtitle_style_key": "narator",
+      "voxcpm_instruct": "Indonesian charismatic storyteller age 29, warm smooth calm conspiratorial tone smoothly bridging back into L01 for a seamless infinite story loop",
+      "choreography": {
+        "asep_pose": "Exact Frame 0 side_lounge_gyatt pose, breathing phase landing smoothly at sin(0)=0 on Frame 1215!",
+        "gyatt_action": "gyatt_idle_breath_bounce_loop_sync",
+        "dedi_pose": "Exact Frame 0 chill standing pose at (-2.05, 1.95, 0.0).",
+        "props_visible": ["CHAR_Asep", "Asep_Gyatt_Mesh", "AsepLounger", "Prop_EsKopi", "Prop_AlienRadio", "Prop_SandalSwallow_L", "Prop_SandalSwallow_R", "Prop_WarmLantern"],
+        "camera_shot": "Silky cubic-eased loop glide from (1.92, -2.50, 1.62) straight to EXACT Frame 0 lock: pos (1.35, -2.15, 1.45), target (0.30, 0.25, 0.78), lens 44.0mm, f/2.2!"
+      }
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+ "episode": "SB01_P03_Saksi_Jam_Sebelas_Malam",
+ "fps": 24,
+ "width": 1080,
+ "height": 1920,
+ "shots": [
+  {
+   "id": "Sh01",
+   "script": "shots/render_sh01.py",
+   "start_frame": 1,
+   "end_frame": 221,
+   "hash_inputs": [
+    "../../Part-01/Blender/sb01_core.py",
+    "../../Part-01/Blender/sb01_set.py",
+    "set_p03.py",
+    "../Audio/lipsync_p03.csv",
+    "../Audio/timeline_p03.json"
+   ]
+  },
+  {
+   "id": "Sh02",
+   "script": "shots/render_sh02.py",
+   "start_frame": 222,
+   "end_frame": 491,
+   "hash_inputs": [
+    "../../Part-01/Blender/sb01_core.py",
+    "../../Part-01/Blender/sb01_set.py",
+    "set_p03.py",
+    "../Audio/lipsync_p03.csv",
+    "../Audio/timeline_p03.json"
+   ]
+  },
+  {
+   "id": "Sh03",
+   "script": "shots/render_sh03.py",
+   "start_frame": 492,
+   "end_frame": 955,
+   "hash_inputs": [
+    "../../Part-01/Blender/sb01_core.py",
+    "../../Part-01/Blender/sb01_set.py",
+    "set_p03.py",
+    "../Audio/lipsync_p03.csv",
+    "../Audio/timeline_p03.json"
+   ]
+  },
+  {
+   "id": "Sh04",
+   "script": "shots/render_sh04.py",
+   "start_frame": 956,
+   "end_frame": 1099,
+   "hash_inputs": [
+    "../../Part-01/Blender/sb01_core.py",
+    "../../Part-01/Blender/sb01_set.py",
+    "set_p03.py",
+    "../Audio/lipsync_p03.csv",
+    "../Audio/timeline_p03.json"
+   ]
+  },
+  {
+   "id": "Sh05",
+   "script": "shots/render_sh05.py",
+   "start_frame": 1100,
+   "end_frame": 1307,
+   "hash_inputs": [
+    "../../Part-01/Blender/sb01_core.py",
+    "../../Part-01/Blender/sb01_set.py",
+    "set_p03.py",
+    "../Audio/lipsync_p03.csv",
+    "../Audio/timeline_p03.json"
+   ]
+  },
+  {
+   "id": "Sh06",
+   "script": "shots/render_sh06.py",
+   "start_frame": 1308,
+   "end_frame": 1604,
+   "hash_inputs": [
+    "../../Part-01/Blender/sb01_core.py",
+    "../../Part-01/Blender/sb01_set.py",
+    "set_p03.py",
+    "../Audio/lipsync_p03.csv",
+    "../Audio/timeline_p03.json"
+   ]
+  },
+  {
+   "id": "Sh07",
+   "script": "shots/render_sh07.py",
+   "start_frame": 1605,
+   "end_frame": 1745,
+   "hash_inputs": [
+    "../../Part-01/Blender/sb01_core.py",
+    "../../Part-01/Blender/sb01_set.py",
+    "set_p03.py",
+    "../Audio/lipsync_p03.csv",
+    "../Audio/timeline_p03.json"
+   ]
+  },
+  {
+   "id": "Sh08",
+   "script": "shots/render_sh08.py",
+   "start_frame": 1746,
+   "end_frame": 2158,
+   "hash_inputs": [
+    "../../Part-01/Blender/sb01_core.py",
+    "../../Part-01/Blender/sb01_set.py",
+    "set_p03.py",
+    "../Audio/lipsync_p03.csv",
+    "../Audio/timeline_p03.json"
+   ]
+  },
+  {
+   "id": "Sh09",
+   "script": "shots/render_sh09.py",
+   "start_frame": 2159,
+   "end_frame": 2332,
+   "hash_inputs": [
+    "../../Part-01/Blender/sb01_core.py",
+    "../../Part-01/Blender/sb01_set.py",
+    "set_p03.py",
+    "../Audio/lipsync_p03.csv",
+    "../Audio/timeline_p03.json"
+   ]
+  }
+ ]
+}

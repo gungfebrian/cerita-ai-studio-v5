@@ -1,0 +1,65 @@
+{
+  "episode": "E02",
+  "fps": 30,
+  "total_duration": 35.126,
+  "total_frames": 1054,
+  "beats": {
+    "b01_end": 4.564,
+    "b02_end": 13.218,
+    "b03_end": 17.373,
+    "horn": 17.493,
+    "b04_end": 28.586,
+    "b05_end": 30.236,
+    "end": 35.126
+  },
+  "lines": [
+    {
+      "id": "E02_01_SariVO",
+      "speaker": "sari_vo",
+      "start": 0.25,
+      "end": 4.324,
+      "pan": 0.0,
+      "sub": "Aku kira dia bosan sama aku.\nTernyata aku salah besar."
+    },
+    {
+      "id": "E02_02_SariVO",
+      "speaker": "sari_vo",
+      "start": 4.724,
+      "end": 12.958,
+      "pan": 0.0,
+      "sub": "Kali ke-1 sampai 11 masih bisa balik.\nKali ke-12, hilang selamanya."
+    },
+    {
+      "id": "E02_03_BimaMemo",
+      "speaker": "bima_memo",
+      "start": 13.438,
+      "end": 17.093,
+      "pan": 0.08,
+      "sub": "🎙 \"Kalau aku lupa selamanya, kamu bakal\ncapek nungguin orang asing.\""
+    },
+    {
+      "id": "E02_04a_Sari",
+      "speaker": "sari",
+      "start": 17.923,
+      "end": 22.561,
+      "pan": -0.14,
+      "sub": "\"Bim, tunggu! Kamu mutusin aku\nbukan karena nggak cinta, kan?\""
+    },
+    {
+      "id": "E02_04b_Bima",
+      "speaker": "bima",
+      "start": 22.861,
+      "end": 28.236,
+      "pan": 0.16,
+      "sub": "\"Saya nggak ingat. Tapi kenapa pulpen Mbak\npersis gambar di catatan saya?\""
+    },
+    {
+      "id": "E02_06_SariVO",
+      "speaker": "sari_vo",
+      "start": 30.356,
+      "end": 32.876,
+      "pan": 0.0,
+      "sub": "Kalau cuma itu caranya,\nbiar aku yang mulai."
+    }
+  ]
+}

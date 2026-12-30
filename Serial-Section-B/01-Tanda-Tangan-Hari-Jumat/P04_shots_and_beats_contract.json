@@ -1,0 +1,201 @@
+{
+  "episode": "SB01_P04_Air_Mata_Di_Depan_Makam",
+  "series_dir": "Serial-Section-B/01-Tanda-Tangan-Hari-Jumat",
+  "choreography_bible": "Serial-Section-B/01-Tanda-Tangan-Hari-Jumat/CHOREOGRAPHY-BIBLE-SB01.md",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "target_duration_sec": 74.0,
+  "total_frames": 1776,
+  "workflow_version": "V5_MultiShot_AntiLeak",
+  "stage_sets": ["SET_E_MistyGraveyard", "SET_C1_MotherDiningTable", "SET_D_HendraWorkshop"],
+  "mandatory_mesh_hides": ["Protagonist_A_Backpack", "Protagonist_B_Backpack", "Protagonist_B_Cap"],
+  "audio_contract": {
+    "target_lufs": -15.0,
+    "max_true_peak_mp4_dbtp": -1.5,
+    "whisper_min_coverage": 0.85,
+    "narration_lipsync_rule": "Mouth MUST stay closed (0.12) on all Narator lines (L01, L03, L04, L05, L08, L10).",
+    "active_mouth_lines": {
+      "L02": "aris",
+      "L06": "hendra",
+      "L07": "damar",
+      "L09": "damar"
+    },
+    "vacuum_silence_drops_sec": [53.00]
+  },
+  "shots": [
+    {
+      "id": "Sh01",
+      "script": "Blender/shots/render_sh01.py",
+      "start_frame": 1,
+      "end_frame": 216,
+      "set": "SET_E_MistyGraveyard",
+      "micro_header": "AIR MATA BUAYA",
+      "lines": ["L01"],
+      "lighting_mode": "kiara_1_dawn_misty_graveyard",
+      "camera": {
+        "preset": "preset_parallax_truck",
+        "pos_start": [0.15, -0.45, 1.05],
+        "lateral_offset": [0.80, -1.60, 0.33],
+        "target": [0.0, 0.65, 0.85],
+        "lens_mm": 40.0,
+        "dof_fstop": 3.2,
+        "note": "Pull-back reveal: starts tight on weeping Aris at gravestone, pulls back to reveal Bagas's hands holding vertical smartphone recording him in right foreground!"
+      },
+      "blocking": {
+        "aris":  {"loc": [0.0, 0.45, 0.0],    "rot_z_deg": 0.0,  "nla_action": "Sit_Floor_Idle", "eyelids": [0.15, 0.15], "mouth": "closed"},
+        "bagas": {"loc": [0.68, -1.35, 0.0],  "rot_z_deg": 18.0, "nla_action": "Use_Item", "mouth": "closed"}
+      },
+      "props_xyz": {
+        "WoodenGravestone_Wiryo": [0.0, 1.20, 0.0],
+        "BagasRecordingPhone": [0.52, -1.05, 1.28]
+      }
+    },
+    {
+      "id": "Sh02",
+      "script": "Blender/shots/render_sh02.py",
+      "start_frame": 217,
+      "end_frame": 432,
+      "set": "SET_E_MistyGraveyard",
+      "micro_header": "SANDIWARA MAKAM",
+      "lines": ["L02"],
+      "camera": {
+        "preset": "preset_deadpan_breathing",
+        "pos": [0.35, 1.65, 0.92],
+        "target": [0.0, 0.45, 0.82],
+        "push_in_m": 0.10,
+        "lens_mm": 55.0
+      },
+      "blocking": {
+        "aris": {"loc": [0.0, 0.45, 0.0], "rot_z_deg": 0.0, "nla_action": "Sit_Floor_Idle", "eyelids": [0.25, 0.25], "mouth": "lipsync_L02"}
+      }
+    },
+    {
+      "id": "Sh03",
+      "script": "Blender/shots/render_sh03.py",
+      "start_frame": 433,
+      "end_frame": 600,
+      "set": "SET_C1_MotherDiningTable",
+      "micro_header": "FITNAH MENYEBAR",
+      "lines": ["L03"],
+      "camera": {
+        "preset": "preset_ots_reverse",
+        "pos": [-0.42, -1.10, 1.24],
+        "target": [0.0, -0.10, 0.78],
+        "lens_mm": 50.0
+      },
+      "blocking": {
+        "damar": {"loc": [0.0, -0.68, 0.0], "rot_z_deg": 0.0, "nla_action": "Sit_Chair_Idle", "eyelids": [0.68, 0.68], "mouth": "closed"}
+      },
+      "props_xyz": {
+        "VibratingMotherPhone": [0.05, -0.12, 0.75]
+      }
+    },
+    {
+      "id": "Sh04",
+      "script": "Blender/shots/render_sh04.py",
+      "start_frame": 601,
+      "end_frame": 756,
+      "set": "SET_C1_MotherDiningTable",
+      "micro_header": "LINDUNGI IBU",
+      "lines": ["L04"],
+      "camera": {
+        "preset": "preset_deadpan_breathing",
+        "pos": [0.35, 0.38, 1.02],
+        "target": [0.02, -0.12, 0.76],
+        "push_in_m": 0.08,
+        "lens_mm": 58.0,
+        "note": "Damar calmly flips the buzzing phone face-down in silent mode so his mother won't see the slander"
+      },
+      "blocking": {
+        "damar": {"loc": [0.0, -0.68, 0.0], "rot_z_deg": 0.0, "nla_action": "Use_Item", "eyelids": [0.58, 0.58], "mouth": "closed"}
+      }
+    },
+    {
+      "id": "Sh05",
+      "script": "Blender/shots/render_sh05.py",
+      "start_frame": 757,
+      "end_frame": 1008,
+      "set": "SET_D_HendraWorkshop",
+      "micro_header": "PESANAN BATAL",
+      "lines": ["L05"],
+      "camera": {
+        "preset": "preset_parallax_truck",
+        "pos_start": [-0.95, 1.10, 1.38],
+        "lateral_offset": [0.28, 0.0, 0.0],
+        "target": [0.0, -1.80, 1.15],
+        "lens_mm": 35.0
+      },
+      "blocking": {
+        "hendra": {"loc": [-0.30, 0.35, 0.0], "rot_z_deg": 180.0, "nla_action": "Idle_B", "mouth": "closed"}
+      }
+    },
+    {
+      "id": "Sh06",
+      "script": "Blender/shots/render_sh06.py",
+      "start_frame": 1009,
+      "end_frame": 1272,
+      "set": "SET_D_HendraWorkshop",
+      "micro_header": "EMOSI MEMUNCAK",
+      "lines": ["L06"],
+      "camera": {
+        "preset": "preset_epic_low_angle",
+        "pos_start": [0.65, -1.15, 0.92],
+        "pos_end": [0.45, -0.85, 0.98],
+        "target_start": [-0.25, 0.35, 1.45],
+        "target_end": [-0.28, 0.35, 1.54],
+        "lens_mm": 32.0,
+        "dutch_deg": -5.5,
+        "impact_frames": [[1024, 0.65]]
+      },
+      "blocking": {
+        "hendra": {"loc": [-0.30, 0.35, 0.0], "rot_z_deg": 165.0, "nla_action": "Throw", "note": "Slams oil rag onto metal bench at frame 1024", "eyelids": [1.0, 1.0], "mouth": "lipsync_L06"}
+      }
+    },
+    {
+      "id": "Sh07",
+      "script": "Blender/shots/render_sh07.py",
+      "start_frame": 1273,
+      "end_frame": 1584,
+      "set": "SET_D_HendraWorkshop",
+      "micro_header": "TUNGGU HARI RABU",
+      "lines": ["L07", "L08", "L09"],
+      "camera": {
+        "preset": "preset_snap_crash_zoom",
+        "pos_start": [-0.72, 0.65, 1.52],
+        "pos_end": [-0.35, 0.10, 1.58],
+        "target": [0.28, -0.65, 1.58],
+        "lens_start": 42.0,
+        "lens_end": 68.0,
+        "dutch_deg": -2.0
+      },
+      "blocking": {
+        "damar":  {"loc": [0.28, -0.65, 0.0], "rot_z_deg": -15.0, "nla_action": "Interact", "eyelids": [0.60, 0.60], "mouth": "lipsync_L07_and_L09"},
+        "hendra": {"loc": [-0.30, 0.35, 0.0], "rot_z_deg": 165.0, "nla_action": "Idle_A", "mouth": "closed"}
+      },
+      "props_xyz": {
+        "WednesdayAcquisitionInvite_SafeZone": [0.10, -0.35, 1.18]
+      }
+    },
+    {
+      "id": "Sh08",
+      "script": "Blender/shots/render_sh08.py",
+      "start_frame": 1585,
+      "end_frame": 1776,
+      "set": "SET_D_HendraWorkshop",
+      "micro_header": "BERSAMBUNG",
+      "lines": ["L10"],
+      "camera": {
+        "preset": "preset_deadpan_breathing",
+        "pos": [0.12, -1.35, 1.56],
+        "target": [0.0, -0.15, 1.50],
+        "push_in_m": 0.12,
+        "lens_mm": 58.0
+      },
+      "blocking": {
+        "damar":  {"loc": [0.28, -0.65, 0.0], "rot_z_deg": -15.0, "nla_action": "Idle_A", "eyelids": [0.58, 0.58], "mouth": "closed"},
+        "hendra": {"loc": [-0.30, 0.35, 0.0], "rot_z_deg": 165.0, "nla_action": "Idle_A", "eyelids": [0.85, 0.85], "mouth": "closed"}
+      }
+    }
+  ]
+}

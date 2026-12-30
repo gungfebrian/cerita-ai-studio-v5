@@ -20,7 +20,7 @@ from typing import Dict, Optional
 
 STUDIO_ROOT = Path(__file__).resolve().parents[2]
 ANIM_DIR = STUDIO_ROOT / "Studio" / "Assets-Animations"
-KAYKIT_ANIM_DIR = STUDIO_ROOT / "Assets-CC0-Models"
+KAYKIT_ANIM_DIR = STUDIO_ROOT / "Aura-Video" / "Assets" / "CC0-Models"
 
 # Pemetaan tulang standar Mixamo -> KayKit Rig_Medium (23 tulang)
 MIXAMO_TO_RIG_MEDIUM: Dict[str, str] = {

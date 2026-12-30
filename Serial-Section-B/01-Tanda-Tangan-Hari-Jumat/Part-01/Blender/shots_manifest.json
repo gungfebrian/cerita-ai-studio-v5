@@ -1,0 +1,104 @@
+{
+ "episode": "SB01_P01_Jangan_Hentikan_Orang_Serakah",
+ "fps": 24,
+ "width": 1080,
+ "height": 1920,
+ "shots": [
+  {
+   "id": "Sh01",
+   "script": "shots/render_sh01.py",
+   "start_frame": 1,
+   "end_frame": 148,
+   "hash_inputs": [
+    "sb01_core.py",
+    "sb01_set.py",
+    "../Audio/lipsync_p01.csv",
+    "../Audio/timeline_p01.json"
+   ]
+  },
+  {
+   "id": "Sh02",
+   "script": "shots/render_sh02.py",
+   "start_frame": 149,
+   "end_frame": 420,
+   "hash_inputs": [
+    "sb01_core.py",
+    "sb01_set.py",
+    "../Audio/lipsync_p01.csv",
+    "../Audio/timeline_p01.json"
+   ]
+  },
+  {
+   "id": "Sh03",
+   "script": "shots/render_sh03.py",
+   "start_frame": 421,
+   "end_frame": 719,
+   "hash_inputs": [
+    "sb01_core.py",
+    "sb01_set.py",
+    "../Audio/lipsync_p01.csv",
+    "../Audio/timeline_p01.json"
+   ]
+  },
+  {
+   "id": "Sh04",
+   "script": "shots/render_sh04.py",
+   "start_frame": 720,
+   "end_frame": 1033,
+   "hash_inputs": [
+    "sb01_core.py",
+    "sb01_set.py",
+    "../Audio/lipsync_p01.csv",
+    "../Audio/timeline_p01.json"
+   ]
+  },
+  {
+   "id": "Sh05",
+   "script": "shots/render_sh05.py",
+   "start_frame": 1034,
+   "end_frame": 1255,
+   "hash_inputs": [
+    "sb01_core.py",
+    "sb01_set.py",
+    "../Audio/lipsync_p01.csv",
+    "../Audio/timeline_p01.json"
+   ]
+  },
+  {
+   "id": "Sh06",
+   "script": "shots/render_sh06.py",
+   "start_frame": 1256,
+   "end_frame": 1614,
+   "hash_inputs": [
+    "sb01_core.py",
+    "sb01_set.py",
+    "../Audio/lipsync_p01.csv",
+    "../Audio/timeline_p01.json"
+   ]
+  },
+  {
+   "id": "Sh07",
+   "script": "shots/render_sh07.py",
+   "start_frame": 1615,
+   "end_frame": 1873,
+   "hash_inputs": [
+    "sb01_core.py",
+    "sb01_set.py",
+    "../Audio/lipsync_p01.csv",
+    "../Audio/timeline_p01.json"
+   ]
+  },
+  {
+   "id": "Sh08",
+   "script": "shots/render_sh08.py",
+   "start_frame": 1874,
+   "end_frame": 2098,
+   "hash_inputs": [
+    "sb01_core.py",
+    "sb01_set.py",
+    "../Audio/lipsync_p01.csv",
+    "../Audio/timeline_p01.json"
+   ]
+  }
+ ]
+}

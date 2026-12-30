@@ -1,0 +1,30 @@
+{
+  "tracks": [
+    {
+      "id": "in_this_town_aura_farming",
+      "title": "In This Town Aura Farming",
+      "artist": "Ace Mon (TikTok Sound Match)",
+      "use_case": "Aura Farming Drop / Climax Impact / Heavy Bass Swag",
+      "tiktok_ref": "https://vt.tiktok.com/ZS9mAMGVk4Dgt-6LLIu/",
+      "source_url": "https://www.youtube.com/watch?v=nCi6BSTUkzc",
+      "duration_sec": 90.0,
+      "lufs": -14.6,
+      "true_peak_dbtp": -2.1,
+      "wav_48k": "in_this_town_aura_farming_48k.wav",
+      "mp3_320k": "in_this_town_aura_farming_320k.mp3"
+    },
+    {
+      "id": "true_aura_super_slowed_in_this_town",
+      "title": "True Aura (Super Slowed) - In This Town: Aura",
+      "artist": "Idle Merchant RNG",
+      "use_case": "Aura Farming Main Groove / Slowed Swag Loop",
+      "tiktok_ref": "https://vt.tiktok.com/ZS9mAMGVk4Dgt-6LLIu/",
+      "source_url": "https://www.youtube.com/watch?v=_9SwTOYiVBg",
+      "duration_sec": 108.74,
+      "lufs": -13.1,
+      "true_peak_dbtp": -0.8,
+      "wav_48k": "true_aura_super_slowed_in_this_town_48k.wav",
+      "mp3_320k": "true_aura_super_slowed_in_this_town_320k.mp3"
+    }
+  ]
+}

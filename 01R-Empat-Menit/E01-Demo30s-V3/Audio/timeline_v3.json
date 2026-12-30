@@ -1,0 +1,140 @@
+{
+  "fps": 30,
+  "sample_rate": 48000,
+  "total_duration": 39.899,
+  "total_frames": 1197,
+  "beats": {
+    "b01_start": 0.0,
+    "b01_end": 9.242,
+    "b02_start": 9.242,
+    "b02_end": 16.673,
+    "b03_start": 16.673,
+    "plate_click1": 16.933,
+    "plate_click2": 17.113,
+    "water_surge": 17.173,
+    "bench_cut": 18.023,
+    "b03_end": 21.391,
+    "b04_start": 21.391,
+    "b04_end": 26.028,
+    "b05_start": 26.028,
+    "phone_tap": 26.278,
+    "sub_drop": 28.976,
+    "b05_end": 33.098,
+    "b06_start": 33.098,
+    "pen_drop": 33.218,
+    "rehook_start": 37.349,
+    "b06_end": 39.899
+  },
+  "lines": [
+    {
+      "id": "V4_01a_Sari_VO_Rule",
+      "speaker": "sari",
+      "start": 0.22,
+      "end": 4.644,
+      "duration": 4.424,
+      "pan": 0.0,
+      "sub_display": "Di duniaku, beli air\nbayarnya pakai ingatan.",
+      "fx": null
+    },
+    {
+      "id": "V4_01b_Sari_VO_Hook",
+      "speaker": "sari",
+      "start": 4.884,
+      "end": 9.022,
+      "duration": 4.138,
+      "pan": 0.0,
+      "sub_display": "Tiap minggu, pacarku\nselalu milih lupa sama aku.",
+      "fx": null
+    },
+    {
+      "id": "V4_02a_Sari_VO_Curious",
+      "speaker": "sari",
+      "start": 9.342,
+      "end": 14.079,
+      "duration": 4.737,
+      "pan": -0.06,
+      "sub_display": "Aku selalu penasaran,\nberapa lama dia jatuh cinta lagi.",
+      "fx": null
+    },
+    {
+      "id": "V4_02b_Bima_Bet",
+      "speaker": "bima",
+      "start": 14.279,
+      "end": 16.473,
+      "duration": 2.194,
+      "pan": 0.14,
+      "sub_display": "\"Paling lama empat menit.\nRekor tuh!\"",
+      "fx": null
+    },
+    {
+      "id": "V4_03_Sari_VO_Wait",
+      "speaker": "sari",
+      "start": 18.123,
+      "end": 21.111,
+      "duration": 2.988,
+      "pan": -0.05,
+      "sub_display": "Biasanya belum empat menit,\ndia udah nyamperin aku duluan.",
+      "fx": null
+    },
+    {
+      "id": "V4_04a_Bima_Stranger",
+      "speaker": "bima",
+      "start": 21.871,
+      "end": 23.036,
+      "duration": 1.165,
+      "pan": 0.18,
+      "sub_display": "\"Permisi, Mbak Sari?\"",
+      "fx": null
+    },
+    {
+      "id": "V4_04b_Sari_Pen",
+      "speaker": "sari",
+      "start": 23.276,
+      "end": 25.788,
+      "duration": 2.512,
+      "pan": -0.16,
+      "sub_display": "\"Mau pinjem pulpen? Ini.\"",
+      "fx": null
+    },
+    {
+      "id": "V4_05a_Bima_Memo1",
+      "speaker": "bima_memo",
+      "start": 26.438,
+      "end": 28.336,
+      "duration": 1.898,
+      "pan": 0.22,
+      "sub_display": "🎙 \"Ri, ini aku yang tadi pagi.\"",
+      "fx": "phone_memo"
+    },
+    {
+      "id": "V4_05b_Bima_Memo2",
+      "speaker": "bima_memo",
+      "start": 28.756,
+      "end": 30.978,
+      "duration": 2.222,
+      "pan": 0.22,
+      "sub_display": "🎙 \"Maaf. Kita putus.\"",
+      "fx": "phone_memo"
+    },
+    {
+      "id": "V4_05c_Bima_Confused",
+      "speaker": "bima",
+      "start": 31.458,
+      "end": 32.898,
+      "duration": 1.44,
+      "pan": 0.16,
+      "sub_display": "\"Maaf, memangnya kita pacaran?\"",
+      "fx": null
+    },
+    {
+      "id": "V4_06_Sari_Heartbreak",
+      "speaker": "sari",
+      "start": 33.518,
+      "end": 37.149,
+      "duration": 3.631,
+      "pan": -0.05,
+      "sub_display": "Aku nggak nyangka…\ndia beneran mau mutusin aku.",
+      "fx": null
+    }
+  ]
+}

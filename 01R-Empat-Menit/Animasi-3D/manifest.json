@@ -1,0 +1,135 @@
+{
+  "engine_hash": "611a7273856d8c47cf49793fd5e1debf002722962afe3d08d3df6c196e591386",
+  "ep1": {
+    "cached": false,
+    "guard": {
+      "backend": "libproc",
+      "child_code": 0,
+      "elapsed_s": 13.596,
+      "exit_code": 0,
+      "group_peak_mib": 670.859,
+      "interval_s": 0.5,
+      "limit_mib": 2048.0,
+      "max_live_processes": 3,
+      "min_observed_free_gib": 85.24,
+      "reserve_gib": 15.0,
+      "samples": 28,
+      "sigkill": false,
+      "status": "completed",
+      "timeout_s": 300.0,
+      "timestamp_utc": "2026-12-28T20:52:24+00:00",
+      "wait4_peak_mib": 500.422
+    },
+    "hash": "54d3c6bf1b56c674fb163fc15b0d46d6b20e76c5aa2aa3f8e70639371d4c6217",
+    "leak_audit": {
+      "end_rss_mib": 163.83,
+      "frames": 1296,
+      "render_elapsed_s": 10.57,
+      "render_fps": 122.6,
+      "renderer_peak_mib": 171.94,
+      "rss_drift_mib": 24.12,
+      "warmup_rss_mib": 139.7
+    },
+    "verified": {
+      "audio_channels": 2,
+      "audio_codec": "aac",
+      "audio_sample_rate": 48000,
+      "codec": "h264",
+      "duration_s": 54.0,
+      "file": "E01-Rekor-3D.mp4",
+      "frames": 1296,
+      "has_audio": true,
+      "height": 1280,
+      "size_mib": 17.218,
+      "width": 720
+    }
+  },
+  "ep2": {
+    "cached": false,
+    "guard": {
+      "backend": "libproc",
+      "child_code": 0,
+      "elapsed_s": 13.613,
+      "exit_code": 0,
+      "group_peak_mib": 664.359,
+      "interval_s": 0.5,
+      "limit_mib": 2048.0,
+      "max_live_processes": 3,
+      "min_observed_free_gib": 85.236,
+      "reserve_gib": 15.0,
+      "samples": 28,
+      "sigkill": false,
+      "status": "completed",
+      "timeout_s": 300.0,
+      "timestamp_utc": "2026-12-28T20:52:40+00:00",
+      "wait4_peak_mib": 495.156
+    },
+    "hash": "997a6caa58ae3f72243209b05e37b2d766b76a06e43425541bd9c4e94c39765f",
+    "leak_audit": {
+      "end_rss_mib": 165.27,
+      "frames": 1344,
+      "render_elapsed_s": 11.13,
+      "render_fps": 120.8,
+      "renderer_peak_mib": 169.12,
+      "rss_drift_mib": 16.34,
+      "warmup_rss_mib": 148.92
+    },
+    "verified": {
+      "audio_channels": 2,
+      "audio_codec": "aac",
+      "audio_sample_rate": 48000,
+      "codec": "h264",
+      "duration_s": 56.0,
+      "file": "E02-Pulpen-3D.mp4",
+      "frames": 1344,
+      "has_audio": true,
+      "height": 1280,
+      "size_mib": 17.805,
+      "width": 720
+    }
+  },
+  "ep3": {
+    "cached": false,
+    "guard": {
+      "backend": "libproc",
+      "child_code": 0,
+      "elapsed_s": 16.138,
+      "exit_code": 0,
+      "group_peak_mib": 664.703,
+      "interval_s": 0.5,
+      "limit_mib": 2048.0,
+      "max_live_processes": 3,
+      "min_observed_free_gib": 85.231,
+      "reserve_gib": 15.0,
+      "samples": 33,
+      "sigkill": false,
+      "status": "completed",
+      "timeout_s": 300.0,
+      "timestamp_utc": "2026-12-28T20:52:56+00:00",
+      "wait4_peak_mib": 498.766
+    },
+    "hash": "9c8b6d5320675cf686218590a3fdb309d166ad58df4c43b872e6601b6b182ca8",
+    "leak_audit": {
+      "end_rss_mib": 163.36,
+      "frames": 1584,
+      "render_elapsed_s": 13.06,
+      "render_fps": 121.3,
+      "renderer_peak_mib": 166.3,
+      "rss_drift_mib": 31.62,
+      "warmup_rss_mib": 131.73
+    },
+    "verified": {
+      "audio_channels": 2,
+      "audio_codec": "aac",
+      "audio_sample_rate": 48000,
+      "codec": "h264",
+      "duration_s": 66.0,
+      "file": "E03-Yang-Mulai-Duluan-3D.mp4",
+      "frames": 1584,
+      "has_audio": true,
+      "height": 1280,
+      "size_mib": 21.657,
+      "width": 720
+    }
+  }
+}
