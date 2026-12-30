@@ -1,0 +1,83 @@
+{
+  "studio_version": "V5.1_MasterCharacterVault",
+  "zero_double_lip_standard": "All Master Rigs default attached LipRim/Cavity/Tongue/Teeth to hide_render=True when mouth_open <= 0.025 and tint LipRim to skin_color * 0.64 (roughness=0.82).",
+  "voice_f0_policy": {
+    "default_mode": "flexible_advisory",
+    "profiles": {
+      "male": {"f0_hz_range": [80, 185], "allowed_edge_pitch_hz": [-16, 8]},
+      "female": {"f0_hz_range": [155, 315], "allowed_edge_pitch_hz": [-12, 14]},
+      "any": {"f0_hz_range": [40, 500], "note": "Unrestricted for monsters, fever-dream objects, children, or stylized comedy"}
+    }
+  },
+  "characters": {
+    "asep": {
+      "blend": "Master_Asep.blend",
+      "collection": "CHAR_Asep",
+      "gender_profile": "male",
+      "role": "Bang Asep (Classic Cosmic /Pos Kopi Cameo)",
+      "voice_anchor": "Aura-Video/Assets/Audio-V4/anchors/studio_asep.wav"
+    },
+    "asep_jamet": {
+      "blend": "Master_Asep_JametCool.blend",
+      "collection": "CHAR_AsepJamet",
+      "gender_profile": "male",
+      "role": "Bang Asep V5 Jamet Cool (Comma Hair + Kacamata Cengdem + Kalung Perak)",
+      "voice_anchor": "Aura-Video/Assets/Audio-V4/anchors/studio_asep.wav"
+    },
+    "dedi": {
+      "blend": "Master_Dedi.blend",
+      "collection": "CHAR_Dedi",
+      "gender_profile": "male",
+      "role": "Dedi (Best Friend / Sidekick Komedi)",
+      "voice_anchor": "Aura-Video/Assets/Audio-V4/anchors/studio_dedi.wav"
+    },
+    "damar": {
+      "blend": "Master_Damar.blend",
+      "collection": "CHAR_Damar",
+      "gender_profile": "male",
+      "role": "Damar (27, Protagonis Dingin Pajak & Akta — SB01)",
+      "edge_preset": {"voice": "ko-KR-HyunsuMultilingualNeural", "rate": "+10%", "pitch": "-8Hz"}
+    },
+    "aris": {
+      "blend": "Master_Aris.blend",
+      "collection": "CHAR_Aris",
+      "gender_profile": "male",
+      "role": "Om Aris (49, Antagonis Batik & Jam Emas — SB01)",
+      "edge_preset": {"voice": "en-US-BrianMultilingualNeural", "rate": "+20%", "pitch": "-10Hz"}
+    },
+    "bagas": {
+      "blend": "Master_Bagas.blend",
+      "collection": "CHAR_Bagas",
+      "gender_profile": "male",
+      "role": "Bagas (28, Sepupu Bermuka Dua Polo Biru — SB01)",
+      "edge_preset": {"voice": "en-AU-WilliamMultilingualNeural", "rate": "+12%", "pitch": "+4Hz"}
+    },
+    "hendra": {
+      "blend": "Master_Hendra.blend",
+      "collection": "CHAR_Hendra",
+      "gender_profile": "male",
+      "role": "Pak Hendra (52, Kepala Montir Senior Wearpack — SB01)",
+      "edge_preset": {"voice": "en-US-AndrewMultilingualNeural", "rate": "+8%", "pitch": "-10Hz"}
+    },
+    "ibu": {
+      "blend": "Master_Ibu.blend",
+      "collection": "CHAR_Ibu",
+      "gender_profile": "female",
+      "role": "Ibu / Wanita Paruh Baya Indonesia (Ibu Damar — SB01 Part 7 & Drama Keluarga)",
+      "edge_preset": {"voice": "en-US-AvaMultilingualNeural", "rate": "+6%", "pitch": "-4Hz"}
+    },
+    "sari": {
+      "blend": "Master_Sari.blend",
+      "collection": "CHAR_Sari",
+      "gender_profile": "female",
+      "role": "Wanita Muda Indonesia (Protagonis/Pasangan Drama & Komedi)",
+      "edge_preset": {"voice": "en-US-EmmaMultilingualNeural", "rate": "+12%", "pitch": "+2Hz"}
+    },
+    "alien_cmd": {
+      "blend": "Master_AlienCmd.blend",
+      "collection": "CHAR_AlienCmd",
+      "gender_profile": "any",
+      "role": "Alien Commander / Sci-Fi Boss"
+    }
+  }
+}

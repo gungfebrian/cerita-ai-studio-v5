@@ -117,3 +117,30 @@ Semua shot 3D Blender WAJIB memakai modul [`Studio/Alat/camera_rig_cinema.py`](S
 3. **Impact Shake Eksponensial:** Setiap ledakan/tumbukan memakai `impact_frames=[(f, strength)]` dengan peluruhan `exp(-8.5 * dt)` (0,4–0,55 dtk) — bukan getaran konstan.
 4. **Foreground Parallax:** Tempatkan 1 elemen dekat lensa (bahu karakter, tiang, bantal, bingkai pintu, bibir atap) dipadu `preset_parallax_truck` (geser samping `12–35 cm`) agar kedalaman 3D langsung terasa.
 5. **Kontras Tempo Sesuai Genre:** Aksi/ancaman = potongan cepat (`0,7–1,4 dtk`) + `preset_epic_low_angle` (`24–28 mm`, *dutch tilt*); momen *deadpan* Asep / drama emosional = tahan lebih tenang (`2,2–3,2 dtk`) dengan `preset_deadpan_breathing` agar *punchline* dan emosi sampai.
+
+---
+
+## 9. Zero Double-Lip Bug & 10-Character Master Rig Vault (Standar V5.1)
+**Sumber Kebenaran:** [`Studio/Master-Rigs/character_registry.json`](Studio/Master-Rigs/character_registry.json) & [`Studio/Alat/build_master_rigs.py`](Studio/Alat/build_master_rigs.py).
+
+### A. Aturan Mutlak Zero Double-Lip Bug (Anti-2-Bibir Bertumpuk)
+1. **Tokoh 0% Dialog Mulut (Narasi / Monolog Batin):** Mesh kepala KayKit (`Protagonist_A/B`) sudah memiliki pahatan bibir asli. Tokoh yang tidak berdialog lewat mulut dalam satu episode **DILARANG** dipasangi `attach_lipsync_mouth` (`c.ctrl = None`).
+2. **Tokoh Berdialog (`set_master_mouth`):** Saat diam (`mouth_open <= 0.025`), seluruh mesh anak mulut tempelan (`LipRim`, `Cavity`, `Tongue`, `Teeth`) **WAJIB** di-set `hide_render = True` dan `hide_viewport = True` (di-bake per frame) agar wajah tampil bersih dengan pahatan bibir asli.
+3. **Material `LipRim` Alami:** Saat berbicara (`mouth_open > 0.025`), warna `LipRim` wajib mengikuti warna kulit gelap natural (`skin_color * 0.64`, `roughness = 0.82`) — **dilarang** warna pink terang atau putih plastik.
+4. **Sembunyikan Mesh Bawaan Non-Drama:** `Protagonist_A_Backpack`, `Protagonist_B_Backpack`, dan `Protagonist_B_Cap` wajib `hide_render = True` pada seluruh tokoh drama perkotaan.
+
+### B. Pustaka 10 Master Rig Permanen (`Studio/Master-Rigs/`)
+Semua skrip shot wajib menautkan karakter lewat `link_master_character()` (`Library Linking` + `override_hierarchy_create`) agar konsisten 100% lintas episode:
+
+| # | ID Registry | File `.blend` & Collection | Profil Gender | Peran & Ciri Visual Utama |
+| :-: | :--- | :--- | :-: | :--- |
+| 1 | `asep` | `Master_Asep.blend` (`CHAR_Asep`) | `male` | Bang Asep Classic Cosmic / Cameo Pos Kopi 23:14 |
+| 2 | `asep_jamet` | `Master_Asep_JametCool.blend` (`CHAR_AsepJamet`) | `male` | Bang Asep V5 Jamet Cool (Comma Hair, Kacamata Cengdem, Kalung Perak) |
+| 3 | `dedi` | `Master_Dedi.blend` (`CHAR_Dedi`) | `male` | Dedi — Best Friend / Sidekick Komedi |
+| 4 | `damar` | `Master_Damar.blend` (`CHAR_Damar`) | `male` | Damar (27) — Protagonis Dingin Pajak & Akta (Kacamata, Kemeja Arang) |
+| 5 | `aris` | `Master_Aris.blend` (`CHAR_Aris`) | `male` | Om Aris (49) — Antagonis Batik Marun, Kumis & Jam Emas |
+| 6 | `bagas` | `Master_Bagas.blend` (`CHAR_Bagas`) | `male` | Bagas (28) — Sepupu Bermuka Dua (Jambul Quiff, Polo Biru) |
+| 7 | `hendra` | `Master_Hendra.blend` (`CHAR_Hendra`) | `male` | Pak Hendra (52) — Kepala Montir Senior (Wearpack Biru Pudar) |
+| 8 | `ibu` | `Master_Ibu.blend` (`CHAR_Ibu`) | `female` | Ibu / Wanita Paruh Baya Indonesia (Ibu Damar — SB01 Part 7 & Drama) |
+| 9 | `sari` | `Master_Sari.blend` (`CHAR_Sari`) | `female` | Sari — Wanita Muda Indonesia (Protagonis/Pasangan Drama & Komedi) |
+| 10 | `alien_cmd` | `Master_AlienCmd.blend` (`CHAR_AlienCmd`) | `any` | Alien Commander / Sci-Fi Boss |

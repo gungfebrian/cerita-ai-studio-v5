@@ -187,3 +187,17 @@ Sebelum mengonversi naskah serial menjadi `beat_contract` & render 3D, jalankan 
 - [ ] Seluruh 5 jenis *plot hole* + *Chekhov's Gun* sudah diaudit terhadap `STORY-FACTS.json` (oleh AI **DAN** dicek ulang oleh user!).
 - [ ] Minimal ada **1 detail pengalaman/tempat nyata Indonesia** dari user (anti-generik AI).
 - [ ] Minimal 1 kali pembacaan janggal (*Green & Brock test*: tandai bagian yang terasa kaku/tak masuk akal lalu perbaiki sebelum masuk produksi 3D).
+
+---
+
+## 8. Gerbang Sutradara Wajib: Audit 5 Persona Penonton TikTok + *Cascading Dopamine Loop*
+
+Lolos bebas *plot hole* saja **BELUM CUKUP** untuk FYP! Sebelum sebuah naskah (`Naskah-P01..P10.md`) diizinkan masuk render 3D, Sutradara (AI Orchestrator) WAJIB menguji setiap baris naskah melewati **Panel 5 Persona Penonton Nyata** berikut:
+
+| # | Nama Persona | Posisi & Psikologi Saat Nonton | Pertanyaan Uji Mati-Hidup Naskah |
+| :-: | :--- | :--- | :--- |
+| **P1** | **Si Scroller Jam 1 Malam (*Cold FYP Nyasar*)** | Baru pertama kali ketemu video kita di **Part 2 / Part 3 / Part 4** dalam kondisi setengah ngantuk (`0%` konteks Part 1). | Apakah **6 detik pertama (`L01`)** langsung menyebut *siapa lawan siapa & apa kejahatannya* tanpa kata ganti kabur seperti *"malam itu"* atau *"dia"*? |
+| **P2** | **Si Awam Anti-Jargon (*Anak 19 Tahun Rebahan*)** | Cuma dengar audio 1 kali sambil lihat visual; alergi istilah buku hukum/pajak berbelit. | Apakah semua istilah abstrak (*"harta pribadi"*, *"lampiran sekutu pengurus"*, *"jaminan bebas sengketa"*) sudah diterjemahkan ke wujud konkret sehari-hari (*"rumah & mobil pribadinya"*, *"aturan utang di halaman keempat"*)? |
+| **P3** | **Si Detektif Komentar (*Netizen Kritis +62*)** | Hobi cari celah waktu & kebetulan sinetron di kolom komentar (*"Lah kapan dia cek CCTV?"*, *"Ngapain tukang kopi rekam awan sebulan?"*). | Apakah semua jam kejadian & alasan adanya bukti 100% masuk akal di budaya nyata Indonesia (mis. HP bekas dicolok di tiang warung buat jagain tabung gas & galon)? |
+| **P4** | **Si Dopamine Skipper (*Aturan 15–20 Detik*)** | Jempol siap *swipe up* begitu cerita terasa lurus atau ketebak selama >15 detik. | Apakah setiap **15–20 detik** punya **Cascading 4-Step Loop** (*1. Stakes → 2. Big Question → 3. Head Fake [Ekspektasi A belok ke B] → 4. Re-Hook < 2 detik*)? Minimal **3–4 Head Fake** dalam 1 video 65–75 detik! |
+| **P5** | **Si Pencari Katarsis Keluarga (*Binge & Share*)** | Nonton sampai habis dan *share* ke grup WA/teman kalau dadanya ikut panas melihat ketidakadilan dekat di kehidupan nyata. | Apakah luka emosionalnya tetap terasa manusiawi (belum 40 hari ayah wafat, sepupu bermuka dua bawa bubur, montir tua 22 tahun dipecat tanpa pesangon), bukan sekadar hitung-hitungan angka dingin? |
