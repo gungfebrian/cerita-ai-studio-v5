@@ -1,11 +1,11 @@
 {
- "episode": "P01",
- "shot": "06",
- "jadi": 2018,
- "total": 2018,
- "dtk_per_frame": 3.13,
- "sisa_menit": 0,
- "tahan": "",
+ "episode": "P02",
+ "shot": "01",
+ "jadi": 73,
+ "total": 2031,
+ "dtk_per_frame": 2.64,
+ "sisa_menit": 86,
+ "tahan": "render lain berjalan",
  "gagal": "",
- "waktu": 1798637589.6719959
+ "waktu": 1798637864.227564
 }

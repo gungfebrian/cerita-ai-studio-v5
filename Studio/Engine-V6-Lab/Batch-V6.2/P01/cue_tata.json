@@ -1,6 +1,32 @@
 [
- {"dari": 0, "sampai": 99, "y": 1260, "alasan": "letak V6.1"},
- {"dari": 8.04, "sampai": 14.12, "y": 1318, "alasan": "close-up Damar Sh02, jangan menutup mulut"},
- {"dari": 14.12, "sampai": 17.5, "y": 1318, "alasan": "mundur waktu Sh02"},
- {"dari": 57.0, "sampai": 61.2, "y": 1318, "alasan": "close-up mata Damar, jangan menutup mulut"}
+ {
+  "dari": 0,
+  "sampai": 99,
+  "y": 1260,
+  "alasan": "letak V6.1"
+ },
+ {
+  "dari": 8.04,
+  "sampai": 14.12,
+  "y": 1318,
+  "alasan": "close-up Damar Sh02, jangan menutup mulut"
+ },
+ {
+  "dari": 14.12,
+  "sampai": 17.5,
+  "y": 1318,
+  "alasan": "mundur waktu Sh02"
+ },
+ {
+  "dari": 57.0,
+  "sampai": 61.2,
+  "y": 1318,
+  "alasan": "close-up mata Damar, jangan menutup mulut"
+ },
+ {
+  "dari": 6.28,
+  "sampai": 8.04,
+  "y": 1010,
+  "alasan": "pena dan tangan Om Aris saat tanda tangan tetap terlihat"
+ }
 ]
