@@ -299,3 +299,52 @@ def gerak(sc, f0, f1, cuts, geser=0):
                 r = range(max(0, f - f0 - 9), min(len(d) - 1, f - f0 + 9))
                 print(f"[LOMPAT] deret f{f + geser} {o} {b}", " ".join(f"{degrees(2 * math.acos(min(1, abs(d[i][0].dot(d[i + 1][0]))))):.0f}/{(d[i][1] - d[i + 1][1]).length * 100:.0f}" for i in r), "mulai", f0 + r[0] + 1 + geser)
     print(f"[GERAK] {len(rig)} rig, {f1 - f0 + 1} frame, {n} lompatan", flush=True)
+
+
+def ringankan_pohon(rasio=0.45):
+    """Set pos kopi: pohon 431 ribu titik hanya terlihat sebagai pucuk daun. Setengah titik cukup, memori di bawah batas."""
+    pohon = [o for o in bpy.data.objects if o.name.startswith("tree_small_02")]
+    if pohon:
+        m = pohon[0].modifiers.new("ringan", "DECIMATE")
+        m.ratio = rasio
+        baru = bpy.data.meshes.new_from_object(pohon[0].evaluated_get(bpy.context.evaluated_depsgraph_get()))
+        pohon[0].modifiers.clear()
+        for o in pohon:
+            o.data = baru
+        bpy.data.orphans_purge(do_recursive=True)
+        print("[TATA] pohon", len(baru.vertices))
+
+
+def ekspor_tokoh(c, file):
+    """Tokoh yang sudah dibake (gerak, jari, kedipan) disimpan sebagai aset, supaya episode lain memakai orang yang sama persis."""
+    file.parent.mkdir(parents=True, exist_ok=True)
+    semua = {c.root, c.arm, *c.root.children_recursive, *c.arm.children_recursive}
+    semua |= {o for o in bpy.data.objects if o.parent in semua}
+    bpy.data.libraries.write(str(file), semua, fake_user=True, compress=True)
+    print(f"[TATA] ekspor {c.name}: {len(semua)} objek, {file.stat().st_size / 1e6:.0f} MB")
+
+
+def impor_tokoh(file, geser_frame):
+    with bpy.data.libraries.load(str(file), link=False) as (a, b):
+        b.objects = a.objects
+    aksi = set()
+    for o in b.objects:
+        bpy.context.scene.collection.objects.link(o)
+        for d in (o, o.data, getattr(o.data, "shape_keys", None)):
+            if d and getattr(d, "animation_data", None) and d.animation_data.action:
+                aksi.add(d.animation_data.action)
+        for slot in o.material_slots:
+            if slot.material and slot.material.node_tree and slot.material.node_tree.animation_data and slot.material.node_tree.animation_data.action:
+                aksi.add(slot.material.node_tree.animation_data.action)
+    for a in aksi:
+        for lapis in a.layers:
+            for strip in lapis.strips:
+                for bag in strip.channelbags:
+                    for fc in bag.fcurves:
+                        for k in fc.keyframe_points:
+                            k.co.x += geser_frame
+                            k.handle_left.x += geser_frame
+                            k.handle_right.x += geser_frame
+                        fc.update()
+    print(f"[TATA] impor {file.name}: {len(b.objects)} objek, {len(aksi)} gerak")
+    return list(b.objects)

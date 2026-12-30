@@ -25,7 +25,7 @@ import sb01_core as core
 core.PART, core.PN = SB / "Part-02", "02"
 import set_p02 as v5
 import set_p03 as v5c
-from bersama import cicil, gagang, halus, jembatan, kedip_v6, gerak
+from bersama import cicil, gagang, halus, hemat, jembatan, kedip_v6, gerak, impor_tokoh
 DAY, kelvin, light = v5.DAY, v5.kelvin, v5.light
 
 STILL = [int(x) for x in os.environ.get("V62_STILL", "").split(",") if x]
@@ -96,6 +96,19 @@ elif STAGE == "Bengkel":
         bpy.data.objects.remove(S.L["sorot"], do_unlink=True)  # lampu mobil yang bergerak sudah dari V6
 else:
     S = v5c.pos_kopi()
+if STAGE == "PosKopi":
+    # boneka abu-abu set ringan V6 -> Bang Asep yang sama dengan pembuka Episode 3 (P03 Sh01), pose dan napas sama
+    saksi = bpy.data.objects["ROOT_Saksi"]
+    lain = [c for c in CAST if c.name not in {w for q in cuts if q["stage"] == STAGE for w in q["actors"]}]
+    buang = {saksi, *saksi.children_recursive, *(o for c in lain for o in c.col.all_objects), *(o for o in bpy.data.objects if o.name.startswith("tree_small_02"))}  # pohon tidak masuk gambar di sini
+    for c in lain:
+        CAST.remove(c)
+    for o in buang:
+        bpy.data.objects.remove(o, do_unlink=True)
+    potong = next(q["from"] for q in cuts if q["stage"] == STAGE)
+    impor_tokoh(CWD / "aset/Asep_tidur.blend", potong - 1)
+    bpy.data.orphans_purge(do_recursive=True)
+    hemat()
 new = [o for o in bpy.data.objects if o not in before]
 B = ec.Bake(1, sc.frame_end)
 for o in rain:
@@ -120,6 +133,11 @@ for c in CAST:
             o.animation_data_clear() if o.type == "MESH" else None
             o.hide_render = True
 
+if os.environ.get("V62_ISI"):
+    bpy.context.view_layer.update()
+    for o in bpy.data.objects:
+        if o.type in ("MESH", "ARMATURE") and not o.hide_render and max(o.dimensions) > 0.15:
+            print("[ISI]", o.name, o.type, tuple(round(x, 2) for x in o.matrix_world.translation), tuple(round(x, 2) for x in o.dimensions), o.parent and o.parent.name, [m.name for m in o.data.materials][:2] if o.type == "MESH" else "", "baru" if o in new else "lama")
 # ---- lensa dan render sama dengan Shot V5 ----
 v5.pem.configure_photoreal_eevee_mac(sc)
 sc.render.motion_blur_position = "START"

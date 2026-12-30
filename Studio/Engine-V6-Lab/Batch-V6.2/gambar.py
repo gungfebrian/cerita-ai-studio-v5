@@ -33,7 +33,7 @@ import sb01_core as core
 import sb01_set as stage
 sys.path[:0] = [str(KODE / EP), str(KODE)]
 import tata
-from bersama import akhir, cicil, gagang, halus, hemat, jembatan, mata, tipis, gerak
+from bersama import akhir, cicil, ekspor_tokoh, gagang, halus, hemat, jembatan, mata, tipis, gerak
 
 TEX = [SERIES / "Blender/tex", *(SB / f"Part-0{i}/Blender/tex" for i in (1, 2))]
 core.texp = lambda f: str(next((d / f for d in TEX if (d / f).exists()), TEX[0] / f))
@@ -602,6 +602,9 @@ def run(s, upd, chars=(), objs=(), lights=(), cuts=(), props=(), last3d=None, po
         print("[POHON]", [(o.name, o.data.name, o.data.users, len(o.modifiers), bool(o.data.shape_keys), o.data.library, [round(x, 3) for x in o.location], o.hide_render) for o in bpy.data.objects if o.name.startswith("tree")])
         print("[MESH]", sum(b[0] for b in berat), berat[:14], "yatim", sum(m.users == 0 for m in bpy.data.meshes), len(bpy.data.meshes))
     print(f"[SIAP] Sh{NN} f{s.f0}-{s.f1} cuts={list(cuts)} obj={len(bpy.data.objects)} {time.time() - T0:.1f}s", flush=True)
+    if os.environ.get("V62_EKSPOR"):
+        nama, file = os.environ["V62_EKSPOR"].split("=")
+        return ekspor_tokoh(next(c for c in chars if c.name == nama), BASE / file)
     if STILL:
         for f in STILL:
             sc.frame_set(f)

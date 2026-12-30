@@ -1,0 +1,53 @@
+{
+ "berkas": "SB01_P02_SarapanDariPengkhianat_V62_FINAL_HD.mp4",
+ "ukuran": "1080x1920",
+ "fps": "24/1",
+ "frame": 2031,
+ "target": 2031,
+ "durasi_video": 84.625,
+ "durasi_audio": 84.625,
+ "lufs": -15.0,
+ "puncak_dbtp": -2.6,
+ "geser_audio_ms": 5.0,
+ "sinkron_mulut": 0.93,
+ "mulut_terbuka_saat_narator": 0,
+ "frame_gelap": [],
+ "frame_beku": 0,
+ "beku_contoh": [],
+ "loncat_terang": [
+  [
+   65.5,
+   137
+  ],
+  [
+   59.7,
+   1063
+  ],
+  [
+   53.2,
+   1772
+  ],
+  [
+   37.2,
+   1156
+  ],
+  [
+   31.1,
+   650
+  ],
+  [
+   21.4,
+   1233
+  ],
+  [
+   17.1,
+   955
+  ],
+  [
+   16.5,
+   353
+  ]
+ ],
+ "subtitle": 51,
+ "gagal": []
+}
