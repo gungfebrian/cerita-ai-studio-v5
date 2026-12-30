@@ -90,6 +90,7 @@ Setiap panduan dapat dijalankan oleh AI yang sama atau diberikan ke subagen bila
 4. Jika dialog berubah, cocokkan naskah, tabel dubbing, dan SRT. Jika waktu berubah, cek semua nomor shot, durasi di tabel ini dan kemunculan bukti. Jika membuat materi promosi, pastikan twist tidak muncul di cover, caption atau thumbnail.
 5. Hormati tahap yang sedang diminta. Gunakan tokoh dan suara fiktif orisinal. Jangan membuat profil suara, mengunggah, atau membelanjakan kredit layanan tanpa arahan yang sesuai. Saat menyerahkan hasil, bedakan rancangan, aset yang sudah dihasilkan, dan hasil yang telah diuji.
 6. Untuk proyek baru, buat folder bernomor di samping proyek 01, gunakan susunan yang serupa sesuai kebutuhan, lalu tambahkan ke indeks ini. Jangan memindahkan aturan Pulau Lamat ke cerita lain.
+7. **Kewajiban Vault Anti-Hilang Data (`Studio/Alat/studio_vault.py`):** Semua agen (Codex/GPT, Claude CLI, Antigravity) **WAJIB** menjalankan `python3 Studio/Alat/studio_vault.py snapshot --push` setiap selesai merender video/audio atau mengubah skrip engine/naskah, dan **dilarang keras** menghapus atau mengubah isi `Studio/Vault/Immutable-Archive/`.
 
 ## Contoh permintaan berikutnya
 
