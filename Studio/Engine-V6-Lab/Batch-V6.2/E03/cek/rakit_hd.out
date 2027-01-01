@@ -1,0 +1,5 @@
+{"backend": "libproc", "child_code": 127, "elapsed_s": 0.51, "exit_code": 127, "group_peak_mib": 0.641, "interval_s": 0.5, "limit_mib": 1120.0, "max_live_processes": 1, "min_observed_free_gib": 291.059, "reserve_gib": 30.0, "samples": 2, "sigkill": false, "status": "child_error", "timeout_s": 300.0, "timestamp_utc": "2026-12-30T16:17:16+00:00", "wait4_peak_mib": 1.219}
+0.5 dtk, kode 127
+nice: /Users/gung/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3: No such file or directory
+{"backend": "libproc", "child_code": 127, "elapsed_s": 0.51, "exit_code": 127, "group_peak_mib": 0.641, "interval_s": 0.5, "limit_mib": 1120.0, "max_live_processes": 1, "min_observed_free_gib": 291.059, "reserve_gib": 30.0, "samples": 2, "sigkill": false, "status": "child_error", "timeout_s": 300.0, "timestamp_utc": "2026-12-30T16:17:16+00:00", "wait4_peak_mib": 1.219}
+

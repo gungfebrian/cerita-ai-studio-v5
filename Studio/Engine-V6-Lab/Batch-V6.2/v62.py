@@ -3,8 +3,12 @@ Satu pekerjaan berat pada satu waktu (Output/lab.lock) dengan guard memori, swap
 import fcntl, os, re, shutil, subprocess as sp, sys, time
 from pathlib import Path
 B = Path(__file__).resolve().parent; LAB = B.parent; ROOT = LAB.parents[1]
-VENV = ROOT/"01R-Empat-Menit/Audio/.venv-voxcpm/bin/python"; PIL = Path.home()/".cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3"
-BLENDER = "/Applications/Blender.app/Contents/MacOS/Blender"; GUARD = LAB.parents[2]/"work/guard/render_guard.py"
+VENV = ROOT/"01R-Empat-Menit/Audio/.venv-voxcpm/bin/python"
+_CODEX_PY = Path.home()/".cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3"
+PIL = _CODEX_PY if _CODEX_PY.is_file() else (VENV if VENV.is_file() else Path(sys.executable))
+BLENDER = "/Applications/Blender.app/Contents/MacOS/Blender"
+_LOCAL_GUARD = ROOT/"Studio/Alat/render_guard.py"
+GUARD = _LOCAL_GUARD if _LOCAL_GUARD.is_file() else LAB.parents[2]/"work/guard/render_guard.py"
 out = lambda *c: sp.check_output(c, text=True)
 def aman():
     if re.search(r"^\s*(blender|ffmpeg)\s*$", out("ps", "-axo", "ucomm="), re.M | re.I): return "render lain berjalan"

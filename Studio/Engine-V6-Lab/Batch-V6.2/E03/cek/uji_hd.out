@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.2/v62.py", line 43, in <module>
+    if __name__ == "__main__": main(*sys.argv[1:])
+                               ~~~~^^^^^^^^^^^^^^^
+  File "/Users/gung/Documents/Codex/2026-12-29/new-chat/Cerita-AI/Studio/Engine-V6-Lab/Batch-V6.2/v62.py", line 41, in main
+    elif aksi == "uji": raise SystemExit(sp.call([str(PIL), "-B", "-m", "unittest", "-v", "uji_v62"], cwd=B))
+                                         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/subprocess.py", line 540, in call
+    with Popen(*popenargs, **kwargs) as p:
+         ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/subprocess.py", line 1243, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/subprocess.py", line 2186, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/gung/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3'
